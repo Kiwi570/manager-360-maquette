@@ -1,0 +1,102 @@
+{
+  "client": "Manager 360",
+  "activite": "services-b2b",
+  "direction": "Orbite 360",
+  "date": "2026-12-03T17:09:58.265Z",
+  "images": [
+    {
+      "nom": "grok/parcours-commande",
+      "fichier": "parcours-commande.jpg",
+      "page": "parcours",
+      "emplacement": "Étape 1 du tour : le client commande",
+      "role": "carte-service",
+      "format": "16:10",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop",
+        "écrans",
+        "visages"
+      ],
+      "consigne": "In a calm living room in the evening, a person seen from behind sits on a sofa holding a plain smartphone, the screen turned away and showing only a soft blue glow, a small lamp and a cardboard parcel on a side table, nobody facing the camera. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/parcours-erp",
+      "fichier": "parcours-erp.jpg",
+      "page": "parcours",
+      "emplacement": "Étape 2 du tour : la commande entre dans l'ERP",
+      "role": "carte-service",
+      "format": "16:10",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "écrans",
+        "visages"
+      ],
+      "consigne": "Over-the-shoulder view of a manager seen strictly from behind at a standing desk next to a stockroom, two monitors turned slightly away showing only a soft cyan glow, a trolley of plain cardboard parcels beside the desk, night. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/parcours-equipe",
+      "fichier": "parcours-equipe.jpg",
+      "page": "parcours",
+      "emplacement": "Étape 3 du tour : l'équipe reçoit la commande",
+      "role": "carte-service",
+      "format": "16:10",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "écrans"
+      ],
+      "consigne": "In a warehouse aisle, a picker seen from behind reaches up for a plain cardboard box on a steel shelf, a rugged smartphone strapped to the forearm with its screen not visible, cool blue light, shallow depth of field. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/parcours-scan",
+      "fichier": "parcours-scan.jpg",
+      "page": "parcours",
+      "emplacement": "Étape 4 du tour : scan et emballage",
+      "role": "carte-service",
+      "format": "16:10",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop"
+      ],
+      "consigne": "Top-down view of a packing table: two hands sealing a plain cardboard box with a tape gun, a handheld scanner and a stack of folded boxes beside it, a cyan rim light along the edge of the table, deep navy shadows. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/parcours-appel",
+      "fichier": "parcours-appel.jpg",
+      "page": "parcours",
+      "emplacement": "Étape 6 du tour : le client appelle",
+      "role": "carte-service",
+      "format": "16:10",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "écrans"
+      ],
+      "consigne": "A customer service agent seen strictly from behind wearing a lightweight headset, sitting at a tidy desk facing a large window with soft city lights at night, a monitor glow blurred at the edge of the frame. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "grok/demo-rencontre",
+      "fichier": "demo-rencontre.jpg",
+      "page": "demonstration",
+      "emplacement": "Page Démonstration : à côté du récapitulatif",
+      "role": "carte-service",
+      "format": "16:10",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "écrans",
+        "visages"
+      ],
+      "consigne": "In a small meeting room in the evening, two people seen strictly from behind sit at a table facing a large wall screen that shows only a soft abstract blue gradient, a laptop closed on the table, warm lamp and cool blue light. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

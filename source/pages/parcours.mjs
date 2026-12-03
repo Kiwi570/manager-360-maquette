@@ -1,6 +1,6 @@
 /* Le tour d'une commande : ouverture photo avec la ligne des six étapes que la commande parcourt,
    puis six chapitres, avec un sommaire collant (mini-anneau « étape n sur 6 ») sur grand écran. */
-import { html } from '../../outils/gabarit.mjs';
+import { html, brut } from '../../outils/gabarit.mjs';
 import { ecran, icone } from '../gabarits/ecrans.mjs';
 
 export const page = { cle: 'parcours', fichier: 'parcours', imagePartage: 'grok/parcours-ouverture-1280.webp' };
@@ -16,7 +16,7 @@ export default (c) => {
     <h1 class="ouv-titre" data-anime="gsap"><span class="ligne-masque"><span class="ouv-ligne">${c.t('parcours.tete.titre1')}</span></span><span class="ligne-masque"><span class="ouv-ligne"><em>${c.t('parcours.tete.titre2')}</em></span></span></h1>
     <p class="par-intro ouv-apparait" data-anime="gsap">${c.t('parcours.tete.texte')}</p>
     <p class="par-info ouv-apparait" data-anime="gsap" data-info-cle>${c.t('parcours.tete.info')}</p>
-    <p class="ouv-apparait" data-anime="gsap">${c.lien('demonstration', { classe: 'bouton', texte: c.t('parcours.tete.action'), attrs: 'data-action-principale data-survol="magnetique"' })}</p>
+    <p class="par-actions ouv-apparait" data-anime="gsap">${c.lien('demonstration', { classe: 'bouton', texte: c.t('parcours.tete.action'), attrs: 'data-action-principale data-survol="magnetique"' })}<button type="button" class="bouton bouton--contour" data-par-lancer data-libelle-lancer="${c.s('parcours.tete.lancer')}" data-libelle-rejouer="${c.s('parcours.tete.relancer')}">${brut('<svg class="icone-lecture" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>')}<span data-libelle-bouton>${c.t('parcours.tete.lancer')}</span></button></p>
   </div>
   <div class="conteneur par-ligne-cadre">
     <div class="par-ligne-rail" data-effet="ligne-commande">

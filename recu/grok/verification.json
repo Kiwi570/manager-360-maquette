@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-03T14:38:51.043Z",
+  "date": "2026-12-03T17:43:52.708Z",
   "plan": "/home/claude/manager-360-maquette/plan-images.json",
-  "attendus": 14,
-  "recus": 14,
+  "attendus": 20,
+  "recus": 20,
   "planches": [
     "planche.jpg"
   ],
@@ -14,35 +14,77 @@
       "problemes": [
         "ratio 0.56 au lieu de 784×1168"
       ],
-      "consigne_corrigee": "A vast modern fulfilment warehouse at night seen from a high mezzanine, long straight aisles of tall steel shelving with neatly stacked plain cardboard boxes receding into darkness, thin cyan and blue light strips along the aisles, the left half of the frame dark and calm, nobody in the frame. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+      "consigne_corrigee": "(consigne d'origine introuvable : relancer grok.mjs) Generate in portrait format, 784×1168 pixels."
     },
     {
       "fichier": "accueil-entrepot.jpg",
       "problemes": [
         "ratio 1.78 au lieu de 1168×784"
       ],
-      "consigne_corrigee": "Low angle along a single warehouse aisle, tall steel racks filled with plain cardboard boxes on both sides, a narrow beam of cyan light on the polished concrete floor, deep navy shadows, the left half of the frame calm and dark, nobody in the frame. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+      "consigne_corrigee": "(consigne d'origine introuvable : relancer grok.mjs) Generate in landscape format, 1168×784 pixels."
     },
     {
       "fichier": "accueil-final.jpg",
       "problemes": [
         "ratio 1.78 au lieu de 1168×784"
       ],
-      "consigne_corrigee": "A single sealed plain cardboard parcel sitting on a steel roller conveyor at night, a cyan rim light outlining it, the rest of the warehouse dissolved in deep navy darkness, generous empty space on the left, nobody in the frame. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+      "consigne_corrigee": "(consigne d'origine introuvable : relancer grok.mjs) Generate in landscape format, 1168×784 pixels."
     },
     {
       "fichier": "systemes-ouverture.jpg",
       "problemes": [
         "ratio 1.78 au lieu de 1168×784"
       ],
-      "consigne_corrigee": "Wide view of a modern open-plan space where a small office meets a stockroom: on the left desks with monitors facing away, on the right steel shelves of plain cardboard boxes, a packing table in the middle, blue-hour light through tall windows, the subject spread across the middle band of the frame, nobody in the frame. Panoramic composition, aspect ratio 21:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+      "consigne_corrigee": "(consigne d'origine introuvable : relancer grok.mjs) Generate in landscape format, 1168×784 pixels."
     },
     {
       "fichier": "parcours-ouverture-mobile.jpg",
       "problemes": [
         "ratio 0.56 au lieu de 784×1168"
       ],
-      "consigne_corrigee": "Close-up of a freshly taped plain cardboard parcel on a packing table on the right of the frame, a blank white shipping label on top, a roll of tape and a handheld scanner beside it, the parcel outlined by a cyan rim light, dark navy background, calm empty space on the left. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+      "consigne_corrigee": "(consigne d'origine introuvable : relancer grok.mjs) Generate in portrait format, 784×1168 pixels."
+    },
+    {
+      "fichier": "parcours-commande.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "In a calm living room in the evening, a person seen from behind sits on a sofa holding a plain smartphone, the screen turned away and showing only a soft blue glow, a small lamp and a cardboard parcel on a side table, nobody facing the camera. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "parcours-erp.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "Over-the-shoulder view of a manager seen strictly from behind at a standing desk next to a stockroom, two monitors turned slightly away showing only a soft cyan glow, a trolley of plain cardboard parcels beside the desk, night. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "parcours-equipe.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "In a warehouse aisle, a picker seen from behind reaches up for a plain cardboard box on a steel shelf, a rugged smartphone strapped to the forearm with its screen not visible, cool blue light, shallow depth of field. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "parcours-scan.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "Top-down view of a packing table: two hands sealing a plain cardboard box with a tape gun, a handheld scanner and a stack of folded boxes beside it, a cyan rim light along the edge of the table, deep navy shadows. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "parcours-appel.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A customer service agent seen strictly from behind wearing a lightweight headset, sitting at a tidy desk facing a large window with soft city lights at night, a monitor glow blurred at the edge of the frame. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "demo-rencontre.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "In a small meeting room in the evening, two people seen strictly from behind sit at a table facing a large wall screen that shows only a soft abstract blue gradient, a laptop closed on the table, warm lamp and cool blue light. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
     }
   ],
   "images": [
@@ -66,18 +108,11 @@
       "problemes": [
         "ratio 0.56 au lieu de 784×1168"
       ],
-      "indications": [
-        "mains : 0, doigts reconnus - (indicatif, à regarder)"
-      ],
+      "indications": [],
       "largeur": 1008,
       "hauteur": 1792,
       "boites": [],
-      "mains": {
-        "annoncees": true,
-        "vues": 0,
-        "doigts": []
-      },
-      "consigne_corrigee": "A vast modern fulfilment warehouse at night seen from a high mezzanine, long straight aisles of tall steel shelving with neatly stacked plain cardboard boxes receding into darkness, thin cyan and blue light strips along the aisles, the left half of the frame dark and calm, nobody in the frame. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+      "consigne_corrigee": "(consigne d'origine introuvable : relancer grok.mjs) Generate in portrait format, 784×1168 pixels."
     },
     {
       "nom": "grok/systeme-site",
@@ -88,8 +123,8 @@
       "indications": [
         "mains : 0, doigts reconnus - (indicatif, à regarder)"
       ],
-      "largeur": 1728,
-      "hauteur": 1152,
+      "largeur": 1700,
+      "hauteur": 1133,
       "boites": [],
       "mains": {
         "annoncees": true,
@@ -103,17 +138,10 @@
       "fichier": "systeme-erp.jpg",
       "priorite": "Indispensable",
       "problemes": [],
-      "indications": [
-        "mains : 0, doigts reconnus - (indicatif, à regarder)"
-      ],
+      "indications": [],
       "largeur": 1728,
       "hauteur": 1152,
-      "boites": [],
-      "mains": {
-        "annoncees": true,
-        "vues": 0,
-        "doigts": []
-      }
+      "boites": []
     },
     {
       "nom": "grok/systeme-applis",
@@ -121,17 +149,10 @@
       "fichier": "systeme-applis.jpg",
       "priorite": "Indispensable",
       "problemes": [],
-      "indications": [
-        "mains : 0, doigts reconnus - (indicatif, à regarder)"
-      ],
+      "indications": [],
       "largeur": 1728,
       "hauteur": 1152,
-      "boites": [],
-      "mains": {
-        "annoncees": true,
-        "vues": 0,
-        "doigts": []
-      }
+      "boites": []
     },
     {
       "nom": "grok/systeme-preparation",
@@ -157,17 +178,10 @@
       "fichier": "systeme-standard.jpg",
       "priorite": "Indispensable",
       "problemes": [],
-      "indications": [
-        "mains : 0, doigts reconnus - (indicatif, à regarder)"
-      ],
+      "indications": [],
       "largeur": 1728,
       "hauteur": 1152,
-      "boites": [],
-      "mains": {
-        "annoncees": true,
-        "vues": 0,
-        "doigts": []
-      }
+      "boites": []
     },
     {
       "nom": "grok/systeme-crm",
@@ -195,18 +209,11 @@
       "problemes": [
         "ratio 1.78 au lieu de 1168×784"
       ],
-      "indications": [
-        "mains : 0, doigts reconnus - (indicatif, à regarder)"
-      ],
+      "indications": [],
       "largeur": 1792,
       "hauteur": 1008,
       "boites": [],
-      "mains": {
-        "annoncees": true,
-        "vues": 0,
-        "doigts": []
-      },
-      "consigne_corrigee": "Low angle along a single warehouse aisle, tall steel racks filled with plain cardboard boxes on both sides, a narrow beam of cyan light on the polished concrete floor, deep navy shadows, the left half of the frame calm and dark, nobody in the frame. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+      "consigne_corrigee": "(consigne d'origine introuvable : relancer grok.mjs) Generate in landscape format, 1168×784 pixels."
     },
     {
       "nom": "grok/accueil-final",
@@ -216,18 +223,11 @@
       "problemes": [
         "ratio 1.78 au lieu de 1168×784"
       ],
-      "indications": [
-        "mains : 0, doigts reconnus - (indicatif, à regarder)"
-      ],
-      "largeur": 1792,
-      "hauteur": 1008,
+      "indications": [],
+      "largeur": 1760,
+      "hauteur": 990,
       "boites": [],
-      "mains": {
-        "annoncees": true,
-        "vues": 0,
-        "doigts": []
-      },
-      "consigne_corrigee": "A single sealed plain cardboard parcel sitting on a steel roller conveyor at night, a cyan rim light outlining it, the rest of the warehouse dissolved in deep navy darkness, generous empty space on the left, nobody in the frame. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+      "consigne_corrigee": "(consigne d'origine introuvable : relancer grok.mjs) Generate in landscape format, 1168×784 pixels."
     },
     {
       "nom": "grok/systemes-ouverture",
@@ -237,18 +237,11 @@
       "problemes": [
         "ratio 1.78 au lieu de 1168×784"
       ],
-      "indications": [
-        "mains : 0, doigts reconnus - (indicatif, à regarder)"
-      ],
+      "indications": [],
       "largeur": 1792,
       "hauteur": 1008,
       "boites": [],
-      "mains": {
-        "annoncees": true,
-        "vues": 0,
-        "doigts": []
-      },
-      "consigne_corrigee": "Wide view of a modern open-plan space where a small office meets a stockroom: on the left desks with monitors facing away, on the right steel shelves of plain cardboard boxes, a packing table in the middle, blue-hour light through tall windows, the subject spread across the middle band of the frame, nobody in the frame. Panoramic composition, aspect ratio 21:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+      "consigne_corrigee": "(consigne d'origine introuvable : relancer grok.mjs) Generate in landscape format, 1168×784 pixels."
     },
     {
       "nom": "grok/parcours-ouverture",
@@ -270,18 +263,11 @@
       "problemes": [
         "ratio 0.56 au lieu de 784×1168"
       ],
-      "indications": [
-        "mains : 0, doigts reconnus - (indicatif, à regarder)"
-      ],
+      "indications": [],
       "largeur": 1008,
       "hauteur": 1792,
       "boites": [],
-      "mains": {
-        "annoncees": true,
-        "vues": 0,
-        "doigts": []
-      },
-      "consigne_corrigee": "Close-up of a freshly taped plain cardboard parcel on a packing table on the right of the frame, a blank white shipping label on top, a roll of tape and a handheld scanner beside it, the parcel outlined by a cyan rim light, dark navy background, calm empty space on the left. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+      "consigne_corrigee": "(consigne d'origine introuvable : relancer grok.mjs) Generate in portrait format, 784×1168 pixels."
     },
     {
       "nom": "grok/parcours-livraison",
@@ -289,17 +275,136 @@
       "fichier": "parcours-livraison.jpg",
       "priorite": "Conseillée",
       "problemes": [],
+      "indications": [],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": []
+    },
+    {
+      "nom": "grok/parcours-commande",
+      "attendu": "parcours-commande.jpg",
+      "fichier": "parcours-commande.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
       "indications": [
         "mains : 0, doigts reconnus - (indicatif, à regarder)"
       ],
-      "largeur": 1728,
-      "hauteur": 1152,
+      "largeur": 1792,
+      "hauteur": 1008,
       "boites": [],
       "mains": {
         "annoncees": true,
         "vues": 0,
         "doigts": []
-      }
+      },
+      "consigne_corrigee": "In a calm living room in the evening, a person seen from behind sits on a sofa holding a plain smartphone, the screen turned away and showing only a soft blue glow, a small lamp and a cardboard parcel on a side table, nobody facing the camera. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/parcours-erp",
+      "attendu": "parcours-erp.jpg",
+      "fichier": "parcours-erp.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Over-the-shoulder view of a manager seen strictly from behind at a standing desk next to a stockroom, two monitors turned slightly away showing only a soft cyan glow, a trolley of plain cardboard parcels beside the desk, night. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/parcours-equipe",
+      "attendu": "parcours-equipe.jpg",
+      "fichier": "parcours-equipe.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "In a warehouse aisle, a picker seen from behind reaches up for a plain cardboard box on a steel shelf, a rugged smartphone strapped to the forearm with its screen not visible, cool blue light, shallow depth of field. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/parcours-scan",
+      "attendu": "parcours-scan.jpg",
+      "fichier": "parcours-scan.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "Top-down view of a packing table: two hands sealing a plain cardboard box with a tape gun, a handheld scanner and a stack of folded boxes beside it, a cyan rim light along the edge of the table, deep navy shadows. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/parcours-appel",
+      "attendu": "parcours-appel.jpg",
+      "fichier": "parcours-appel.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A customer service agent seen strictly from behind wearing a lightweight headset, sitting at a tidy desk facing a large window with soft city lights at night, a monitor glow blurred at the edge of the frame. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/demo-rencontre",
+      "attendu": "demo-rencontre.jpg",
+      "fichier": "demo-rencontre.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "In a small meeting room in the evening, two people seen strictly from behind sit at a table facing a large wall screen that shows only a soft abstract blue gradient, a laptop closed on the table, warm lamp and cool blue light. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. Seen strictly from behind, face never visible, head turned away, or cropped at the shoulders. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
     }
   ]
 }

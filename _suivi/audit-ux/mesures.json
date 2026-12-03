@@ -1,0 +1,567 @@
+{
+ "ordi /": {
+  "ecrans": 11.8,
+  "mots": 687,
+  "rep": {
+   "Site de vente": 6,
+   "ERP": 8,
+   "Applications": 5,
+   "Préparation": 6,
+   "Standard": 8,
+   "CRM": 9
+  },
+  "ctas": 3,
+  "imgs": [
+   "accueil-ouverture",
+   "systeme-site",
+   "systeme-erp",
+   "systeme-applis",
+   "systeme-preparation",
+   "systeme-standard",
+   "systeme-crm",
+   "accueil-entrepot",
+   "accueil-final"
+  ],
+  "tailles": {
+   "13": 97,
+   "14": 16,
+   "15": 33,
+   "17": 7,
+   "18": 67,
+   "19": 2,
+   "20": 9,
+   "21": 3,
+   "25": 6,
+   "29": 1,
+   "34": 4,
+   "40": 6,
+   "52": 33,
+   "58": 2,
+   "67": 8,
+   "74": 1,
+   "78": 3,
+   "89": 3,
+   "90": 1,
+   "96": 1
+  },
+  "sections": [
+   {
+    "id": "debut",
+    "h": 900,
+    "fond": "rgb(6, 22, 58)"
+   },
+   {
+    "id": "principe",
+    "h": 721,
+    "fond": "rgb(243, 247, 253)"
+   },
+   {
+    "id": "systemes",
+    "h": 1879,
+    "fond": "rgb(243, 247, 253)"
+   },
+   {
+    "id": "tour",
+    "h": 2970,
+    "fond": "rgb(6, 22, 58)"
+   },
+   {
+    "id": "tableau",
+    "h": 1133,
+    "fond": "rgb(243, 247, 253)"
+   },
+   {
+    "id": "appli",
+    "h": 974,
+    "fond": "rgb(6, 22, 58)"
+   },
+   {
+    "id": "composer",
+    "h": 836,
+    "fond": "rgb(243, 247, 253)"
+   },
+   {
+    "id": "fin",
+    "h": 828,
+    "fond": "rgb(6, 22, 58)"
+   }
+  ]
+ },
+ "ordi /systemes": {
+  "ecrans": 8.1,
+  "mots": 492,
+  "rep": {
+   "Site de vente": 2,
+   "ERP": 4,
+   "Applications": 2,
+   "Préparation": 3,
+   "Standard": 3,
+   "CRM": 4
+  },
+  "ctas": 8,
+  "imgs": [
+   "systemes-ouverture",
+   "systeme-site",
+   "systeme-erp",
+   "systeme-applis",
+   "systeme-preparation",
+   "systeme-standard",
+   "systeme-crm"
+  ],
+  "tailles": {
+   "13": 23,
+   "14": 38,
+   "15": 1,
+   "17": 2,
+   "18": 27,
+   "20": 7,
+   "21": 1,
+   "27": 6,
+   "67": 10,
+   "70": 1,
+   "86": 2,
+   "90": 6
+  },
+  "sections": [
+   {
+    "id": "debut",
+    "h": 1159,
+    "fond": "rgb(6, 22, 58)"
+   },
+   {
+    "id": "site",
+    "h": 837,
+    "fond": "rgb(243, 247, 253)"
+   },
+   {
+    "id": "erp",
+    "h": 772,
+    "fond": "rgb(6, 22, 58)"
+   },
+   {
+    "id": "applis",
+    "h": 900,
+    "fond": "rgb(6, 22, 58)"
+   },
+   {
+    "id": "preparation",
+    "h": 773,
+    "fond": "rgb(243, 247, 253)"
+   },
+   {
+    "id": "standard",
+    "h": 875,
+    "fond": "rgb(6, 22, 58)"
+   },
+   {
+    "id": "crm",
+    "h": 900,
+    "fond": "rgb(6, 22, 58)"
+   },
+   {
+    "id": "ensemble",
+    "h": 660,
+    "fond": "rgb(243, 247, 253)"
+   }
+  ]
+ },
+ "ordi /parcours": {
+  "ecrans": 5.8,
+  "mots": 379,
+  "rep": {
+   "Site de vente": 2,
+   "ERP": 5,
+   "Applications": 4,
+   "Préparation": 3,
+   "Standard": 3,
+   "CRM": 2
+  },
+  "ctas": 2,
+  "imgs": [
+   "parcours-ouverture",
+   "systeme-site",
+   "systeme-erp",
+   "systeme-applis",
+   "systeme-preparation",
+   "parcours-livraison",
+   "systeme-standard",
+   "accueil-entrepot"
+  ],
+  "tailles": {
+   "13": 54,
+   "14": 1,
+   "15": 7,
+   "17": 2,
+   "18": 42,
+   "20": 1,
+   "21": 1,
+   "35": 1,
+   "48": 8,
+   "86": 2,
+   "89": 2
+  },
+  "sections": [
+   {
+    "id": "debut",
+    "h": 900,
+    "fond": "rgb(6, 22, 58)"
+   },
+   {
+    "id": "par-corps",
+    "h": 3081,
+    "fond": "rgb(243, 247, 253)"
+   },
+   {
+    "id": "fin",
+    "h": 828,
+    "fond": "rgb(6, 22, 58)"
+   }
+  ]
+ },
+ "ordi /demonstration": {
+  "ecrans": 2.4,
+  "mots": 136,
+  "rep": {
+   "Site de vente": 2,
+   "ERP": 2,
+   "Applications": 2,
+   "Préparation": 2,
+   "Standard": 2,
+   "CRM": 2
+  },
+  "ctas": 0,
+  "imgs": [
+   "systeme-preparation",
+   "parcours-livraison"
+  ],
+  "tailles": {
+   "13": 2,
+   "15": 5,
+   "18": 23,
+   "19": 1,
+   "20": 2,
+   "32": 3,
+   "72": 2,
+   "90": 1
+  },
+  "sections": [
+   {
+    "id": "debut",
+    "h": 1288,
+    "fond": "rgb(6, 22, 58)"
+   },
+   {
+    "id": "avant",
+    "h": 507,
+    "fond": "rgb(243, 247, 253)"
+   }
+  ]
+ },
+ "ordi /404": {
+  "ecrans": 1.4,
+  "mots": 32,
+  "rep": {
+   "Site de vente": 0,
+   "ERP": 0,
+   "Applications": 0,
+   "Préparation": 0,
+   "Standard": 0,
+   "CRM": 0
+  },
+  "ctas": 0,
+  "imgs": [],
+  "tailles": {
+   "18": 4,
+   "67": 2,
+   "90": 1
+  },
+  "sections": [
+   {
+    "id": "debut",
+    "h": 900,
+    "fond": "rgb(6, 22, 58)"
+   }
+  ]
+ },
+ "tel /": {
+  "ecrans": 15.5,
+  "mots": 762,
+  "rep": {
+   "Site de vente": 5,
+   "ERP": 9,
+   "Applications": 5,
+   "Préparation": 5,
+   "Standard": 5,
+   "CRM": 7
+  },
+  "ctas": 3,
+  "imgs": [
+   "accueil-ouverture",
+   "systeme-site",
+   "systeme-erp",
+   "systeme-applis",
+   "systeme-preparation",
+   "systeme-standard",
+   "systeme-crm",
+   "accueil-entrepot",
+   "accueil-final"
+  ],
+  "tailles": {
+   "13": 55,
+   "14": 15,
+   "15": 22,
+   "16": 66,
+   "17": 13,
+   "20": 6,
+   "21": 6,
+   "24": 4,
+   "26": 6,
+   "28": 33,
+   "29": 1,
+   "32": 2,
+   "34": 8,
+   "35": 1,
+   "41": 3,
+   "42": 2,
+   "51": 1,
+   "54": 1
+  },
+  "sections": [
+   {
+    "id": "debut",
+    "h": 891,
+    "fond": "rgb(6, 22, 58)"
+   },
+   {
+    "id": "principe",
+    "h": 539,
+    "fond": "rgb(243, 247, 253)"
+   },
+   {
+    "id": "systemes",
+    "h": 3997,
+    "fond": "rgb(243, 247, 253)"
+   },
+   {
+    "id": "tour",
+    "h": 2019,
+    "fond": "rgb(6, 22, 58)"
+   },
+   {
+    "id": "tableau",
+    "h": 1311,
+    "fond": "rgb(243, 247, 253)"
+   },
+   {
+    "id": "appli",
+    "h": 1371,
+    "fond": "rgb(6, 22, 58)"
+   },
+   {
+    "id": "composer",
+    "h": 1216,
+    "fond": "rgb(243, 247, 253)"
+   },
+   {
+    "id": "fin",
+    "h": 776,
+    "fond": "rgb(6, 22, 58)"
+   }
+  ]
+ },
+ "tel /systemes": {
+  "ecrans": 9.7,
+  "mots": 492,
+  "rep": {
+   "Site de vente": 2,
+   "ERP": 4,
+   "Applications": 2,
+   "Préparation": 3,
+   "Standard": 3,
+   "CRM": 4
+  },
+  "ctas": 8,
+  "imgs": [
+   "systemes-ouverture",
+   "systeme-site",
+   "systeme-erp",
+   "systeme-applis",
+   "systeme-preparation",
+   "systeme-standard",
+   "systeme-crm"
+  ],
+  "tailles": {
+   "13": 23,
+   "14": 44,
+   "15": 1,
+   "16": 21,
+   "17": 10,
+   "18": 6,
+   "34": 9,
+   "37": 2,
+   "42": 1,
+   "48": 6
+  },
+  "sections": [
+   {
+    "id": "debut",
+    "h": 823,
+    "fond": "rgb(6, 22, 58)"
+   },
+   {
+    "id": "site",
+    "h": 1061,
+    "fond": "rgb(243, 247, 253)"
+   },
+   {
+    "id": "erp",
+    "h": 1003,
+    "fond": "rgb(6, 22, 58)"
+   },
+   {
+    "id": "applis",
+    "h": 844,
+    "fond": "rgb(6, 22, 58)"
+   },
+   {
+    "id": "preparation",
+    "h": 947,
+    "fond": "rgb(243, 247, 253)"
+   },
+   {
+    "id": "standard",
+    "h": 956,
+    "fond": "rgb(6, 22, 58)"
+   },
+   {
+    "id": "crm",
+    "h": 844,
+    "fond": "rgb(6, 22, 58)"
+   },
+   {
+    "id": "ensemble",
+    "h": 742,
+    "fond": "rgb(243, 247, 253)"
+   }
+  ]
+ },
+ "tel /parcours": {
+  "ecrans": 8.4,
+  "mots": 344,
+  "rep": {
+   "Site de vente": 2,
+   "ERP": 4,
+   "Applications": 4,
+   "Préparation": 3,
+   "Standard": 3,
+   "CRM": 2
+  },
+  "ctas": 2,
+  "imgs": [
+   "parcours-ouverture",
+   "systeme-site",
+   "systeme-erp",
+   "systeme-applis",
+   "systeme-preparation",
+   "parcours-livraison",
+   "systeme-standard",
+   "accueil-entrepot"
+  ],
+  "tailles": {
+   "13": 54,
+   "14": 1,
+   "15": 7,
+   "16": 29,
+   "17": 4,
+   "18": 6,
+   "30": 6,
+   "37": 2,
+   "42": 4
+  },
+  "sections": [
+   {
+    "id": "debut",
+    "h": 644,
+    "fond": "rgb(6, 22, 58)"
+   },
+   {
+    "id": "par-corps",
+    "h": 4633,
+    "fond": "rgb(243, 247, 253)"
+   },
+   {
+    "id": "fin",
+    "h": 776,
+    "fond": "rgb(6, 22, 58)"
+   }
+  ]
+ },
+ "tel /demonstration": {
+  "ecrans": 4.9,
+  "mots": 136,
+  "rep": {
+   "Site de vente": 2,
+   "ERP": 2,
+   "Applications": 2,
+   "Préparation": 2,
+   "Standard": 2,
+   "CRM": 2
+  },
+  "ctas": 0,
+  "imgs": [
+   "systeme-preparation",
+   "parcours-livraison"
+  ],
+  "tailles": {
+   "13": 2,
+   "15": 5,
+   "16": 23,
+   "17": 1,
+   "19": 1,
+   "20": 1,
+   "22": 2,
+   "24": 1,
+   "37": 2,
+   "51": 1
+  },
+  "sections": [
+   {
+    "id": "debut",
+    "h": 2084,
+    "fond": "rgb(6, 22, 58)"
+   },
+   {
+    "id": "avant",
+    "h": 1087,
+    "fond": "rgb(243, 247, 253)"
+   }
+  ]
+ },
+ "tel /404": {
+  "ecrans": 2,
+  "mots": 32,
+  "rep": {
+   "Site de vente": 0,
+   "ERP": 0,
+   "Applications": 0,
+   "Préparation": 0,
+   "Standard": 0,
+   "CRM": 0
+  },
+  "ctas": 0,
+  "imgs": [],
+  "tailles": {
+   "16": 3,
+   "18": 1,
+   "34": 2,
+   "48": 1
+  },
+  "sections": [
+   {
+    "id": "debut",
+    "h": 726,
+    "fond": "rgb(6, 22, 58)"
+   }
+  ]
+ }
+}

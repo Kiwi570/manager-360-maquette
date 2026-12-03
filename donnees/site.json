@@ -3,7 +3,7 @@
   "adresse": "https://manager-360-maquette.vercel.app",
   "siteActuel": "manager-360.com",
   "connexion": "https://manager-360.com/",
-  "version": 1,
+  "version": 2,
   "langues": ["fr"],
   "navigation": ["accueil", "systemes", "parcours", "demonstration"],
   "actionEntete": { "page": "demonstration" },

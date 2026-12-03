@@ -1,6 +1,6 @@
 {
   "dossier": "/home/claude/manager-360-maquette/recu/grok",
-  "date": "2026-12-03T15:10:06.364Z",
+  "date": "2026-12-03T17:48:18.436Z",
   "detection": "mesures sharp seulement",
   "planches": [
     "planche.jpg"
@@ -268,6 +268,320 @@
       ]
     },
     {
+      "fichier": "demo-rencontre.jpg",
+      "nom": "demo-rencontre",
+      "drapeau": null,
+      "largeur": 1700,
+      "hauteur": 956,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 294143,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 22.2,
+        "l": 96.9,
+        "h": 66.7,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        53,
+        54
+      ],
+      "cadrage_css": "53% 54%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.65,
+          "ton": "sombre",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "droite",
+          "score": 0.48,
+          "ton": "sombre",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "gauche",
+          "score": 0.43,
+          "ton": "sombre",
+          "recouvre_sujet": 0.67
+        },
+        {
+          "cote": "bas",
+          "score": 0.43,
+          "ton": "sombre",
+          "recouvre_sujet": 0.66
+        }
+      ],
+      "qualite": {
+        "nettete": 8.5,
+        "bruit": 0.35,
+        "compression": 0.89,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "713232303232b233",
+      "drapeaux": [
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "parcours-appel.jpg",
+      "nom": "parcours-appel",
+      "drapeau": null,
+      "largeur": 1792,
+      "hauteur": 1008,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 287538,
+      "transparence": false,
+      "sujet": {
+        "x": 31.3,
+        "y": 11.1,
+        "l": 68.8,
+        "h": 72.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        60,
+        52
+      ],
+      "cadrage_css": "60% 52%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.6,
+          "ton": "sombre",
+          "recouvre_sujet": 0.16
+        },
+        {
+          "cote": "haut",
+          "score": 0.53,
+          "ton": "sombre",
+          "recouvre_sujet": 0.47
+        },
+        {
+          "cote": "bas",
+          "score": 0.46,
+          "ton": "sombre",
+          "recouvre_sujet": 0.36
+        },
+        {
+          "cote": "droite",
+          "score": 0.08,
+          "ton": "sombre",
+          "recouvre_sujet": 0.72
+        }
+      ],
+      "qualite": {
+        "nettete": 12.6,
+        "bruit": 0.39,
+        "compression": 1.25,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "7af6696de92d0ecc",
+      "drapeaux": []
+    },
+    {
+      "fichier": "parcours-commande.jpg",
+      "nom": "parcours-commande",
+      "drapeau": null,
+      "largeur": 1700,
+      "hauteur": 956,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 316666,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 38.9,
+        "l": 93.8,
+        "h": 33.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        77,
+        57
+      ],
+      "cadrage_css": "77% 57%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.74,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.63,
+          "ton": "sombre",
+          "recouvre_sujet": 0.19
+        },
+        {
+          "cote": "gauche",
+          "score": 0.57,
+          "ton": "sombre",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "droite",
+          "score": 0.51,
+          "ton": "sombre",
+          "recouvre_sujet": 0.31
+        }
+      ],
+      "qualite": {
+        "nettete": 7.8,
+        "bruit": 0.39,
+        "compression": 0.9,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "e5e5e5cdd7df9a23",
+      "drapeaux": [
+        "calme haut"
+      ]
+    },
+    {
+      "fichier": "parcours-equipe.jpg",
+      "nom": "parcours-equipe",
+      "drapeau": null,
+      "largeur": 1792,
+      "hauteur": 1008,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 355131,
+      "transparence": false,
+      "sujet": {
+        "x": 9.4,
+        "y": 5.6,
+        "l": 78.1,
+        "h": 94.4,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        41,
+        45
+      ],
+      "cadrage_css": "41% 45%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.32,
+          "ton": "sombre",
+          "recouvre_sujet": 0.78
+        },
+        {
+          "cote": "droite",
+          "score": 0.3,
+          "ton": "sombre",
+          "recouvre_sujet": 0.65
+        },
+        {
+          "cote": "gauche",
+          "score": 0.19,
+          "ton": "sombre",
+          "recouvre_sujet": 0.72
+        },
+        {
+          "cote": "haut",
+          "score": 0.17,
+          "ton": "sombre",
+          "recouvre_sujet": 0.66
+        }
+      ],
+      "qualite": {
+        "nettete": 17.4,
+        "bruit": 0.5,
+        "compression": 1.18,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "b5a9d99a849a988c",
+      "drapeaux": []
+    },
+    {
+      "fichier": "parcours-erp.jpg",
+      "nom": "parcours-erp",
+      "drapeau": null,
+      "largeur": 1792,
+      "hauteur": 1008,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 296271,
+      "transparence": false,
+      "sujet": {
+        "x": 12.5,
+        "y": 16.7,
+        "l": 65.6,
+        "h": 44.4,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        52,
+        40
+      ],
+      "cadrage_css": "52% 40%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.63,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.59,
+          "ton": "sombre",
+          "recouvre_sujet": 0.31
+        },
+        {
+          "cote": "haut",
+          "score": 0.55,
+          "ton": "sombre",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "droite",
+          "score": 0.47,
+          "ton": "sombre",
+          "recouvre_sujet": 0.2
+        }
+      ],
+      "qualite": {
+        "nettete": 11.6,
+        "bruit": 0.38,
+        "compression": 1.36,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "cad8dcb0b49c9094",
+      "drapeaux": []
+    },
+    {
       "fichier": "parcours-livraison.jpg",
       "nom": "parcours-livraison",
       "drapeau": null,
@@ -460,6 +774,70 @@
       "empreinte": "ece9eddcf8f3e1e0",
       "drapeaux": [
         "calme gauche/bas"
+      ]
+    },
+    {
+      "fichier": "parcours-scan.jpg",
+      "nom": "parcours-scan",
+      "drapeau": null,
+      "largeur": 1792,
+      "hauteur": 1008,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 315941,
+      "transparence": false,
+      "sujet": {
+        "x": 15.6,
+        "y": 5.6,
+        "l": 68.8,
+        "h": 61.1,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        58,
+        46
+      ],
+      "cadrage_css": "58% 46%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.67,
+          "ton": "sombre",
+          "recouvre_sujet": 0.03
+        },
+        {
+          "cote": "gauche",
+          "score": 0.54,
+          "ton": "sombre",
+          "recouvre_sujet": 0.37
+        },
+        {
+          "cote": "haut",
+          "score": 0.53,
+          "ton": "sombre",
+          "recouvre_sujet": 0.58
+        },
+        {
+          "cote": "droite",
+          "score": 0.49,
+          "ton": "sombre",
+          "recouvre_sujet": 0.37
+        }
+      ],
+      "qualite": {
+        "nettete": 27.3,
+        "bruit": 0.54,
+        "compression": 1.27,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "9592f4f4b8cb96b2",
+      "drapeaux": [
+        "calme bas"
       ]
     },
     {

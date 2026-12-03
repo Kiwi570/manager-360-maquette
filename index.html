@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/rubik-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/heebo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#06163a">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -122,44 +122,61 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       </p>
       <p class="hero-info hero-apparait" data-anime="gsap" data-info-cle><span class="hero-info-pastille">6</span>6 systèmes réunis</p>
     </div>
-    <div class="orbite" role="img" aria-label="L&#39;anneau Manager 360 et ses six systèmes : site de vente, ERP, applications, préparation, standard VoIP et CRM">
+    <div class="hero-objet">
+    <div class="orbite" data-grille="manipuler" data-orbite>
       <svg class="orbite-traces" viewBox="0 0 600 600" aria-hidden="true">
         <ellipse class="orbite-ellipse" cx="300" cy="300" rx="286" ry="250"/>
         <ellipse class="orbite-ellipse orbite-ellipse--2" cx="300" cy="300" rx="230" ry="196" transform="rotate(-24 300 300)"/>
       </svg>
       <div class="orbite-anneau" data-iris-centre="disque">
-        <div class="orbite-tourne" data-effet="anneau-defile"><svg class="orbite-svg" viewBox="0 0 120 120" aria-hidden="true"><path class="arc arc-haut" d="M25 42a40 40 0 0 1 68-16" fill="none" stroke="#1687ed" stroke-width="10" stroke-linecap="round"/><path class="arc arc-bas" d="M95 78a40 40 0 0 1-68 16" fill="none" stroke="#21c7ed" stroke-width="10" stroke-linecap="round"/><path class="pointe pointe-haut" d="m87 18 9 9-13 2" fill="none" stroke="#1687ed" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path class="pointe pointe-bas" d="m33 102-9-9 13-2" fill="none" stroke="#21c7ed" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <span class="orbite-360">360°</span>
+        <div class="orbite-tourne" data-effet="anneau-defile" aria-hidden="true"><svg class="orbite-svg" viewBox="0 0 120 120" aria-hidden="true"><path class="arc arc-haut" d="M25 42a40 40 0 0 1 68-16" fill="none" stroke="#1687ed" stroke-width="10" stroke-linecap="round"/><path class="arc arc-bas" d="M95 78a40 40 0 0 1-68 16" fill="none" stroke="#21c7ed" stroke-width="10" stroke-linecap="round"/><path class="pointe pointe-haut" d="m87 18 9 9-13 2" fill="none" stroke="#1687ed" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path class="pointe pointe-bas" d="m33 102-9-9 13-2" fill="none" stroke="#21c7ed" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="orbite-centre" aria-live="polite">
+          <span class="orbite-360" data-orbite-defaut>360°</span>
+          <span class="orbite-fiche" data-orbite-fiche="site" hidden><svg class="orbite-fiche-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h2l2.2 9.2a1 1 0 0 0 1 .8h7.6a1 1 0 0 0 1-.8L19.5 9H7.2" /><circle cx="10" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg><strong>Site de vente</strong><a href="/systemes#site" class="orbite-fiche-lien" data-libelle="Les six systèmes">Voir ce système</a></span><span class="orbite-fiche" data-orbite-fiche="erp" hidden><svg class="orbite-fiche-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg><strong>ERP</strong><a href="/systemes#erp" class="orbite-fiche-lien" data-libelle="Les six systèmes">Voir ce système</a></span><span class="orbite-fiche" data-orbite-fiche="applis" hidden><svg class="orbite-fiche-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10.5 18h3"/><path d="M10 8h4M10 11h4"/></svg><strong>Applications</strong><a href="/systemes#applis" class="orbite-fiche-lien" data-libelle="Les six systèmes">Voir ce système</a></span><span class="orbite-fiche" data-orbite-fiche="preparation" hidden><svg class="orbite-fiche-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6v12M7 6v12M10 6v12M14 6v12M16.5 6v12M20 6v12"/></svg><strong>Préparation</strong><a href="/systemes#preparation" class="orbite-fiche-lien" data-libelle="Les six systèmes">Voir ce système</a></span><span class="orbite-fiche" data-orbite-fiche="standard" hidden><svg class="orbite-fiche-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13v-1a7 7 0 0 1 14 0v1"/><rect x="3.5" y="13" width="4" height="6" rx="1.5"/><rect x="16.5" y="13" width="4" height="6" rx="1.5"/><path d="M18.5 19a3 3 0 0 1-3 2.5h-2"/></svg><strong>Standard VoIP</strong><a href="/systemes#standard" class="orbite-fiche-lien" data-libelle="Les six systèmes">Voir ce système</a></span><span class="orbite-fiche" data-orbite-fiche="crm" hidden><svg class="orbite-fiche-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg><strong>CRM</strong><a href="/systemes#crm" class="orbite-fiche-lien" data-libelle="Les six systèmes">Voir ce système</a></span>
+        </div>
       </div>
-      <ul class="orbite-modules" data-effet="orbite" aria-hidden="true">
-        <li class="orbite-module" style="--i:0"><svg class="orbite-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h2l2.2 9.2a1 1 0 0 0 1 .8h7.6a1 1 0 0 0 1-.8L19.5 9H7.2" /><circle cx="10" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg><span>Site de vente</span></li><li class="orbite-module" style="--i:1"><svg class="orbite-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg><span>ERP</span></li><li class="orbite-module" style="--i:2"><svg class="orbite-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10.5 18h3"/><path d="M10 8h4M10 11h4"/></svg><span>Applications</span></li><li class="orbite-module" style="--i:3"><svg class="orbite-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6v12M7 6v12M10 6v12M14 6v12M16.5 6v12M20 6v12"/></svg><span>Préparation</span></li><li class="orbite-module" style="--i:4"><svg class="orbite-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13v-1a7 7 0 0 1 14 0v1"/><rect x="3.5" y="13" width="4" height="6" rx="1.5"/><rect x="16.5" y="13" width="4" height="6" rx="1.5"/><path d="M18.5 19a3 3 0 0 1-3 2.5h-2"/></svg><span>Standard VoIP</span></li><li class="orbite-module" style="--i:5"><svg class="orbite-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg><span>CRM</span></li>
+      <ul class="orbite-modules" data-effet="orbite">
+        <li class="orbite-module" style="--i:0"><button type="button" class="orbite-bouton" data-orbite-choix="site" aria-pressed="false" aria-label="Site de vente en ligne"><svg class="orbite-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h2l2.2 9.2a1 1 0 0 0 1 .8h7.6a1 1 0 0 0 1-.8L19.5 9H7.2" /><circle cx="10" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg><span>Site de vente</span></button></li><li class="orbite-module" style="--i:1"><button type="button" class="orbite-bouton" data-orbite-choix="erp" aria-pressed="false" aria-label="ERP"><svg class="orbite-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg><span>ERP</span></button></li><li class="orbite-module" style="--i:2"><button type="button" class="orbite-bouton" data-orbite-choix="applis" aria-pressed="false" aria-label="Applications clients et préparation"><svg class="orbite-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10.5 18h3"/><path d="M10 8h4M10 11h4"/></svg><span>Applications</span></button></li><li class="orbite-module" style="--i:3"><button type="button" class="orbite-bouton" data-orbite-choix="preparation" aria-pressed="false" aria-label="Préparation de commandes"><svg class="orbite-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6v12M7 6v12M10 6v12M14 6v12M16.5 6v12M20 6v12"/></svg><span>Préparation</span></button></li><li class="orbite-module" style="--i:4"><button type="button" class="orbite-bouton" data-orbite-choix="standard" aria-pressed="false" aria-label="Standard téléphonique (VoIP)"><svg class="orbite-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13v-1a7 7 0 0 1 14 0v1"/><rect x="3.5" y="13" width="4" height="6" rx="1.5"/><rect x="16.5" y="13" width="4" height="6" rx="1.5"/><path d="M18.5 19a3 3 0 0 1-3 2.5h-2"/></svg><span>Standard VoIP</span></button></li><li class="orbite-module" style="--i:5"><button type="button" class="orbite-bouton" data-orbite-choix="crm" aria-pressed="false" aria-label="CRM et service client"><svg class="orbite-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg><span>CRM</span></button></li>
       </ul>
+    </div>
+    <p class="orbite-aide hero-apparait" data-anime="gsap"><span class="aide-souris">Cliquez une pastille, ou faites tourner l&#39;anneau.</span><span class="aide-doigt">Touchez une pastille, ou faites tourner l&#39;anneau du doigt.</span></p>
     </div>
   </div>
 </section>
-<section class="manifeste clair" id="principe">
-  <div class="conteneur manifeste-grille">
-    <p class="surtitre" data-anime>Le principe</p>
-    <h2 class="manifeste-texte" data-effet="manifeste">La commande arrive sur le site. L&#39;ERP la connaît. L&#39;équipe la reçoit, la scanne, l&#39;emballe. Le client suit sa commande. Et quand il appelle, le standard l&#39;oriente et le CRM garde le fil.</h2>
-    <ul class="manifeste-icones" data-visuel data-anime="cascade" aria-hidden="true"><li><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h2l2.2 9.2a1 1 0 0 0 1 .8h7.6a1 1 0 0 0 1-.8L19.5 9H7.2" /><circle cx="10" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg></li><li><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg></li><li><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10.5 18h3"/><path d="M10 8h4M10 11h4"/></svg></li><li><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6v12M7 6v12M10 6v12M14 6v12M16.5 6v12M20 6v12"/></svg></li><li><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13v-1a7 7 0 0 1 14 0v1"/><rect x="3.5" y="13" width="4" height="6" rx="1.5"/><rect x="16.5" y="13" width="4" height="6" rx="1.5"/><path d="M18.5 19a3 3 0 0 1-3 2.5h-2"/></svg></li><li><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></li></ul>
+<section class="rassemble clair" id="principe">
+  <div class="conteneur rassemble-grille">
+    <div class="rassemble-texte">
+      <p class="surtitre" data-anime>Le principe</p>
+      <h2 class="titre-section" data-anime="lignes">Six outils, <em>un seul système.</em></h2>
+      <p class="manifeste-texte" data-effet="manifeste">La commande arrive sur le site. L&#39;ERP la connaît. L&#39;équipe la reçoit, la scanne, l&#39;emballe. Le client suit sa commande. Et quand il appelle, le standard l&#39;oriente et le CRM garde le fil.</p>
+    </div>
+    <div class="rassemble-scene" data-visuel data-effet="rassemblement" aria-hidden="true">
+      <svg class="rassemble-rayons" viewBox="0 0 100 100"><path class="rassemble-rayon" pathLength="1" d="M50 50 L50.00 11.00"/><path class="rassemble-rayon" pathLength="1" d="M50 50 L83.77 30.50"/><path class="rassemble-rayon" pathLength="1" d="M50 50 L83.77 69.50"/><path class="rassemble-rayon" pathLength="1" d="M50 50 L50.00 89.00"/><path class="rassemble-rayon" pathLength="1" d="M50 50 L16.23 69.50"/><path class="rassemble-rayon" pathLength="1" d="M50 50 L16.23 30.50"/></svg>
+      <div class="rassemble-anneau" data-superpose><svg class="rassemble-svg" viewBox="0 0 120 120" aria-hidden="true"><path class="arc arc-haut" d="M25 42a40 40 0 0 1 68-16" fill="none" stroke="#1687ed" stroke-width="10" stroke-linecap="round"/><path class="arc arc-bas" d="M95 78a40 40 0 0 1-68 16" fill="none" stroke="#21c7ed" stroke-width="10" stroke-linecap="round"/><path class="pointe pointe-haut" d="m87 18 9 9-13 2" fill="none" stroke="#1687ed" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path class="pointe pointe-bas" d="m33 102-9-9 13-2" fill="none" stroke="#21c7ed" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>360°</span></div>
+      <div class="fenetre" style="--i:0" data-superpose><span class="fenetre-barre"><i></i><i></i><i></i></span><span class="fenetre-corps"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h2l2.2 9.2a1 1 0 0 0 1 .8h7.6a1 1 0 0 0 1-.8L19.5 9H7.2" /><circle cx="10" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg><b>Site de vente</b></span></div><div class="fenetre" style="--i:1" data-superpose><span class="fenetre-barre"><i></i><i></i><i></i></span><span class="fenetre-corps"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg><b>ERP</b></span></div><div class="fenetre" style="--i:2" data-superpose><span class="fenetre-barre"><i></i><i></i><i></i></span><span class="fenetre-corps"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10.5 18h3"/><path d="M10 8h4M10 11h4"/></svg><b>Applications</b></span></div><div class="fenetre" style="--i:3" data-superpose><span class="fenetre-barre"><i></i><i></i><i></i></span><span class="fenetre-corps"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6v12M7 6v12M10 6v12M14 6v12M16.5 6v12M20 6v12"/></svg><b>Préparation</b></span></div><div class="fenetre" style="--i:4" data-superpose><span class="fenetre-barre"><i></i><i></i><i></i></span><span class="fenetre-corps"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13v-1a7 7 0 0 1 14 0v1"/><rect x="3.5" y="13" width="4" height="6" rx="1.5"/><rect x="16.5" y="13" width="4" height="6" rx="1.5"/><path d="M18.5 19a3 3 0 0 1-3 2.5h-2"/></svg><b>Standard VoIP</b></span></div><div class="fenetre" style="--i:5" data-superpose><span class="fenetre-barre"><i></i><i></i><i></i></span><span class="fenetre-corps"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg><b>CRM</b></span></div>
+    </div>
   </div>
 </section>
 <section class="systemes clair" id="systemes">
   <div class="conteneur">
-    <div class="section-tete">
-      <p class="surtitre" data-anime>Les six systèmes</p>
-      <h2 class="titre-section" data-anime="lignes">Six outils, <em>un seul système.</em></h2>
-      <p class="section-intro" data-anime>Chacun fait son métier ; ensemble, ils couvrent toute l&#39;activité, de la vitrine au service client.</p>
+    <div class="section-tete section-tete--ligne">
+      <div>
+        <p class="surtitre" data-anime>Les six systèmes</p>
+        <h2 class="titre-section" data-anime="lignes">Chacun son métier, <em>tous reliés.</em></h2>
+      </div>
+      <p class="section-intro" data-anime>Ensemble, ils couvrent toute l&#39;activité, de la vitrine au service client.<span class="aide-souris"> Survolez une carte pour voir l&#39;écran du système.</span></p>
     </div>
-    <ul class="systemes-grille" data-anime="cascade">
-      <li class="carte-systeme" data-survol="incline" data-survol-force="4">
-        <div class="carte-visuel">
-          <figure class="media carte-photo" data-grok style="--cadrage:50% 50%">
+    <div class="systemes-piste" role="region" tabindex="0" aria-label="Les six systèmes, liste que l&#39;on peut faire défiler">
+      <ul class="systemes-grille" data-anime="cascade">
+        <li class="carte-systeme">
+          <a class="carte-lien" href="/systemes#site" data-libelle="Les six systèmes">
+            <span class="carte-visuel">
+              <figure class="media carte-photo" data-grok style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/grok/systeme-site-1600.webp" srcset="/assets/images/grok/systeme-site-640.webp 640w, /assets/images/grok/systeme-site-1168.webp 1168w, /assets/images/grok/systeme-site-1600.webp 1600w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Mains tenant un téléphone au-dessus d&#39;un bureau, un colis à côté" width="1600" height="1000" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/systeme-site-1600.webp" srcset="/assets/images/grok/systeme-site-640.webp 640w, /assets/images/grok/systeme-site-1168.webp 1168w, /assets/images/grok/systeme-site-1600.webp 1600w" sizes="(max-width: 680px) 78vw, (max-width: 1100px) 46vw, 30vw" alt="Mains tenant un téléphone au-dessus d&#39;un bureau, un colis à côté" width="1600" height="1000" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-          <div class="ecran-mini ecran-site ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Boutique en ligne</span></div>
+              <div class="ecran-mini ecran-site ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Boutique en ligne</span></div>
   <div class="em-corps em-site">
     <div class="em-recherche">Rechercher un produit</div>
     <div class="em-produits"><span class="em-produit em-p1"><i></i><b>Ajouter</b></span><span class="em-produit em-p2"><i></i><b>Ajouter</b></span><span class="em-produit em-p3"><i></i><b>Ajouter</b></span><span class="em-produit em-p4"><i></i><b>Ajouter</b></span></div>
@@ -167,147 +184,150 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <li style="--d:0"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Panier</li><li style="--d:1"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Livraison</li><li style="--d:2"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Paiement</li><li class="em-fin" style="--d:3"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Commande terminée</li>
     </ul>
   </div></div>
-        </div>
-        <div class="carte-texte">
-          <p class="carte-num">01</p>
-          <h3>Site de vente en ligne</h3>
-          <p class="carte-sous">Vitrine, recherche, panier, livraison, paiement</p>
-          <p>Les produits et leur recherche, le panier, puis la livraison et le paiement, jusqu&#39;à la commande terminée.</p>
-          <a href="/systemes#site" class="lien-fleche" data-libelle="Les six systèmes">Découvrir<span class="visuellement-cache"> : Site de vente en ligne</span></a>
-        </div>
-      </li><li class="carte-systeme" data-survol="incline" data-survol-force="4">
-        <div class="carte-visuel">
-          <figure class="media carte-photo" data-grok style="--cadrage:50% 50%">
+            </span>
+            <span class="carte-texte">
+              <span class="carte-num">01</span>
+              <span class="carte-titre">Site de vente en ligne</span>
+              <span class="carte-sous">Vitrine, recherche, panier, livraison, paiement</span>
+            </span>
+          </a>
+        </li><li class="carte-systeme">
+          <a class="carte-lien" href="/systemes#erp" data-libelle="Les six systèmes">
+            <span class="carte-visuel">
+              <figure class="media carte-photo" data-grok style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/grok/systeme-erp-1600.webp" srcset="/assets/images/grok/systeme-erp-640.webp 640w, /assets/images/grok/systeme-erp-1168.webp 1168w, /assets/images/grok/systeme-erp-1600.webp 1600w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Bureau au crépuscule, un grand écran vu de dos éclaire la table" width="1600" height="1000" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/systeme-erp-1600.webp" srcset="/assets/images/grok/systeme-erp-640.webp 640w, /assets/images/grok/systeme-erp-1168.webp 1168w, /assets/images/grok/systeme-erp-1600.webp 1600w" sizes="(max-width: 680px) 78vw, (max-width: 1100px) 46vw, 30vw" alt="Bureau au crépuscule, un grand écran vu de dos éclaire la table" width="1600" height="1000" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-          <div class="ecran-mini ecran-erp ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">ERP · Activité</span></div>
+              <div class="ecran-mini ecran-erp ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">ERP · Activité</span></div>
   <div class="em-corps em-erp">
     <div class="em-kpi"><span>Commandes</span><strong>128</strong></div>
     <div class="em-kpi"><span>Clients</span><strong>342</strong></div>
     <div class="em-barres"><span style="--h:38%;--d:0"><i></i><em>Lun</em></span><span style="--h:62%;--d:1"><i></i><em>Mar</em></span><span style="--h:48%;--d:2"><i></i><em>Mer</em></span><span style="--h:80%;--d:3"><i></i><em>Jeu</em></span><span style="--h:70%;--d:4"><i></i><em>Ven</em></span></div>
   </div></div>
-        </div>
-        <div class="carte-texte">
-          <p class="carte-num">02</p>
-          <h3>ERP</h3>
-          <p class="carte-sous">Gestion de l&#39;entreprise et des données</p>
-          <p>Le cœur du système : l&#39;entreprise et ses données, gérées au même endroit.</p>
-          <a href="/systemes#erp" class="lien-fleche" data-libelle="Les six systèmes">Découvrir<span class="visuellement-cache"> : ERP</span></a>
-        </div>
-      </li><li class="carte-systeme" data-survol="incline" data-survol-force="4">
-        <div class="carte-visuel">
-          <figure class="media carte-photo" data-grok style="--cadrage:50% 50%">
+            </span>
+            <span class="carte-texte">
+              <span class="carte-num">02</span>
+              <span class="carte-titre">ERP</span>
+              <span class="carte-sous">Gestion de l&#39;entreprise et des données</span>
+            </span>
+          </a>
+        </li><li class="carte-systeme">
+          <a class="carte-lien" href="/systemes#applis" data-libelle="Les six systèmes">
+            <span class="carte-visuel">
+              <figure class="media carte-photo" data-grok style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/grok/systeme-applis-1600.webp" srcset="/assets/images/grok/systeme-applis-640.webp 640w, /assets/images/grok/systeme-applis-1168.webp 1168w, /assets/images/grok/systeme-applis-1600.webp 1600w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Un préparateur, de dos, consulte son téléphone dans une allée de stock" width="1600" height="1000" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/systeme-applis-1600.webp" srcset="/assets/images/grok/systeme-applis-640.webp 640w, /assets/images/grok/systeme-applis-1168.webp 1168w, /assets/images/grok/systeme-applis-1600.webp 1600w" sizes="(max-width: 680px) 78vw, (max-width: 1100px) 46vw, 30vw" alt="Un préparateur, de dos, consulte son téléphone dans une allée de stock" width="1600" height="1000" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-          <div class="ecran-mini ecran-applis ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Appli · Commandes</span></div>
+              <div class="ecran-mini ecran-applis ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Appli · Commandes</span></div>
   <div class="em-corps em-applis">
     <div class="em-ligne" style="--d:0"><b>N° 1042</b><span>3 articles</span><em>À préparer</em></div><div class="em-ligne" style="--d:1"><b>N° 1043</b><span>1 article</span><em>À préparer</em></div><div class="em-ligne em-ligne--maj" style="--d:2"><b>N° 1041</b><span>2 articles</span><em>Mise à jour envoyée</em></div>
   </div></div>
-        </div>
-        <div class="carte-texte">
-          <p class="carte-num">03</p>
-          <h3>Applications clients et préparation</h3>
-          <p class="carte-sous">Commandes et mises à jour</p>
-          <p>Des applications pour les clients et pour l&#39;équipe de préparation : les commandes et leurs mises à jour.</p>
-          <a href="/systemes#applis" class="lien-fleche" data-libelle="Les six systèmes">Découvrir<span class="visuellement-cache"> : Applications clients et préparation</span></a>
-        </div>
-      </li><li class="carte-systeme" data-survol="incline" data-survol-force="4">
-        <div class="carte-visuel">
-          <figure class="media carte-photo" data-grok style="--cadrage:50% 50%">
+            </span>
+            <span class="carte-texte">
+              <span class="carte-num">03</span>
+              <span class="carte-titre">Applications clients et préparation</span>
+              <span class="carte-sous">Commandes et mises à jour</span>
+            </span>
+          </a>
+        </li><li class="carte-systeme">
+          <a class="carte-lien" href="/systemes#preparation" data-libelle="Les six systèmes">
+            <span class="carte-visuel">
+              <figure class="media carte-photo" data-grok style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/grok/systeme-preparation-1600.webp" srcset="/assets/images/grok/systeme-preparation-640.webp 640w, /assets/images/grok/systeme-preparation-1168.webp 1168w, /assets/images/grok/systeme-preparation-1600.webp 1600w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Mains gantées scannant un carton sur la table d&#39;emballage" width="1600" height="1000" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/systeme-preparation-1600.webp" srcset="/assets/images/grok/systeme-preparation-640.webp 640w, /assets/images/grok/systeme-preparation-1168.webp 1168w, /assets/images/grok/systeme-preparation-1600.webp 1600w" sizes="(max-width: 680px) 78vw, (max-width: 1100px) 46vw, 30vw" alt="Mains gantées scannant un carton sur la table d&#39;emballage" width="1600" height="1000" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-          <div class="ecran-mini ecran-preparation ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Préparation · N° 1042</span></div>
+              <div class="ecran-mini ecran-preparation ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Préparation · N° 1042</span></div>
   <div class="em-corps em-prepa">
     <div class="em-carton"><span class="em-code" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="em-laser" aria-hidden="true"></span></div>
     <ul class="em-etapes">
       <li style="--d:0"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Article scanné</li><li style="--d:1"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Commande complète</li><li class="em-fin" style="--d:2"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Colis emballé</li>
     </ul>
   </div></div>
-        </div>
-        <div class="carte-texte">
-          <p class="carte-num">04</p>
-          <h3>Préparation de commandes</h3>
-          <p class="carte-sous">Scan et emballage</p>
-          <p>La commande se prépare article par article : on scanne, puis on emballe.</p>
-          <a href="/systemes#preparation" class="lien-fleche" data-libelle="Les six systèmes">Découvrir<span class="visuellement-cache"> : Préparation de commandes</span></a>
-        </div>
-      </li><li class="carte-systeme" data-survol="incline" data-survol-force="4">
-        <div class="carte-visuel">
-          <figure class="media carte-photo" data-grok style="--cadrage:50% 50%">
+            </span>
+            <span class="carte-texte">
+              <span class="carte-num">04</span>
+              <span class="carte-titre">Préparation de commandes</span>
+              <span class="carte-sous">Scan et emballage</span>
+            </span>
+          </a>
+        </li><li class="carte-systeme">
+          <a class="carte-lien" href="/systemes#standard" data-libelle="Les six systèmes">
+            <span class="carte-visuel">
+              <figure class="media carte-photo" data-grok style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/grok/systeme-standard-1600.webp" srcset="/assets/images/grok/systeme-standard-640.webp 640w, /assets/images/grok/systeme-standard-1168.webp 1168w, /assets/images/grok/systeme-standard-1600.webp 1600w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Casque micro posé près d&#39;un téléphone de bureau aux touches éclairées" width="1600" height="1000" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/systeme-standard-1600.webp" srcset="/assets/images/grok/systeme-standard-640.webp 640w, /assets/images/grok/systeme-standard-1168.webp 1168w, /assets/images/grok/systeme-standard-1600.webp 1600w" sizes="(max-width: 680px) 78vw, (max-width: 1100px) 46vw, 30vw" alt="Casque micro posé près d&#39;un téléphone de bureau aux touches éclairées" width="1600" height="1000" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-          <div class="ecran-mini ecran-standard ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Standard · Appel entrant</span></div>
+              <div class="ecran-mini ecran-standard ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Standard · Appel entrant</span></div>
   <div class="em-corps em-standard">
     <div class="em-appel"><span class="em-onde" aria-hidden="true"></span><svg class="em-appel-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13v-1a7 7 0 0 1 14 0v1"/><rect x="3.5" y="13" width="4" height="6" rx="1.5"/><rect x="16.5" y="13" width="4" height="6" rx="1.5"/><path d="M18.5 19a3 3 0 0 1-3 2.5h-2"/></svg><b>Appel entrant</b></div>
     <svg class="em-routes" viewBox="0 0 120 60" preserveAspectRatio="none" aria-hidden="true"><path class="em-route" d="M2 30 C 40 30, 60 12, 118 12"/><path class="em-route em-route--active" d="M2 30 C 40 30, 60 48, 118 48"/></svg>
     <div class="em-services"><span>Ventes</span><span class="em-service--actif">Service client</span></div>
   </div></div>
-        </div>
-        <div class="carte-texte">
-          <p class="carte-num">05</p>
-          <h3>Standard téléphonique (VoIP)</h3>
-          <p class="carte-sous">Service et routage des appels</p>
-          <p>Les appels sont dirigés vers le bon service : un standard pensé pour le service client.</p>
-          <a href="/systemes#standard" class="lien-fleche" data-libelle="Les six systèmes">Découvrir<span class="visuellement-cache"> : Standard téléphonique (VoIP)</span></a>
-        </div>
-      </li><li class="carte-systeme" data-survol="incline" data-survol-force="4">
-        <div class="carte-visuel">
-          <figure class="media carte-photo" data-grok style="--cadrage:50% 50%">
+            </span>
+            <span class="carte-texte">
+              <span class="carte-num">05</span>
+              <span class="carte-titre">Standard téléphonique (VoIP)</span>
+              <span class="carte-sous">Service et routage des appels</span>
+            </span>
+          </a>
+        </li><li class="carte-systeme">
+          <a class="carte-lien" href="/systemes#crm" data-libelle="Les six systèmes">
+            <span class="carte-visuel">
+              <figure class="media carte-photo" data-grok style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/grok/systeme-crm-1600.webp" srcset="/assets/images/grok/systeme-crm-640.webp 640w, /assets/images/grok/systeme-crm-1168.webp 1168w, /assets/images/grok/systeme-crm-1600.webp 1600w" sizes="(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw" alt="Au comptoir, un colis passe des mains du commerçant à celles d&#39;un client" width="1600" height="1000" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/systeme-crm-1600.webp" srcset="/assets/images/grok/systeme-crm-640.webp 640w, /assets/images/grok/systeme-crm-1168.webp 1168w, /assets/images/grok/systeme-crm-1600.webp 1600w" sizes="(max-width: 680px) 78vw, (max-width: 1100px) 46vw, 30vw" alt="Au comptoir, un colis passe des mains du commerçant à celles d&#39;un client" width="1600" height="1000" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-          <div class="ecran-mini ecran-crm ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">CRM · Fiche client</span></div>
+              <div class="ecran-mini ecran-crm ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">CRM · Fiche client</span></div>
   <div class="em-corps em-crm">
     <div class="em-fiche"><span class="em-avatar" aria-hidden="true"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></span><div><b>Client N° 2187</b><span>Relation suivie</span></div></div>
     <ol class="em-fil">
       <li style="--d:0"><i></i>Commande passée</li><li style="--d:1"><i></i>Colis expédié</li><li style="--d:2"><i></i>Appel au service client</li>
     </ol>
   </div></div>
-        </div>
-        <div class="carte-texte">
-          <p class="carte-num">06</p>
-          <h3>CRM et service client</h3>
-          <p class="carte-sous">Une relation continue avec chaque client</p>
-          <p>La relation avec chaque client continue, d&#39;un échange à l&#39;autre.</p>
-          <a href="/systemes#crm" class="lien-fleche" data-libelle="Les six systèmes">Découvrir<span class="visuellement-cache"> : CRM et service client</span></a>
-        </div>
-      </li>
-    </ul>
-    <p class="note-illustratif">Écran illustratif · données fictives</p>
+            </span>
+            <span class="carte-texte">
+              <span class="carte-num">06</span>
+              <span class="carte-titre">CRM et service client</span>
+              <span class="carte-sous">Une relation continue avec chaque client</span>
+            </span>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <p class="note-illustratif"><span class="aide-carrousel">Faites glisser pour voir les six · </span>Écran illustratif · données fictives</p>
   </div>
 </section>
-<section class="tour sombre" id="tour" data-scene data-entete-cache data-effet="tour-commande">
-  <div class="tour-collant" data-collant>
-    <div class="conteneur tour-grille">
-      <div class="tour-tete">
-        <p class="surtitre">Le tour d&#39;une commande</p>
-        <h2 class="titre-section">Une commande, <em>un tour complet.</em></h2>
-        <p class="tour-intro masque-ecran-bas">Faites défiler : la commande fait le tour de l&#39;anneau, et chaque étape montre le système qui prend le relais.</p>
-      </div>
-      <div class="tour-anneau" data-visuel>
-        <svg viewBox="0 0 500 500" aria-hidden="true">
-          <circle class="tour-piste" cx="250" cy="250" r="200"/>
-          <circle class="tour-progres" cx="250" cy="250" r="200" pathLength="1" transform="rotate(-90 250 250)"/>
-          <g class="tour-station" data-station="0"><circle cx="250" cy="50" r="22"/><text x="250" y="57" text-anchor="middle">1</text></g><g class="tour-station" data-station="1"><circle cx="423.20508075688775" cy="150" r="22"/><text x="423.20508075688775" y="157" text-anchor="middle">2</text></g><g class="tour-station" data-station="2"><circle cx="423.20508075688775" cy="350" r="22"/><text x="423.20508075688775" y="357" text-anchor="middle">3</text></g><g class="tour-station" data-station="3"><circle cx="250" cy="450" r="22"/><text x="250" y="457" text-anchor="middle">4</text></g><g class="tour-station" data-station="4"><circle cx="76.79491924311225" cy="350" r="22"/><text x="76.79491924311225" y="357" text-anchor="middle">5</text></g><g class="tour-station" data-station="5"><circle cx="76.79491924311228" cy="149.99999999999997" r="22"/><text x="76.79491924311228" y="156.99999999999997" text-anchor="middle">6</text></g>
-          <circle class="tour-commande" cx="250" cy="50" r="11"/>
-        </svg>
-        <div class="tour-centre" aria-hidden="true"><span class="tour-centre-n" data-tour-n>1</span><span>sur 6</span></div>
-      </div>
-      <ol class="tour-etapes">
-        <li class="tour-etape est-active" data-etape="0" data-superpose>
-          <p class="tour-etape-num">Étape 1 <span>· Site de vente</span></p>
-          <h3>Le client commande</h3>
-          <p>Il trouve le produit, remplit son panier, indique la livraison et paie : commande terminée.</p>
-          <div class="ecran-mini ecran-site ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Boutique en ligne</span></div>
+<section class="tour sombre" id="tour" data-effet="tour-commande">
+  <div class="conteneur tour-grille">
+    <div class="tour-tete">
+      <p class="surtitre" data-anime>Le tour d&#39;une commande</p>
+      <h2 class="titre-section" data-anime="lignes">Une commande, <em>un tour complet.</em></h2>
+      <p class="tour-intro" data-anime>Lancez une commande : en huit secondes, elle fait le tour de l&#39;anneau, et chaque étape montre le système qui prend le relais. Touchez une étape pour vous y arrêter.</p>
+      <p class="tour-commandes" data-anime>
+        <button type="button" class="bouton" data-tour-lancer data-libelle-lancer="Lancer une commande" data-libelle-rejouer="Relancer la commande"><svg class="icone-lecture" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg><span data-libelle-bouton>Lancer une commande</span></button>
+        <a href="/parcours" class="lien-fleche" data-libelle="Le tour d&#39;une commande">Le parcours en détail</a>
+      </p>
+    </div>
+    <div class="tour-anneau" data-visuel>
+      <svg viewBox="0 0 500 500" aria-hidden="true">
+        <circle class="anneau-piste" cx="250" cy="250" r="200"/>
+        <circle class="anneau-trait tour-progres" cx="250" cy="250" r="200" pathLength="1" transform="rotate(-90 250 250)"/>
+        <circle class="tour-commande" cx="250" cy="50" r="12"/>
+      </svg>
+      <button type="button" class="station est-passee" style="left:50.00%;top:10.00%" data-station="0" aria-pressed="true" aria-label="Étape 1 : Le client commande">1</button><button type="button" class="station" style="left:84.64%;top:30.00%" data-station="1" aria-pressed="false" aria-label="Étape 2 : La commande entre dans l&#39;ERP">2</button><button type="button" class="station" style="left:84.64%;top:70.00%" data-station="2" aria-pressed="false" aria-label="Étape 3 : L&#39;équipe la reçoit">3</button><button type="button" class="station" style="left:50.00%;top:90.00%" data-station="3" aria-pressed="false" aria-label="Étape 4 : On scanne, on emballe">4</button><button type="button" class="station" style="left:15.36%;top:70.00%" data-station="4" aria-pressed="false" aria-label="Étape 5 : Le client est tenu au courant">5</button><button type="button" class="station" style="left:15.36%;top:30.00%" data-station="5" aria-pressed="false" aria-label="Étape 6 : Il appelle ? Tout est relié.">6</button>
+      <div class="tour-centre" aria-hidden="true"><span class="tour-centre-n" data-tour-n>1</span><span>sur 6</span></div>
+    </div>
+    <ol class="tour-etapes" aria-live="polite">
+      <li class="tour-etape est-active" data-etape="0" data-superpose>
+        <p class="tour-etape-num">Étape 1 <span>· Site de vente</span></p>
+        <h3>Le client commande</h3>
+        <p>Il trouve le produit, remplit son panier, indique la livraison et paie : commande terminée.</p>
+        <div class="ecran-mini ecran-site ecran--grand" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Boutique en ligne</span></div>
   <div class="em-corps em-site">
     <div class="em-recherche">Rechercher un produit</div>
     <div class="em-produits"><span class="em-produit em-p1"><i></i><b>Ajouter</b></span><span class="em-produit em-p2"><i></i><b>Ajouter</b></span><span class="em-produit em-p3"><i></i><b>Ajouter</b></span><span class="em-produit em-p4"><i></i><b>Ajouter</b></span></div>
@@ -315,57 +335,55 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <li style="--d:0"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Panier</li><li style="--d:1"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Livraison</li><li style="--d:2"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Paiement</li><li class="em-fin" style="--d:3"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Commande terminée</li>
     </ul>
   </div></div>
-        </li><li class="tour-etape" data-etape="1" data-superpose>
-          <p class="tour-etape-num">Étape 2 <span>· ERP</span></p>
-          <h3>La commande entre dans l&#39;ERP</h3>
-          <p>Elle rejoint la gestion de l&#39;entreprise et ses données, au même endroit que le reste de l&#39;activité.</p>
-          <div class="ecran-mini ecran-erp ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">ERP · Activité</span></div>
+      </li><li class="tour-etape" data-etape="1" data-superpose>
+        <p class="tour-etape-num">Étape 2 <span>· ERP</span></p>
+        <h3>La commande entre dans l&#39;ERP</h3>
+        <p>Elle rejoint la gestion de l&#39;entreprise et ses données, au même endroit que le reste de l&#39;activité.</p>
+        <div class="ecran-mini ecran-erp ecran--grand" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">ERP · Activité</span></div>
   <div class="em-corps em-erp">
     <div class="em-kpi"><span>Commandes</span><strong>128</strong></div>
     <div class="em-kpi"><span>Clients</span><strong>342</strong></div>
     <div class="em-barres"><span style="--h:38%;--d:0"><i></i><em>Lun</em></span><span style="--h:62%;--d:1"><i></i><em>Mar</em></span><span style="--h:48%;--d:2"><i></i><em>Mer</em></span><span style="--h:80%;--d:3"><i></i><em>Jeu</em></span><span style="--h:70%;--d:4"><i></i><em>Ven</em></span></div>
   </div></div>
-        </li><li class="tour-etape" data-etape="2" data-superpose>
-          <p class="tour-etape-num">Étape 3 <span>· Applications</span></p>
-          <h3>L&#39;équipe la reçoit</h3>
-          <p>La commande arrive dans l&#39;appli de préparation, prête à être traitée.</p>
-          <div class="ecran-mini ecran-applis ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Appli · Commandes</span></div>
+      </li><li class="tour-etape" data-etape="2" data-superpose>
+        <p class="tour-etape-num">Étape 3 <span>· Applications</span></p>
+        <h3>L&#39;équipe la reçoit</h3>
+        <p>La commande arrive dans l&#39;appli de préparation, prête à être traitée.</p>
+        <div class="ecran-mini ecran-applis ecran--grand" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Appli · Commandes</span></div>
   <div class="em-corps em-applis">
     <div class="em-ligne" style="--d:0"><b>N° 1042</b><span>3 articles</span><em>À préparer</em></div><div class="em-ligne" style="--d:1"><b>N° 1043</b><span>1 article</span><em>À préparer</em></div><div class="em-ligne em-ligne--maj" style="--d:2"><b>N° 1041</b><span>2 articles</span><em>Mise à jour envoyée</em></div>
   </div></div>
-        </li><li class="tour-etape" data-etape="3" data-superpose>
-          <p class="tour-etape-num">Étape 4 <span>· Préparation</span></p>
-          <h3>On scanne, on emballe</h3>
-          <p>Chaque article est scanné, puis la commande est emballée.</p>
-          <div class="ecran-mini ecran-preparation ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Préparation · N° 1042</span></div>
+      </li><li class="tour-etape" data-etape="3" data-superpose>
+        <p class="tour-etape-num">Étape 4 <span>· Préparation</span></p>
+        <h3>On scanne, on emballe</h3>
+        <p>Chaque article est scanné, puis la commande est emballée.</p>
+        <div class="ecran-mini ecran-preparation ecran--grand" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Préparation · N° 1042</span></div>
   <div class="em-corps em-prepa">
     <div class="em-carton"><span class="em-code" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="em-laser" aria-hidden="true"></span></div>
     <ul class="em-etapes">
       <li style="--d:0"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Article scanné</li><li style="--d:1"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Commande complète</li><li class="em-fin" style="--d:2"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Colis emballé</li>
     </ul>
   </div></div>
-        </li><li class="tour-etape" data-etape="4" data-superpose>
-          <p class="tour-etape-num">Étape 5 <span>· Applications</span></p>
-          <h3>Le client est tenu au courant</h3>
-          <p>Les mises à jour de sa commande lui parviennent par l&#39;application.</p>
-          <div class="ecran-mini ecran-applis ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Appli · Commandes</span></div>
+      </li><li class="tour-etape" data-etape="4" data-superpose>
+        <p class="tour-etape-num">Étape 5 <span>· Applications</span></p>
+        <h3>Le client est tenu au courant</h3>
+        <p>Les mises à jour de sa commande lui parviennent par l&#39;application.</p>
+        <div class="ecran-mini ecran-applis ecran--grand" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Appli · Commandes</span></div>
   <div class="em-corps em-applis">
     <div class="em-ligne" style="--d:0"><b>N° 1042</b><span>3 articles</span><em>À préparer</em></div><div class="em-ligne" style="--d:1"><b>N° 1043</b><span>1 article</span><em>À préparer</em></div><div class="em-ligne em-ligne--maj" style="--d:2"><b>N° 1041</b><span>2 articles</span><em>Mise à jour envoyée</em></div>
   </div></div>
-        </li><li class="tour-etape" data-etape="5" data-superpose>
-          <p class="tour-etape-num">Étape 6 <span>· Standard VoIP</span></p>
-          <h3>Il appelle ? Tout est relié.</h3>
-          <p>Le standard dirige l&#39;appel vers le bon service, et le CRM garde le fil de la relation.</p>
-          <div class="ecran-mini ecran-standard ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Standard · Appel entrant</span></div>
+      </li><li class="tour-etape" data-etape="5" data-superpose>
+        <p class="tour-etape-num">Étape 6 <span>· Standard VoIP</span></p>
+        <h3>Il appelle ? Tout est relié.</h3>
+        <p>Le standard dirige l&#39;appel vers le bon service, et le CRM garde le fil de la relation.</p>
+        <div class="ecran-mini ecran-standard ecran--grand" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Standard · Appel entrant</span></div>
   <div class="em-corps em-standard">
     <div class="em-appel"><span class="em-onde" aria-hidden="true"></span><svg class="em-appel-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13v-1a7 7 0 0 1 14 0v1"/><rect x="3.5" y="13" width="4" height="6" rx="1.5"/><rect x="16.5" y="13" width="4" height="6" rx="1.5"/><path d="M18.5 19a3 3 0 0 1-3 2.5h-2"/></svg><b>Appel entrant</b></div>
     <svg class="em-routes" viewBox="0 0 120 60" preserveAspectRatio="none" aria-hidden="true"><path class="em-route" d="M2 30 C 40 30, 60 12, 118 12"/><path class="em-route em-route--active" d="M2 30 C 40 30, 60 48, 118 48"/></svg>
     <div class="em-services"><span>Ventes</span><span class="em-service--actif">Service client</span></div>
   </div></div>
-        </li>
-      </ol>
-      <p class="tour-lien"><a href="/parcours" class="lien-fleche" data-libelle="Le tour d&#39;une commande">Suivre le tour en détail</a></p>
-    </div>
+      </li>
+    </ol>
   </div>
 </section>
 <section class="tableau clair" id="tableau">
@@ -375,21 +393,22 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <h2 class="titre-section" data-anime="lignes">Toute l&#39;activité, <em>sous les yeux.</em></h2>
       <p class="section-intro" data-anime>Un aperçu de ce que permet un système unique : les commandes, la préparation, les appels et les clients au même endroit.</p>
     </div>
-    <div class="app" data-visuel data-effet="tableau-compose" aria-hidden="true">
-      <div class="app-barre"><span class="em-points"><i></i><i></i><i></i></span><span class="app-marque"><svg class="app-logo" viewBox="0 0 120 120" aria-hidden="true"><path class="arc arc-haut" d="M25 42a40 40 0 0 1 68-16" fill="none" stroke="#1687ed" stroke-width="10" stroke-linecap="round"/><path class="arc arc-bas" d="M95 78a40 40 0 0 1-68 16" fill="none" stroke="#21c7ed" stroke-width="10" stroke-linecap="round"/><path class="pointe pointe-haut" d="m87 18 9 9-13 2" fill="none" stroke="#1687ed" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path class="pointe pointe-bas" d="m33 102-9-9 13-2" fill="none" stroke="#21c7ed" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="60" y="69" text-anchor="middle" font-family="Rubik, Arial, sans-serif" font-size="29" font-weight="800" fill="currentColor">360</text></svg>Manager 360</span><span class="app-recherche">Rechercher une commande, un client…</span></div>
+    <div class="app" data-visuel data-effet="tableau-compose" role="group" aria-label="Exemple de tableau de bord, données fictives">
+      <div class="app-barre" aria-hidden="true"><span class="em-points"><i></i><i></i><i></i></span><span class="app-marque"><svg class="app-logo" viewBox="0 0 120 120" aria-hidden="true"><path class="arc arc-haut" d="M25 42a40 40 0 0 1 68-16" fill="none" stroke="#1687ed" stroke-width="10" stroke-linecap="round"/><path class="arc arc-bas" d="M95 78a40 40 0 0 1-68 16" fill="none" stroke="#21c7ed" stroke-width="10" stroke-linecap="round"/><path class="pointe pointe-haut" d="m87 18 9 9-13 2" fill="none" stroke="#1687ed" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path class="pointe pointe-bas" d="m33 102-9-9 13-2" fill="none" stroke="#21c7ed" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="60" y="69" text-anchor="middle" font-family="Rubik, Arial, sans-serif" font-size="29" font-weight="800" fill="currentColor">360</text></svg>Manager 360</span><span class="app-recherche">Rechercher une commande, un client…</span></div>
       <div class="app-corps">
-        <nav class="app-menu" data-piece><span class=""><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h2l2.2 9.2a1 1 0 0 0 1 .8h7.6a1 1 0 0 0 1-.8L19.5 9H7.2" /><circle cx="10" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg><b>Site de vente</b></span><span class="est-actif"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg><b>ERP</b></span><span class=""><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10.5 18h3"/><path d="M10 8h4M10 11h4"/></svg><b>Applications</b></span><span class=""><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6v12M7 6v12M10 6v12M14 6v12M16.5 6v12M20 6v12"/></svg><b>Préparation</b></span><span class=""><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13v-1a7 7 0 0 1 14 0v1"/><rect x="3.5" y="13" width="4" height="6" rx="1.5"/><rect x="16.5" y="13" width="4" height="6" rx="1.5"/><path d="M18.5 19a3 3 0 0 1-3 2.5h-2"/></svg><b>Standard VoIP</b></span><span class=""><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg><b>CRM</b></span></nav>
+        <div class="app-menu" data-piece aria-hidden="true"><span class=""><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h2l2.2 9.2a1 1 0 0 0 1 .8h7.6a1 1 0 0 0 1-.8L19.5 9H7.2" /><circle cx="10" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg><b>Site de vente</b></span><span class="est-actif"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg><b>ERP</b></span><span class=""><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10.5 18h3"/><path d="M10 8h4M10 11h4"/></svg><b>Applications</b></span><span class=""><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6v12M7 6v12M10 6v12M14 6v12M16.5 6v12M20 6v12"/></svg><b>Préparation</b></span><span class=""><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13v-1a7 7 0 0 1 14 0v1"/><rect x="3.5" y="13" width="4" height="6" rx="1.5"/><rect x="16.5" y="13" width="4" height="6" rx="1.5"/><path d="M18.5 19a3 3 0 0 1-3 2.5h-2"/></svg><b>Standard VoIP</b></span><span class=""><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg><b>CRM</b></span></div>
         <div class="app-principal">
-          <div class="app-kpis">
+          <div class="app-kpis" aria-hidden="true">
             <div class="app-kpi" data-piece><span>Commandes du jour</span><strong data-chiffre="48">48</strong></div><div class="app-kpi" data-piece><span>À préparer</span><strong data-chiffre="12">12</strong></div><div class="app-kpi" data-piece><span>Colis prêts</span><strong data-chiffre="31">31</strong></div><div class="app-kpi" data-piece><span>Appels du jour</span><strong data-chiffre="17">17</strong></div>
           </div>
-          <div class="app-graphe" data-piece>
+          <div class="app-graphe" data-piece aria-hidden="true">
             <p>Commandes de la semaine</p>
             <svg viewBox="0 0 400 120" preserveAspectRatio="none"><path class="app-aire" d="M0 92 L57 80 L114 86 L171 58 L228 64 L285 34 L342 42 L400 20 L400 120 L0 120 Z"/><path class="app-ligne" pathLength="1" d="M0 92 L57 80 L114 86 L171 58 L228 64 L285 34 L342 42 L400 20"/></svg>
           </div>
           <div class="app-table" data-piece>
             <p>Commandes récentes</p>
-            <div class="app-rangee"><b>N° 1046</b><span class="app-statut app-statut--a">Payée</span></div><div class="app-rangee"><b>N° 1045</b><span class="app-statut app-statut--b">En préparation</span></div><div class="app-rangee"><b>N° 1044</b><span class="app-statut app-statut--c">Emballée</span></div><div class="app-rangee"><b>N° 1043</b><span class="app-statut app-statut--d">Expédiée</span></div>
+            <button type="button" class="app-rangee" data-statut="0"><b>N° 1046</b><span class="visuellement-cache">Faire avancer la commande N° 1046, statut : </span><span class="app-statut" data-statut-texte>Payée</span></button><button type="button" class="app-rangee" data-statut="1"><b>N° 1045</b><span class="visuellement-cache">Faire avancer la commande N° 1045, statut : </span><span class="app-statut" data-statut-texte>En préparation</span></button><button type="button" class="app-rangee" data-statut="2"><b>N° 1044</b><span class="visuellement-cache">Faire avancer la commande N° 1044, statut : </span><span class="app-statut" data-statut-texte>Emballée</span></button><button type="button" class="app-rangee" data-statut="3"><b>N° 1043</b><span class="visuellement-cache">Faire avancer la commande N° 1043, statut : </span><span class="app-statut" data-statut-texte>Expédiée</span></button>
+            <p class="app-aide">Cliquez un statut : la commande avance et les chiffres suivent.</p>
           </div>
         </div>
       </div>
@@ -397,82 +416,34 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <p class="note-illustratif note-illustratif--centre">Exemple illustratif : toutes les données de cet écran sont fictives.</p>
   </div>
 </section>
-<section class="appli sombre" id="appli">
-  <figure class="media appli-fond" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accueil-entrepot-mobile-640.webp 640w" sizes="100vw">
-    <img src="/assets/images/grok/accueil-entrepot-1280.webp" srcset="/assets/images/grok/accueil-entrepot-640.webp 640w, /assets/images/grok/accueil-entrepot-1280.webp 1280w, /assets/images/grok/accueil-entrepot-1920.webp 1920w, /assets/images/grok/accueil-entrepot-2560.webp 2560w" sizes="100vw" alt="Allée d’entrepôt vue d’en bas, un trait de lumière cyan au sol" width="1280" height="720" loading="lazy" decoding="async">
-  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
-</figure>
-  <div class="conteneur appli-grille">
-    <div class="appli-texte">
-      <p class="surtitre" data-anime>L&#39;appli de préparation</p>
-      <h2 class="titre-section" data-anime="lignes">La préparation, <em>dans la poche.</em></h2>
-      <p data-anime>L&#39;appli guide l&#39;équipe, commande après commande.</p>
-      <ol class="appli-pas" data-anime="cascade">
-        <li data-pas="0"><span>1</span>Ouvrir la commande à préparer</li>
-        <li data-pas="1"><span>2</span>Scanner chaque article</li>
-        <li data-pas="2"><span>3</span>Emballer : le colis est prêt</li>
-      </ol>
-      <p data-anime><a href="/systemes#preparation" class="lien-fleche" data-libelle="Les six systèmes">Le système de préparation</a></p>
-    </div>
-    <div class="telephone" data-visuel data-effet="telephone-scan" aria-hidden="true">
-      <div class="telephone-ecran">
-        <div class="tel-vue tel-vue--liste est-active" data-vue="0" data-superpose>
-          <p class="tel-titre">Commandes à préparer</p>
-          <div class="tel-ligne tel-ligne--choisie"><b>N° 1042</b><span>3 articles</span></div><div class="tel-ligne"><b>N° 1043</b><span>1 article</span></div><div class="tel-ligne"><b>N° 1044</b><span>2 articles</span></div><div class="tel-ligne"><b>N° 1045</b><span>4 articles</span></div>
-        </div>
-        <div class="tel-vue tel-vue--scan" data-vue="1" data-superpose>
-          <p class="tel-titre">N° 1042 · article 2 sur 3</p>
-          <div class="tel-viseur"><span class="em-code"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="tel-laser"></span></div>
-          <p class="tel-ok">Article scanné</p>
-        </div>
-        <div class="tel-vue tel-vue--fin" data-vue="2" data-superpose>
-          <span class="tel-coche"><svg viewBox="0 0 48 48"><path d="m12 25 8 8 16-18" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <p class="tel-titre">Colis prêt</p>
-          <p>N° 1042 · 3 articles emballés</p>
-        </div>
-      </div>
-      <p class="telephone-note">Écrans illustratifs</p>
-    </div>
-  </div>
-</section>
-<section class="composer clair" id="composer">
-  <div class="conteneur composer-grille">
-    <div class="composer-texte">
-      <p class="surtitre" data-anime>À vous de choisir</p>
-      <h2 class="titre-section" data-anime="lignes">Composez <em>votre système.</em></h2>
-      <p data-anime>Cochez les systèmes qui vous intéressent : l&#39;anneau se remplit, et la démonstration partira de votre choix.</p>
-      <fieldset class="composer-choix" data-composer-choix>
-        <legend class="visuellement-cache">Systèmes à inclure dans la démonstration</legend>
-        <button type="button" class="choix" data-systeme="site" aria-pressed="true"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h2l2.2 9.2a1 1 0 0 0 1 .8h7.6a1 1 0 0 0 1-.8L19.5 9H7.2" /><circle cx="10" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg><span>Site de vente</span></button><button type="button" class="choix" data-systeme="erp" aria-pressed="true"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg><span>ERP</span></button><button type="button" class="choix" data-systeme="applis" aria-pressed="true"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10.5 18h3"/><path d="M10 8h4M10 11h4"/></svg><span>Applications</span></button><button type="button" class="choix" data-systeme="preparation" aria-pressed="true"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6v12M7 6v12M10 6v12M14 6v12M16.5 6v12M20 6v12"/></svg><span>Préparation</span></button><button type="button" class="choix" data-systeme="standard" aria-pressed="true"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13v-1a7 7 0 0 1 14 0v1"/><rect x="3.5" y="13" width="4" height="6" rx="1.5"/><rect x="16.5" y="13" width="4" height="6" rx="1.5"/><path d="M18.5 19a3 3 0 0 1-3 2.5h-2"/></svg><span>Standard VoIP</span></button><button type="button" class="choix" data-systeme="crm" aria-pressed="true"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg><span>CRM</span></button>
-      </fieldset>
-      <p class="composer-action">
-        <a class="bouton" href="/demonstration?systemes=site,erp,applis,preparation,standard,crm" data-libelle="Démonstration" data-composer-lien data-survol="magnetique">Demander une démo avec ce choix</a>
-      </p>
-    </div>
-    <div class="composer-anneau" data-visuel data-effet="anneau-composer">
-    <svg viewBox="0 0 400 400" aria-hidden="true">
-      <circle class="ca-fond" cx="200" cy="200" r="150"/>
-      <path class="ca-segment" data-segment="site" d="M 205.2 50.1 A 150 150 0 0 1 327.2 120.5"/><path class="ca-segment" data-segment="erp" d="M 332.4 129.6 A 150 150 0 0 1 332.4 270.4"/><path class="ca-segment" data-segment="applis" d="M 327.2 279.5 A 150 150 0 0 1 205.2 349.9"/><path class="ca-segment" data-segment="preparation" d="M 194.8 349.9 A 150 150 0 0 1 72.8 279.5"/><path class="ca-segment" data-segment="standard" d="M 67.6 270.4 A 150 150 0 0 1 67.6 129.6"/><path class="ca-segment" data-segment="crm" d="M 72.8 120.5 A 150 150 0 0 1 194.8 50.1"/>
-      <g class="ca-etiquette" data-etiquette="site" transform="translate(278.0 18.5)"><circle cx="17" cy="17" r="17"/><svg class="icone" x="5" y="5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h2l2.2 9.2a1 1 0 0 0 1 .8h7.6a1 1 0 0 0 1-.8L19.5 9H7.2" /><circle cx="10" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg></g><g class="ca-etiquette" data-etiquette="erp" transform="translate(373.0 183.0)"><circle cx="17" cy="17" r="17"/><svg class="icone" x="5" y="5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg></g><g class="ca-etiquette" data-etiquette="applis" transform="translate(278.0 347.5)"><circle cx="17" cy="17" r="17"/><svg class="icone" x="5" y="5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10.5 18h3"/><path d="M10 8h4M10 11h4"/></svg></g><g class="ca-etiquette" data-etiquette="preparation" transform="translate(88.0 347.5)"><circle cx="17" cy="17" r="17"/><svg class="icone" x="5" y="5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6v12M7 6v12M10 6v12M14 6v12M16.5 6v12M20 6v12"/></svg></g><g class="ca-etiquette" data-etiquette="standard" transform="translate(-7.0 183.0)"><circle cx="17" cy="17" r="17"/><svg class="icone" x="5" y="5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13v-1a7 7 0 0 1 14 0v1"/><rect x="3.5" y="13" width="4" height="6" rx="1.5"/><rect x="16.5" y="13" width="4" height="6" rx="1.5"/><path d="M18.5 19a3 3 0 0 1-3 2.5h-2"/></svg></g><g class="ca-etiquette" data-etiquette="crm" transform="translate(88.0 18.5)"><circle cx="17" cy="17" r="17"/><svg class="icone" x="5" y="5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></g>
-    </svg>
-    <p class="ca-centre" aria-live="polite"><strong data-composer-n>6</strong><span data-composer-texte>6 systèmes sur 6</span></p>
-  </div>
-  </div>
-</section>
 <section class="fin sombre" id="fin">
-  <figure class="media fin-fond" data-grok data-fx="zoom" data-fx-force="12" style="--cadrage:50% 50%;--cadrage-mobile:66% 50%">
+  <figure class="media fin-fond" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:50% 50%;--cadrage-mobile:66% 50%">
   <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accueil-final-mobile-640.webp 640w" sizes="100vw">
     <img src="/assets/images/grok/accueil-final-1280.webp" srcset="/assets/images/grok/accueil-final-640.webp 640w, /assets/images/grok/accueil-final-1280.webp 1280w, /assets/images/grok/accueil-final-1920.webp 1920w, /assets/images/grok/accueil-final-2560.webp 2560w" sizes="100vw" alt="Un colis fermé seul sur un convoyeur à rouleaux, éclairé de cyan" width="1280" height="720" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-  <div class="conteneur fin-contenu">
-    <h2 class="titre-final" data-anime="lignes">Voyons-le <em>sur votre activité.</em></h2>
-    <p data-anime>Une démonstration de Manager 360, à partir des systèmes qui vous intéressent.</p>
-    <p class="fin-actions" data-anime>
-      <a href="/demonstration" class="bouton" data-libelle="Démonstration" data-survol="magnetique">Demander une démonstration</a>
-      <span class="fin-client">Déjà client ? <a class="lien-connexion" href="https://manager-360.com/" target="_blank" rel="noopener" data-service-reel aria-label="Se connecter à Manager 360 (nouvel onglet)">Se connecter</a></span>
-    </p>
+  <div class="conteneur fin-grille">
+    <div class="fin-texte">
+      <p class="surtitre" data-anime>À vous de choisir</p>
+      <h2 class="titre-final" data-anime="lignes">Voyons-le <em>sur votre activité.</em></h2>
+      <p data-anime>Touchez les systèmes qui vous intéressent sur l&#39;anneau : la démonstration partira de votre choix.</p>
+      <p class="fin-actions" data-anime>
+        <a class="bouton" href="/demonstration?systemes=site,erp,applis,preparation,standard,crm" data-libelle="Démonstration" data-composer-lien data-survol="magnetique">Demander une démo avec ce choix</a>
+        <span class="fin-client">Déjà client ? <a class="lien-connexion" href="https://manager-360.com/" target="_blank" rel="noopener" data-service-reel aria-label="Se connecter à Manager 360 (nouvel onglet)">Se connecter</a></span>
+      </p>
+    </div>
+    <div class="composer" data-composer>
+  <div class="composer-anneau" data-visuel data-effet="anneau-composer" data-composer-choix>
+    <svg viewBox="0 0 400 400" aria-hidden="true">
+      <circle class="ca-fond" cx="200" cy="200" r="150"/>
+      <path class="ca-segment est-choisi" data-segment="site" d="M 205.2 50.1 A 150 150 0 0 1 327.2 120.5"/><path class="ca-segment est-choisi" data-segment="erp" d="M 332.4 129.6 A 150 150 0 0 1 332.4 270.4"/><path class="ca-segment est-choisi" data-segment="applis" d="M 327.2 279.5 A 150 150 0 0 1 205.2 349.9"/><path class="ca-segment est-choisi" data-segment="preparation" d="M 194.8 349.9 A 150 150 0 0 1 72.8 279.5"/><path class="ca-segment est-choisi" data-segment="standard" d="M 67.6 270.4 A 150 150 0 0 1 67.6 129.6"/><path class="ca-segment est-choisi" data-segment="crm" d="M 72.8 120.5 A 150 150 0 0 1 194.8 50.1"/>
+    </svg>
+    <button type="button" class="ca-bouton" style="left:68.75%;top:17.52%" data-systeme="site" aria-pressed="true" aria-label="Site de vente en ligne" title="Site de vente en ligne"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h2l2.2 9.2a1 1 0 0 0 1 .8h7.6a1 1 0 0 0 1-.8L19.5 9H7.2" /><circle cx="10" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg></button><button type="button" class="ca-bouton" style="left:87.50%;top:50.00%" data-systeme="erp" aria-pressed="true" aria-label="ERP" title="ERP"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg></button><button type="button" class="ca-bouton" style="left:68.75%;top:82.48%" data-systeme="applis" aria-pressed="true" aria-label="Applications clients et préparation" title="Applications clients et préparation"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10.5 18h3"/><path d="M10 8h4M10 11h4"/></svg></button><button type="button" class="ca-bouton" style="left:31.25%;top:82.48%" data-systeme="preparation" aria-pressed="true" aria-label="Préparation de commandes" title="Préparation de commandes"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6v12M7 6v12M10 6v12M14 6v12M16.5 6v12M20 6v12"/></svg></button><button type="button" class="ca-bouton" style="left:12.50%;top:50.00%" data-systeme="standard" aria-pressed="true" aria-label="Standard téléphonique (VoIP)" title="Standard téléphonique (VoIP)"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13v-1a7 7 0 0 1 14 0v1"/><rect x="3.5" y="13" width="4" height="6" rx="1.5"/><rect x="16.5" y="13" width="4" height="6" rx="1.5"/><path d="M18.5 19a3 3 0 0 1-3 2.5h-2"/></svg></button><button type="button" class="ca-bouton" style="left:31.25%;top:17.52%" data-systeme="crm" aria-pressed="true" aria-label="CRM et service client" title="CRM et service client"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></button>
+    <p class="ca-centre" aria-live="polite"><strong data-composer-n>6</strong><span data-composer-texte data-gabarit="{n} systèmes sur 6" data-aucun="Aucun système choisi">6 systèmes sur 6</span></p>
+  </div>
+  <p class="ca-liste" data-composer-liste>Site de vente · ERP · Applications · Préparation · Standard VoIP · CRM</p>
+  <p class="ca-aide">Touchez une icône pour retirer ou ajouter un système.</p>
+</div>
   </div>
 </section>
 </main>
@@ -485,6 +456,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <nav aria-label="Plan du site">
       <p><strong>Plan du site</strong></p>
       <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/systemes" data-libelle="Les six systèmes">Les six systèmes</a></li><li><a href="/parcours" data-libelle="Le tour d&#39;une commande">Le tour d&#39;une commande</a></li><li><a href="/demonstration" data-libelle="Démonstration">Démonstration</a></li></ul>
+    </nav>
+    <nav aria-label="Les six systèmes">
+      <p><strong>Les six systèmes</strong></p>
+      <ul class="pied-systemes"><li><a href="/systemes#site" data-libelle="Les six systèmes">Site de vente</a></li><li><a href="/systemes#erp" data-libelle="Les six systèmes">ERP</a></li><li><a href="/systemes#applis" data-libelle="Les six systèmes">Applications</a></li><li><a href="/systemes#preparation" data-libelle="Les six systèmes">Préparation</a></li><li><a href="/systemes#standard" data-libelle="Les six systèmes">Standard VoIP</a></li><li><a href="/systemes#crm" data-libelle="Les six systèmes">CRM</a></li></ul>
     </nav>
     <div>
       <p><strong>Informations</strong></p>

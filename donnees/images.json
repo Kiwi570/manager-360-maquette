@@ -917,5 +917,431 @@
       "grok/parcours-livraison-1600.webp": 39918
     },
     "media": "c.media({ nom: 'grok/parcours-livraison', alt: \"Un colis posé sur le paillasson, juste derrière la porte d'entrée ouverte\", cadrage: '61% 41%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "grok/parcours-commande": {
+    "nom": "grok/parcours-commande",
+    "source": "recu/grok/parcours-commande.jpg",
+    "role": "carte-service",
+    "alt": "Le soir, un client passe commande sur son téléphone depuis son canapé",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "4df83de447064d7c",
+    "ratio": "16:10",
+    "largeurs": [
+      640,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "74% 57%",
+    "sujet": {
+      "x": 0,
+      "y": 38.9,
+      "l": 96.6,
+      "h": 33.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.74,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.63,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.57,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.51,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 170,
+      "top": 0,
+      "width": 1530,
+      "height": 956,
+      "source": [
+        1700,
+        956
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/parcours-commande-640.webp",
+      "grok/parcours-commande-1168.webp",
+      "grok/parcours-commande-1600.webp"
+    ],
+    "poids": {
+      "grok/parcours-commande-640.webp": 9086,
+      "grok/parcours-commande-1168.webp": 18766,
+      "grok/parcours-commande-1600.webp": 28608
+    },
+    "media": "c.media({ nom: 'grok/parcours-commande', alt: \"Le soir, un client passe commande sur son téléphone depuis son canapé\", cadrage: '74% 57%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "grok/parcours-erp": {
+    "nom": "grok/parcours-erp",
+    "source": "recu/grok/parcours-erp.jpg",
+    "role": "carte-service",
+    "alt": "Un gestionnaire, de dos, devant deux écrans près du stock et d'un chariot de colis",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "a663cd7e5aef5f61",
+    "ratio": "16:10",
+    "largeurs": [
+      640,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 40%",
+    "sujet": {
+      "x": 6.1,
+      "y": 16.7,
+      "l": 72.9,
+      "h": 44.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.63,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.59,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.55,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.47,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 125,
+      "top": 0,
+      "width": 1613,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/parcours-erp-640.webp",
+      "grok/parcours-erp-1168.webp",
+      "grok/parcours-erp-1600.webp"
+    ],
+    "poids": {
+      "grok/parcours-erp-640.webp": 13858,
+      "grok/parcours-erp-1168.webp": 28290,
+      "grok/parcours-erp-1600.webp": 41190
+    },
+    "media": "c.media({ nom: 'grok/parcours-erp', alt: \"Un gestionnaire, de dos, devant deux écrans près du stock et d'un chariot de colis\", cadrage: '50% 40%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "grok/parcours-equipe": {
+    "nom": "grok/parcours-equipe",
+    "source": "recu/grok/parcours-equipe.jpg",
+    "role": "carte-service",
+    "alt": "Un préparateur, de dos, attrape un carton en hauteur dans une allée du stock, un téléphone au bras",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "82f8c4a07f07b441",
+    "ratio": "16:10",
+    "largeurs": [
+      640,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "46% 45%",
+    "sujet": {
+      "x": 10.4,
+      "y": 5.6,
+      "l": 86.8,
+      "h": 94.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.32,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.3,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.17,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1613,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/parcours-equipe-640.webp",
+      "grok/parcours-equipe-1168.webp",
+      "grok/parcours-equipe-1600.webp"
+    ],
+    "poids": {
+      "grok/parcours-equipe-640.webp": 20422,
+      "grok/parcours-equipe-1168.webp": 42920,
+      "grok/parcours-equipe-1600.webp": 61844
+    },
+    "media": "c.media({ nom: 'grok/parcours-equipe', alt: \"Un préparateur, de dos, attrape un carton en hauteur dans une allée du stock, un téléphone au bras\", cadrage: '46% 45%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "grok/parcours-scan": {
+    "nom": "grok/parcours-scan",
+    "source": "recu/grok/parcours-scan.jpg",
+    "role": "carte-service",
+    "alt": "Vue du dessus : deux mains ferment un carton au ruban adhésif, un scanner à côté",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "8ce2982422270b67",
+    "ratio": "16:10",
+    "largeurs": [
+      640,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "53% 46%",
+    "sujet": {
+      "x": 6.2,
+      "y": 5.6,
+      "l": 76.4,
+      "h": 61.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.67,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.54,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.53,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.49,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 179,
+      "top": 0,
+      "width": 1613,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/parcours-scan-640.webp",
+      "grok/parcours-scan-1168.webp",
+      "grok/parcours-scan-1600.webp"
+    ],
+    "poids": {
+      "grok/parcours-scan-640.webp": 11924,
+      "grok/parcours-scan-1168.webp": 27436,
+      "grok/parcours-scan-1600.webp": 44092
+    },
+    "media": "c.media({ nom: 'grok/parcours-scan', alt: \"Vue du dessus : deux mains ferment un carton au ruban adhésif, un scanner à côté\", cadrage: '53% 46%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "grok/parcours-appel": {
+    "nom": "grok/parcours-appel",
+    "source": "recu/grok/parcours-appel.jpg",
+    "role": "carte-service",
+    "alt": "Un conseiller, de dos, avec son casque, face à une fenêtre aux lumières de la ville",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "619a3c760a1a013e",
+    "ratio": "16:10",
+    "largeurs": [
+      640,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "56% 52%",
+    "sujet": {
+      "x": 23.7,
+      "y": 11.1,
+      "l": 76.3,
+      "h": 72.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.6,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.53,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.46,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.08,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 179,
+      "top": 0,
+      "width": 1613,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/parcours-appel-640.webp",
+      "grok/parcours-appel-1168.webp",
+      "grok/parcours-appel-1600.webp"
+    ],
+    "poids": {
+      "grok/parcours-appel-640.webp": 14738,
+      "grok/parcours-appel-1168.webp": 28576,
+      "grok/parcours-appel-1600.webp": 40374
+    },
+    "media": "c.media({ nom: 'grok/parcours-appel', alt: \"Un conseiller, de dos, avec son casque, face à une fenêtre aux lumières de la ville\", cadrage: '56% 52%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "grok/demo-rencontre": {
+    "nom": "grok/demo-rencontre",
+    "source": "recu/grok/demo-rencontre.jpg",
+    "role": "carte-service",
+    "alt": "Deux personnes, de dos, devant un grand écran dans une petite salle de réunion le soir",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "4b762619961760cb",
+    "ratio": "16:10",
+    "largeurs": [
+      640,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 54%",
+    "sujet": {
+      "x": 0,
+      "y": 22.2,
+      "l": 98.8,
+      "h": 66.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.65,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.48,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.43,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.43,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 136,
+      "top": 0,
+      "width": 1530,
+      "height": 956,
+      "source": [
+        1700,
+        956
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/demo-rencontre-640.webp",
+      "grok/demo-rencontre-1168.webp",
+      "grok/demo-rencontre-1600.webp"
+    ],
+    "poids": {
+      "grok/demo-rencontre-640.webp": 7464,
+      "grok/demo-rencontre-1168.webp": 16560,
+      "grok/demo-rencontre-1600.webp": 25032
+    },
+    "media": "c.media({ nom: 'grok/demo-rencontre', alt: \"Deux personnes, de dos, devant un grand écran dans une petite salle de réunion le soir\", cadrage: '50% 54%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
   }
 }

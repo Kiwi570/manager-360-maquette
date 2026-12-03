@@ -110,6 +110,87 @@
       ],
       "grilleDispenses": {},
       "notes": "Site actuel : une seule page de connexion en hébreu (RTL), aucune image, logo SVG en ligne. Passes : rapide ciblée (70 échecs), standard (182, surtout le tour empilé sans JavaScript), standard (10), films ciblés (0), formats --complet mesures+écran (4, puis 2, puis 0)."
+    },
+    {
+      "version": 2,
+      "skill": "v11.1",
+      "perimetre": [
+        "accueil",
+        "systemes",
+        "parcours",
+        "demonstration",
+        "404"
+      ],
+      "etapes": [
+        {
+          "etape": "audit d’expérience (document) et audit complet",
+          "budget": 0,
+          "debut": "2026-12-03T17:38:00+01:00",
+          "fin": "2026-12-03T18:05:00+01:00"
+        },
+        {
+          "etape": "document Grok v2",
+          "budget": 5,
+          "debut": "2026-12-03T18:07:00+01:00",
+          "fin": "2026-12-03T18:10:00+01:00"
+        },
+        {
+          "etape": "construction v2 : accueil",
+          "budget": 40,
+          "debut": "2026-12-03T17:10:12.750Z",
+          "fin": "2026-12-03T18:22:00+01:00"
+        },
+        {
+          "etape": "construction v2 : pages intérieures (console, parcours, démonstration)",
+          "budget": 40,
+          "debut": "2026-12-03T18:22:00+01:00",
+          "fin": "2026-12-03T18:31:00+01:00"
+        },
+        {
+          "etape": "harmonisation v2",
+          "budget": 15,
+          "debut": "2026-12-03T18:31:00+01:00",
+          "fin": "2026-12-03T18:40:00+01:00"
+        },
+        {
+          "etape": "contrôle des images Grok v2 et audit v2",
+          "budget": 25,
+          "debut": "2026-12-03T18:40:00+01:00",
+          "fin": "2026-12-03T19:18:00+01:00"
+        },
+        {
+          "etape": "livraison v2",
+          "budget": 5,
+          "debut": "2026-12-03T19:18:00+01:00",
+          "fin": "2026-12-03T19:22:00+01:00"
+        }
+      ],
+      "attentes": [
+        {
+          "pour": "images Grok v2",
+          "debut": "2026-12-03T18:10:00+01:00",
+          "fin": "2026-12-03T18:34:00+01:00"
+        }
+      ],
+      "allersRetours": 1,
+      "modules": [],
+      "audit": {
+        "niveau": "standard + passe des formats (0 échec)",
+        "echecsPremierPassage": 70,
+        "relances": 1,
+        "corrections": [
+          "pied : liens ERP et CRM à 44 px",
+          "cartes de l’accueil : écran caché sur téléphone",
+          "console : panneaux empilés dès le premier affichage (CLS)",
+          "console : adresse mise à jour sur l’onglet courant",
+          "anneau à composer complet au clavier",
+          "rassemblement sans éparpillement sur téléphone",
+          "2 images Grok rééchantillonnées (compression)"
+        ]
+      },
+      "effetsRetires": [],
+      "grilleDispenses": {},
+      "notes": "v2 d’après l’audit d’expérience : accueil raccourci, anneau jouable, console des systèmes, harmonisation."
     }
   ]
 }

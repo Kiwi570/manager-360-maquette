@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/rubik-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/heebo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#06163a">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -110,7 +110,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <div class="demo-principal">
       <p class="surtitre ouv-apparait" data-anime="gsap">Démonstration</p>
       <h1 class="ouv-titre" data-anime="gsap"><span class="ligne-masque"><span class="ouv-ligne">Demander</span></span><span class="ligne-masque"><span class="ouv-ligne"><em>une démonstration.</em></span></span></h1>
-      <p class="demo-intro ouv-apparait" data-anime="gsap">Trois étapes, environ une minute. Commencez par choisir les systèmes à voir sur l&#39;anneau.</p>
+      <p class="demo-intro ouv-apparait" data-anime="gsap">Trois étapes, environ une minute. Commencez par composer votre anneau : les systèmes à voir pendant la démonstration.</p>
       <p class="demo-info ouv-apparait" data-anime="gsap" data-info-cle>1. Vos systèmes · 2. Votre activité · 3. Vos coordonnées</p>
       <p class="ouv-apparait demo-commencer" data-anime="gsap"><a class="bouton" href="#demande" data-sans-transition data-action-principale>Commencer la demande</a></p>
       <form class="demande" id="demande" data-formulaire data-etapes data-anime aria-labelledby="demande-titre">
@@ -122,10 +122,18 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <div class="demande-cadre" data-cadre>
           <fieldset class="demande-etape" data-etape-form="1">
             <legend>Vos systèmes</legend>
-            <p class="demande-aide">Les systèmes cochés sur l&#39;anneau sont repris ici ; modifiez-les si besoin.</p>
-            <div class="composer-choix demande-choix" data-composer-choix>
-              <button type="button" class="choix" data-systeme="site" aria-pressed="true"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h2l2.2 9.2a1 1 0 0 0 1 .8h7.6a1 1 0 0 0 1-.8L19.5 9H7.2" /><circle cx="10" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg><span>Site de vente</span></button><button type="button" class="choix" data-systeme="erp" aria-pressed="true"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg><span>ERP</span></button><button type="button" class="choix" data-systeme="applis" aria-pressed="true"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10.5 18h3"/><path d="M10 8h4M10 11h4"/></svg><span>Applications</span></button><button type="button" class="choix" data-systeme="preparation" aria-pressed="true"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6v12M7 6v12M10 6v12M14 6v12M16.5 6v12M20 6v12"/></svg><span>Préparation</span></button><button type="button" class="choix" data-systeme="standard" aria-pressed="true"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13v-1a7 7 0 0 1 14 0v1"/><rect x="3.5" y="13" width="4" height="6" rx="1.5"/><rect x="16.5" y="13" width="4" height="6" rx="1.5"/><path d="M18.5 19a3 3 0 0 1-3 2.5h-2"/></svg><span>Standard VoIP</span></button><button type="button" class="choix" data-systeme="crm" aria-pressed="true"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg><span>CRM</span></button>
-            </div>
+            <p class="demande-aide">Touchez une icône sur l&#39;anneau pour retirer ou ajouter un système.</p>
+            <div class="demande-anneau"><div class="composer" data-composer>
+  <div class="composer-anneau" data-visuel data-effet="anneau-composer" data-composer-choix>
+    <svg viewBox="0 0 400 400" aria-hidden="true">
+      <circle class="ca-fond" cx="200" cy="200" r="150"/>
+      <path class="ca-segment est-choisi" data-segment="site" d="M 205.2 50.1 A 150 150 0 0 1 327.2 120.5"/><path class="ca-segment est-choisi" data-segment="erp" d="M 332.4 129.6 A 150 150 0 0 1 332.4 270.4"/><path class="ca-segment est-choisi" data-segment="applis" d="M 327.2 279.5 A 150 150 0 0 1 205.2 349.9"/><path class="ca-segment est-choisi" data-segment="preparation" d="M 194.8 349.9 A 150 150 0 0 1 72.8 279.5"/><path class="ca-segment est-choisi" data-segment="standard" d="M 67.6 270.4 A 150 150 0 0 1 67.6 129.6"/><path class="ca-segment est-choisi" data-segment="crm" d="M 72.8 120.5 A 150 150 0 0 1 194.8 50.1"/>
+    </svg>
+    <button type="button" class="ca-bouton" style="left:68.75%;top:17.52%" data-systeme="site" aria-pressed="true" aria-label="Site de vente en ligne" title="Site de vente en ligne"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h2l2.2 9.2a1 1 0 0 0 1 .8h7.6a1 1 0 0 0 1-.8L19.5 9H7.2" /><circle cx="10" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg></button><button type="button" class="ca-bouton" style="left:87.50%;top:50.00%" data-systeme="erp" aria-pressed="true" aria-label="ERP" title="ERP"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg></button><button type="button" class="ca-bouton" style="left:68.75%;top:82.48%" data-systeme="applis" aria-pressed="true" aria-label="Applications clients et préparation" title="Applications clients et préparation"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10.5 18h3"/><path d="M10 8h4M10 11h4"/></svg></button><button type="button" class="ca-bouton" style="left:31.25%;top:82.48%" data-systeme="preparation" aria-pressed="true" aria-label="Préparation de commandes" title="Préparation de commandes"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6v12M7 6v12M10 6v12M14 6v12M16.5 6v12M20 6v12"/></svg></button><button type="button" class="ca-bouton" style="left:12.50%;top:50.00%" data-systeme="standard" aria-pressed="true" aria-label="Standard téléphonique (VoIP)" title="Standard téléphonique (VoIP)"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13v-1a7 7 0 0 1 14 0v1"/><rect x="3.5" y="13" width="4" height="6" rx="1.5"/><rect x="16.5" y="13" width="4" height="6" rx="1.5"/><path d="M18.5 19a3 3 0 0 1-3 2.5h-2"/></svg></button><button type="button" class="ca-bouton" style="left:31.25%;top:17.52%" data-systeme="crm" aria-pressed="true" aria-label="CRM et service client" title="CRM et service client"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></button>
+    <p class="ca-centre" aria-live="polite"><strong data-composer-n>6</strong><span data-composer-texte data-gabarit="{n} systèmes sur 6" data-aucun="Aucun système choisi">6 systèmes sur 6</span></p>
+  </div>
+  <p class="ca-liste" data-composer-liste>Site de vente · ERP · Applications · Préparation · Standard VoIP · CRM</p>
+</div></div>
             <input type="hidden" name="systemes" value="site,erp,applis,preparation,standard,crm" data-systemes>
             <p class="champ-erreur" data-erreur-systemes data-texte="Choisissez au moins un système." aria-live="polite"></p>
             <p class="demande-boutons"><button type="button" class="bouton" data-suivant>Étape suivante</button></p>
@@ -153,24 +161,30 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
               <p class="champ"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" required></p>
               <p class="champ champ--large"><label for="message">Un mot sur votre besoin (facultatif)</label><textarea id="message" name="message" rows="3"></textarea></p>
             </div>
-            <p class="demande-rgpd">Vos données servent uniquement à organiser la démonstration. Politique de confidentialité : à compléter.</p>
+            <p class="demande-rgpd">Vos données servent uniquement à organiser la démonstration.</p>
             <p class="demande-boutons"><button type="button" class="bouton bouton--contour" data-precedent>Retour</button><button type="submit" class="bouton">Envoyer la demande</button></p>
-            <p class="demande-message" data-message-envoi data-texte="Merci : votre demande est prête. Dans cette maquette, rien n&#39;a été envoyé." tabindex="-1" hidden></p>
           </fieldset>
+        </div>
+        <div class="demande-retour" data-retour data-grille="retour" hidden>
+          <div class="colis" aria-hidden="true">
+            <span class="colis-rabat colis-rabat--g"></span><span class="colis-rabat colis-rabat--d"></span>
+            <span class="colis-corps"><span class="colis-etiquette"><i></i><i></i><i></i></span></span>
+            <span class="colis-ruban"></span>
+            <span class="colis-tampon">Demande prête</span>
+          </div>
+          <p class="demande-message" data-message-envoi data-texte="Merci : votre demande est prête. Dans cette maquette, rien n&#39;a été envoyé." tabindex="-1" hidden></p>
+          <p class="demande-retour-recap">Systèmes : <strong data-retour-systemes></strong></p>
         </div>
         <p class="demande-simule">Formulaire simulé dans cette maquette : rien n&#39;est envoyé.</p>
       </form>
     </div>
     <aside class="demo-cote" aria-label="Récapitulatif">
       <div class="demo-cote-collant">
-        <div class="demo-anneau" data-iris-centre="disque"><div class="composer-anneau" data-visuel data-effet="anneau-composer">
-    <svg viewBox="0 0 400 400" aria-hidden="true">
-      <circle class="ca-fond" cx="200" cy="200" r="150"/>
-      <path class="ca-segment" data-segment="site" d="M 205.2 50.1 A 150 150 0 0 1 327.2 120.5"/><path class="ca-segment" data-segment="erp" d="M 332.4 129.6 A 150 150 0 0 1 332.4 270.4"/><path class="ca-segment" data-segment="applis" d="M 327.2 279.5 A 150 150 0 0 1 205.2 349.9"/><path class="ca-segment" data-segment="preparation" d="M 194.8 349.9 A 150 150 0 0 1 72.8 279.5"/><path class="ca-segment" data-segment="standard" d="M 67.6 270.4 A 150 150 0 0 1 67.6 129.6"/><path class="ca-segment" data-segment="crm" d="M 72.8 120.5 A 150 150 0 0 1 194.8 50.1"/>
-      <g class="ca-etiquette" data-etiquette="site" transform="translate(278.0 18.5)"><circle cx="17" cy="17" r="17"/><svg class="icone" x="5" y="5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h2l2.2 9.2a1 1 0 0 0 1 .8h7.6a1 1 0 0 0 1-.8L19.5 9H7.2" /><circle cx="10" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg></g><g class="ca-etiquette" data-etiquette="erp" transform="translate(373.0 183.0)"><circle cx="17" cy="17" r="17"/><svg class="icone" x="5" y="5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg></g><g class="ca-etiquette" data-etiquette="applis" transform="translate(278.0 347.5)"><circle cx="17" cy="17" r="17"/><svg class="icone" x="5" y="5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10.5 18h3"/><path d="M10 8h4M10 11h4"/></svg></g><g class="ca-etiquette" data-etiquette="preparation" transform="translate(88.0 347.5)"><circle cx="17" cy="17" r="17"/><svg class="icone" x="5" y="5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6v12M7 6v12M10 6v12M14 6v12M16.5 6v12M20 6v12"/></svg></g><g class="ca-etiquette" data-etiquette="standard" transform="translate(-7.0 183.0)"><circle cx="17" cy="17" r="17"/><svg class="icone" x="5" y="5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13v-1a7 7 0 0 1 14 0v1"/><rect x="3.5" y="13" width="4" height="6" rx="1.5"/><rect x="16.5" y="13" width="4" height="6" rx="1.5"/><path d="M18.5 19a3 3 0 0 1-3 2.5h-2"/></svg></g><g class="ca-etiquette" data-etiquette="crm" transform="translate(88.0 18.5)"><circle cx="17" cy="17" r="17"/><svg class="icone" x="5" y="5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></g>
-    </svg>
-    <p class="ca-centre" aria-live="polite"><strong data-composer-n>6</strong><span data-composer-texte>6 systèmes sur 6</span></p>
-  </div></div>
+        <figure class="media demo-photo" data-grok data-iris-centre style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/demo-rencontre-1600.webp" srcset="/assets/images/grok/demo-rencontre-640.webp 640w, /assets/images/grok/demo-rencontre-1168.webp 1168w, /assets/images/grok/demo-rencontre-1600.webp 1600w" sizes="(max-width: 1000px) 92vw, 36vw" alt="Deux personnes, de dos, devant un grand écran dans une petite salle de réunion le soir" width="1600" height="1000" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
         <div class="recap" data-recap>
           <h2>Récapitulatif</h2>
           <dl>
@@ -191,15 +205,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <div class="conteneur demo-suite-grille" data-anime="cascade">
     <article class="demo-carte">
       <figure class="media demo-carte-photo" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/grok/systeme-preparation-1600.webp" srcset="/assets/images/grok/systeme-preparation-640.webp 640w, /assets/images/grok/systeme-preparation-1168.webp 1168w, /assets/images/grok/systeme-preparation-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 45vw" alt="Mains gantées scannant un carton sur la table d’emballage" width="1600" height="1000" loading="lazy" decoding="async">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/systemes-ouverture-mobile-640.webp 640w, /assets/images/grok/systemes-ouverture-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 45vw">
+    <img src="/assets/images/grok/systemes-ouverture-1280.webp" srcset="/assets/images/grok/systemes-ouverture-640.webp 640w, /assets/images/grok/systemes-ouverture-1280.webp 1280w, /assets/images/grok/systemes-ouverture-1920.webp 1920w" sizes="(max-width: 760px) 92vw, 45vw" alt="Espace ouvert où le bureau rejoint le stock : écrans, rayonnages et table d’emballage" width="1280" height="549" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
       <div><h2>Six systèmes, un seul ensemble</h2><a href="/systemes" class="lien-fleche" data-libelle="Les six systèmes">Les six systèmes</a></div>
     </article><article class="demo-carte">
       <figure class="media demo-carte-photo" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/grok/parcours-livraison-1600.webp" srcset="/assets/images/grok/parcours-livraison-640.webp 640w, /assets/images/grok/parcours-livraison-1168.webp 1168w, /assets/images/grok/parcours-livraison-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 45vw" alt="Un colis posé sur le paillasson, juste derrière la porte d’entrée ouverte" width="1600" height="1000" loading="lazy" decoding="async">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/parcours-ouverture-mobile-640.webp 640w, /assets/images/grok/parcours-ouverture-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 45vw">
+    <img src="/assets/images/grok/parcours-ouverture-1280.webp" srcset="/assets/images/grok/parcours-ouverture-640.webp 640w, /assets/images/grok/parcours-ouverture-1280.webp 1280w, /assets/images/grok/parcours-ouverture-1920.webp 1920w" sizes="(max-width: 760px) 92vw, 45vw" alt="Un colis fraîchement fermé sur la table d’emballage, une étiquette vierge, un scanner à côté" width="1280" height="853" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
       <div><h2>Du clic jusqu&#39;au client</h2><a href="/parcours" class="lien-fleche" data-libelle="Le tour d&#39;une commande">Le tour d&#39;une commande</a></div>
@@ -216,6 +230,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <nav aria-label="Plan du site">
       <p><strong>Plan du site</strong></p>
       <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/systemes" data-libelle="Les six systèmes">Les six systèmes</a></li><li><a href="/parcours" data-libelle="Le tour d&#39;une commande">Le tour d&#39;une commande</a></li><li><a href="/demonstration" data-libelle="Démonstration" aria-current="page">Démonstration</a></li></ul>
+    </nav>
+    <nav aria-label="Les six systèmes">
+      <p><strong>Les six systèmes</strong></p>
+      <ul class="pied-systemes"><li><a href="/systemes#site" data-libelle="Les six systèmes">Site de vente</a></li><li><a href="/systemes#erp" data-libelle="Les six systèmes">ERP</a></li><li><a href="/systemes#applis" data-libelle="Les six systèmes">Applications</a></li><li><a href="/systemes#preparation" data-libelle="Les six systèmes">Préparation</a></li><li><a href="/systemes#standard" data-libelle="Les six systèmes">Standard VoIP</a></li><li><a href="/systemes#crm" data-libelle="Les six systèmes">CRM</a></li></ul>
     </nav>
     <div>
       <p><strong>Informations</strong></p>

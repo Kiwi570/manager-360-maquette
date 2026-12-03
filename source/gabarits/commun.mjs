@@ -105,6 +105,10 @@ function pied(c) {
       <p><strong>${c.t('commun.sommaire')}</strong></p>
       <ul>${navigation(c).map((k) => html`<li>${c.lien(k)}</li>`)}</ul>
     </nav>
+    ${c.donnees.systemes ? html`<nav aria-label="${c.s('commun.piedSystemes')}">
+      <p><strong>${c.t('commun.piedSystemes')}</strong></p>
+      <ul class="pied-systemes">${c.donnees.systemes.map((s) => html`<li>${c.lien('systemes', { ancre: s.cle, texte: s.court })}</li>`)}</ul>
+    </nav>` : ''}
     <div>
       <p><strong>${c.t('commun.confort')}</strong></p>
       <ul>

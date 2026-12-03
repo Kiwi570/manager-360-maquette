@@ -1,18 +1,20 @@
-/* Accueil de Manager 360 : direction « Orbite 360 ».
-   Ouverture (anneau et six systèmes en orbite), principe, six systèmes, tour d'une commande (scène collante),
-   tableau de bord qui se compose, appli de préparation, composeur de système, appel final. */
+/* Accueil de Manager 360 · v2 (d'après l'audit d'expérience) : six sections au lieu de huit.
+   1 Ouverture jouable (pastilles cliquables, anneau qu'on fait tourner) · 2 Six outils réunis (rassemblement au défilement)
+   3 Les six systèmes, cartes compactes · 4 Le tour d'une commande, lancé par un bouton (8 s), appli comprise
+   5 Un seul écran, statuts qui avancent au clic · 6 Composez votre système + appel final. */
 import { html, brut } from '../../outils/gabarit.mjs';
 import { anneauLogo } from '../gabarits/commun.mjs';
 import { ecran, icone, iconeSvg } from '../gabarits/ecrans.mjs';
 
 export const page = { cle: 'accueil', fichier: 'index', imagePartage: 'grok/accueil-ouverture-1280.webp' };
 
-/* Anneau de la tour : cercle de rayon 200 centré en 250,250 ; stations tous les 60°, en partant du haut. */
-const station = (i) => { const a = (-90 + i * 60) * Math.PI / 180; return { x: 250 + 200 * Math.cos(a), y: 250 + 200 * Math.sin(a) }; };
+/* Anneau du tour : rayon 200 autour de 250,250 ; stations tous les 60°, en partant du haut (en % pour les boutons HTML). */
+const angle = (i) => (-90 + i * 60) * Math.PI / 180;
+const stationPct = (i) => ({ x: (50 + 40 * Math.cos(angle(i))).toFixed(2), y: (50 + 40 * Math.sin(angle(i))).toFixed(2) });
 
 export default (c) => {
   const S = c.donnees.systemes, E = c.donnees.etapes;
-  const nomSysteme = (cle) => S.find((s) => s.cle === cle).court;
+  const court = (cle) => S.find((s) => s.cle === cle).court;
   return html`
 <section class="hero sombre" id="debut">
   ${c.media({ nom: 'grok/accueil-ouverture', alt: 'Entrepôt de préparation de commandes la nuit, allées de rayonnages éclairées de bleu', cadrage: '62% 50%', priorite: true, classe: 'hero-fond', sizes: '100vw' })}
@@ -27,83 +29,101 @@ export default (c) => {
       </p>
       <p class="hero-info hero-apparait" data-anime="gsap" data-info-cle><span class="hero-info-pastille">6</span>${c.t('accueil.hero.info')}</p>
     </div>
-    <div class="orbite" role="img" aria-label="${c.s('accueil.hero.anneau')}">
+    <div class="hero-objet">
+    <div class="orbite" data-grille="manipuler" data-orbite>
       <svg class="orbite-traces" viewBox="0 0 600 600" aria-hidden="true">
         <ellipse class="orbite-ellipse" cx="300" cy="300" rx="286" ry="250"/>
         <ellipse class="orbite-ellipse orbite-ellipse--2" cx="300" cy="300" rx="230" ry="196" transform="rotate(-24 300 300)"/>
       </svg>
       <div class="orbite-anneau" data-iris-centre="disque">
-        <div class="orbite-tourne" data-effet="anneau-defile">${anneauLogo('orbite-svg', false)}</div>
-        <span class="orbite-360">360°</span>
+        <div class="orbite-tourne" data-effet="anneau-defile" aria-hidden="true">${anneauLogo('orbite-svg', false)}</div>
+        <div class="orbite-centre" aria-live="polite">
+          <span class="orbite-360" data-orbite-defaut>360°</span>
+          ${S.map((s) => html`<span class="orbite-fiche" data-orbite-fiche="${s.cle}" hidden>${icone(s.cle, 'orbite-fiche-icone')}<strong>${s.court}</strong>${c.lien('systemes', { ancre: s.cle, classe: 'orbite-fiche-lien', texte: c.t('accueil.hero.voir') })}</span>`)}
+        </div>
       </div>
-      <ul class="orbite-modules" data-effet="orbite" aria-hidden="true">
-        ${S.map((s, i) => html`<li class="orbite-module" style="--i:${i}">${icone(s.cle, 'orbite-icone')}<span>${s.court}</span></li>`)}
+      <ul class="orbite-modules" data-effet="orbite">
+        ${S.map((s, i) => html`<li class="orbite-module" style="--i:${i}"><button type="button" class="orbite-bouton" data-orbite-choix="${s.cle}" aria-pressed="false" aria-label="${s.nom}">${icone(s.cle, 'orbite-icone')}<span>${s.court}</span></button></li>`)}
       </ul>
+    </div>
+    <p class="orbite-aide hero-apparait" data-anime="gsap"><span class="aide-souris">${c.t('accueil.hero.aideSouris')}</span><span class="aide-doigt">${c.t('accueil.hero.aideDoigt')}</span></p>
     </div>
   </div>
 </section>
 
-<section class="manifeste clair" id="principe">
-  <div class="conteneur manifeste-grille">
-    <p class="surtitre" data-anime>${c.t('accueil.manifeste.surtitre')}</p>
-    <h2 class="manifeste-texte" data-effet="manifeste">${c.t('accueil.manifeste.texte')}</h2>
-    <ul class="manifeste-icones" data-visuel data-anime="cascade" aria-hidden="true">${S.map((s) => html`<li>${icone(s.cle)}</li>`)}</ul>
+<section class="rassemble clair" id="principe">
+  <div class="conteneur rassemble-grille">
+    <div class="rassemble-texte">
+      <p class="surtitre" data-anime>${c.t('accueil.manifeste.surtitre')}</p>
+      <h2 class="titre-section" data-anime="lignes">${c.t('accueil.manifeste.titre1')} <em>${c.t('accueil.manifeste.titre2')}</em></h2>
+      <p class="manifeste-texte" data-effet="manifeste">${c.t('accueil.manifeste.texte')}</p>
+    </div>
+    <div class="rassemble-scene" data-visuel data-effet="rassemblement" aria-hidden="true">
+      <svg class="rassemble-rayons" viewBox="0 0 100 100">${S.map((s, i) => brut(`<path class="rassemble-rayon" pathLength="1" d="M50 50 L${(50 + 39 * Math.cos(angle(i))).toFixed(2)} ${(50 + 39 * Math.sin(angle(i))).toFixed(2)}"/>`))}</svg>
+      <div class="rassemble-anneau" data-superpose>${anneauLogo('rassemble-svg', false)}<span>360°</span></div>
+      ${S.map((s, i) => html`<div class="fenetre" style="--i:${i}" data-superpose><span class="fenetre-barre"><i></i><i></i><i></i></span><span class="fenetre-corps">${icone(s.cle)}<b>${s.court}</b></span></div>`)}
+    </div>
   </div>
 </section>
 
 <section class="systemes clair" id="systemes">
   <div class="conteneur">
-    <div class="section-tete">
-      <p class="surtitre" data-anime>${c.t('accueil.systemes.surtitre')}</p>
-      <h2 class="titre-section" data-anime="lignes">${c.t('accueil.systemes.titre1')} <em>${c.t('accueil.systemes.titre2')}</em></h2>
-      <p class="section-intro" data-anime>${c.t('accueil.systemes.texte')}</p>
+    <div class="section-tete section-tete--ligne">
+      <div>
+        <p class="surtitre" data-anime>${c.t('accueil.systemes.surtitre')}</p>
+        <h2 class="titre-section" data-anime="lignes">${c.t('accueil.systemes.titre1')} <em>${c.t('accueil.systemes.titre2')}</em></h2>
+      </div>
+      <p class="section-intro" data-anime>${c.t('accueil.systemes.texte')}<span class="aide-souris"> ${c.t('accueil.systemes.survol')}</span></p>
     </div>
-    <ul class="systemes-grille" data-anime="cascade">
-      ${S.map((s) => html`<li class="carte-systeme" data-survol="incline" data-survol-force="4">
-        <div class="carte-visuel">
-          ${c.media({ nom: s.image, alt: s.alt, classe: 'carte-photo', sizes: '(max-width: 760px) 92vw, (max-width: 1100px) 46vw, 30vw' })}
-          ${ecran(s.cle, 'mini')}
-        </div>
-        <div class="carte-texte">
-          <p class="carte-num">${s.num}</p>
-          <h3>${s.nom}</h3>
-          <p class="carte-sous">${s.sous}</p>
-          <p>${s.texte}</p>
-          ${c.lien('systemes', { ancre: s.cle, classe: 'lien-fleche', texte: html`${c.t('accueil.systemes.decouvrir')}<span class="visuellement-cache"> : ${s.nom}</span>` })}
-        </div>
-      </li>`)}
-    </ul>
-    <p class="note-illustratif">${c.t('commun.illustratif')}</p>
+    <div class="systemes-piste" role="region" tabindex="0" aria-label="${c.s('accueil.systemes.region')}">
+      <ul class="systemes-grille" data-anime="cascade">
+        ${S.map((s) => html`<li class="carte-systeme">
+          <a class="carte-lien" href="${c.url('systemes', s.cle)}" data-libelle="${c.libelle('systemes')}">
+            <span class="carte-visuel">
+              ${c.media({ nom: s.image, alt: s.alt, classe: 'carte-photo', sizes: '(max-width: 680px) 78vw, (max-width: 1100px) 46vw, 30vw' })}
+              ${ecran(s.cle, 'mini')}
+            </span>
+            <span class="carte-texte">
+              <span class="carte-num">${s.num}</span>
+              <span class="carte-titre">${s.nom}</span>
+              <span class="carte-sous">${s.sous}</span>
+            </span>
+          </a>
+        </li>`)}
+      </ul>
+    </div>
+    <p class="note-illustratif"><span class="aide-carrousel">${c.t('accueil.systemes.glisser')} · </span>${c.t('commun.illustratif')}</p>
   </div>
 </section>
 
-<section class="tour sombre" id="tour" data-scene data-entete-cache data-effet="tour-commande">
-  <div class="tour-collant" data-collant>
-    <div class="conteneur tour-grille">
-      <div class="tour-tete">
-        <p class="surtitre">${c.t('accueil.tour.surtitre')}</p>
-        <h2 class="titre-section">${c.t('accueil.tour.titre1')} <em>${c.t('accueil.tour.titre2')}</em></h2>
-        <p class="tour-intro masque-ecran-bas">${c.t('accueil.tour.texte')}</p>
-      </div>
-      <div class="tour-anneau" data-visuel>
-        <svg viewBox="0 0 500 500" aria-hidden="true">
-          <circle class="tour-piste" cx="250" cy="250" r="200"/>
-          <circle class="tour-progres" cx="250" cy="250" r="200" pathLength="1" transform="rotate(-90 250 250)"/>
-          ${E.map((e, i) => { const p = station(i); return html`<g class="tour-station" data-station="${i}"><circle cx="${p.x}" cy="${p.y}" r="22"/><text x="${p.x}" y="${p.y + 7}" text-anchor="middle">${e.n}</text></g>`; })}
-          <circle class="tour-commande" cx="250" cy="50" r="11"/>
-        </svg>
-        <div class="tour-centre" aria-hidden="true"><span class="tour-centre-n" data-tour-n>1</span><span>${c.t('accueil.tour.sur')}</span></div>
-      </div>
-      <ol class="tour-etapes">
-        ${E.map((e, i) => html`<li class="tour-etape${i === 0 ? ' est-active' : ''}" data-etape="${i}" data-superpose>
-          <p class="tour-etape-num">${c.t('accueil.tour.etape')} ${e.n} <span>· ${nomSysteme(e.systeme)}</span></p>
-          <h3>${e.titre}</h3>
-          <p>${e.texte}</p>
-          ${ecran(e.systeme, 'mini')}
-        </li>`)}
-      </ol>
-      <p class="tour-lien">${c.lien('parcours', { classe: 'lien-fleche', texte: c.t('accueil.tour.lien') })}</p>
+<section class="tour sombre" id="tour" data-effet="tour-commande">
+  <div class="conteneur tour-grille">
+    <div class="tour-tete">
+      <p class="surtitre" data-anime>${c.t('accueil.tour.surtitre')}</p>
+      <h2 class="titre-section" data-anime="lignes">${c.t('accueil.tour.titre1')} <em>${c.t('accueil.tour.titre2')}</em></h2>
+      <p class="tour-intro" data-anime>${c.t('accueil.tour.texte')}</p>
+      <p class="tour-commandes" data-anime>
+        <button type="button" class="bouton" data-tour-lancer data-libelle-lancer="${c.s('accueil.tour.lancer')}" data-libelle-rejouer="${c.s('accueil.tour.rejouer')}">${brut('<svg class="icone-lecture" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg>')}<span data-libelle-bouton>${c.t('accueil.tour.lancer')}</span></button>
+        ${c.lien('parcours', { classe: 'lien-fleche', texte: c.t('accueil.tour.lien') })}
+      </p>
     </div>
+    <div class="tour-anneau" data-visuel>
+      <svg viewBox="0 0 500 500" aria-hidden="true">
+        <circle class="anneau-piste" cx="250" cy="250" r="200"/>
+        <circle class="anneau-trait tour-progres" cx="250" cy="250" r="200" pathLength="1" transform="rotate(-90 250 250)"/>
+        <circle class="tour-commande" cx="250" cy="50" r="12"/>
+      </svg>
+      ${E.map((e, i) => { const p = stationPct(i); return html`<button type="button" class="station${i === 0 ? ' est-passee' : ''}" style="left:${p.x}%;top:${p.y}%" data-station="${i}" aria-pressed="${i === 0 ? 'true' : 'false'}" aria-label="${c.s('accueil.tour.etape')} ${e.n} : ${e.titre}">${e.n}</button>`; })}
+      <div class="tour-centre" aria-hidden="true"><span class="tour-centre-n" data-tour-n>1</span><span>${c.t('accueil.tour.sur')}</span></div>
+    </div>
+    <ol class="tour-etapes" aria-live="polite">
+      ${E.map((e, i) => html`<li class="tour-etape${i === 0 ? ' est-active' : ''}" data-etape="${i}" data-superpose>
+        <p class="tour-etape-num">${c.t('accueil.tour.etape')} ${e.n} <span>· ${court(e.systeme)}</span></p>
+        <h3>${e.titre}</h3>
+        <p>${e.texte}</p>
+        ${ecran(e.systeme, 'grand')}
+      </li>`)}
+    </ol>
   </div>
 </section>
 
@@ -114,21 +134,22 @@ export default (c) => {
       <h2 class="titre-section" data-anime="lignes">${c.t('accueil.tableau.titre1')} <em>${c.t('accueil.tableau.titre2')}</em></h2>
       <p class="section-intro" data-anime>${c.t('accueil.tableau.texte')}</p>
     </div>
-    <div class="app" data-visuel data-effet="tableau-compose" aria-hidden="true">
-      <div class="app-barre"><span class="em-points"><i></i><i></i><i></i></span><span class="app-marque">${anneauLogo('app-logo')}Manager 360</span><span class="app-recherche">Rechercher une commande, un client…</span></div>
+    <div class="app" data-visuel data-effet="tableau-compose" role="group" aria-label="${c.s('accueil.tableau.aria')}">
+      <div class="app-barre" aria-hidden="true"><span class="em-points"><i></i><i></i><i></i></span><span class="app-marque">${anneauLogo('app-logo')}Manager 360</span><span class="app-recherche">Rechercher une commande, un client…</span></div>
       <div class="app-corps">
-        <nav class="app-menu" data-piece>${S.map((s, i) => html`<span class="${i === 1 ? 'est-actif' : ''}">${icone(s.cle)}<b>${s.court}</b></span>`)}</nav>
+        <div class="app-menu" data-piece aria-hidden="true">${S.map((s, i) => html`<span class="${i === 1 ? 'est-actif' : ''}">${icone(s.cle)}<b>${s.court}</b></span>`)}</div>
         <div class="app-principal">
-          <div class="app-kpis">
+          <div class="app-kpis" aria-hidden="true">
             ${[['Commandes du jour', 48], ['À préparer', 12], ['Colis prêts', 31], ['Appels du jour', 17]].map(([l, v]) => html`<div class="app-kpi" data-piece><span>${l}</span><strong data-chiffre="${v}">${v}</strong></div>`)}
           </div>
-          <div class="app-graphe" data-piece>
+          <div class="app-graphe" data-piece aria-hidden="true">
             <p>Commandes de la semaine</p>
             <svg viewBox="0 0 400 120" preserveAspectRatio="none"><path class="app-aire" d="M0 92 L57 80 L114 86 L171 58 L228 64 L285 34 L342 42 L400 20 L400 120 L0 120 Z"/><path class="app-ligne" pathLength="1" d="M0 92 L57 80 L114 86 L171 58 L228 64 L285 34 L342 42 L400 20"/></svg>
           </div>
           <div class="app-table" data-piece>
-            <p>Commandes récentes</p>
-            ${[['1046', 'Payée', 'a'], ['1045', 'En préparation', 'b'], ['1044', 'Emballée', 'c'], ['1043', 'Expédiée', 'd']].map(([n, s, k]) => html`<div class="app-rangee"><b>N° ${n}</b><span class="app-statut app-statut--${k}">${s}</span></div>`)}
+            <p>${c.t('accueil.tableau.recentes')}</p>
+            ${[['1046', 0], ['1045', 1], ['1044', 2], ['1043', 3]].map(([n, k]) => html`<button type="button" class="app-rangee" data-statut="${k}"><b>N° ${n}</b><span class="visuellement-cache">${c.t('accueil.tableau.avancer', { n })} </span><span class="app-statut" data-statut-texte>${['Payée', 'En préparation', 'Emballée', 'Expédiée'][k]}</span></button>`)}
+            <p class="app-aide">${c.t('accueil.tableau.aide')}</p>
           </div>
         </div>
       </div>
@@ -137,88 +158,43 @@ export default (c) => {
   </div>
 </section>
 
-<section class="appli sombre" id="appli">
-  ${c.media({ nom: 'grok/accueil-entrepot', alt: c.s('accueil.appli.surtitre') ? 'Allée d’entrepôt vue d’en bas, un trait de lumière cyan au sol' : '', classe: 'appli-fond', sizes: '100vw', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
-  <div class="conteneur appli-grille">
-    <div class="appli-texte">
-      <p class="surtitre" data-anime>${c.t('accueil.appli.surtitre')}</p>
-      <h2 class="titre-section" data-anime="lignes">${c.t('accueil.appli.titre1')} <em>${c.t('accueil.appli.titre2')}</em></h2>
-      <p data-anime>${c.t('accueil.appli.texte')}</p>
-      <ol class="appli-pas" data-anime="cascade">
-        <li data-pas="0"><span>1</span>${c.t('accueil.appli.p1')}</li>
-        <li data-pas="1"><span>2</span>${c.t('accueil.appli.p2')}</li>
-        <li data-pas="2"><span>3</span>${c.t('accueil.appli.p3')}</li>
-      </ol>
-      <p data-anime>${c.lien('systemes', { ancre: 'preparation', classe: 'lien-fleche', texte: c.t('accueil.appli.lien') })}</p>
-    </div>
-    <div class="telephone" data-visuel data-effet="telephone-scan" aria-hidden="true">
-      <div class="telephone-ecran">
-        <div class="tel-vue tel-vue--liste est-active" data-vue="0" data-superpose>
-          <p class="tel-titre">Commandes à préparer</p>
-          ${[['1042', '3 articles'], ['1043', '1 article'], ['1044', '2 articles'], ['1045', '4 articles']].map(([n, a], i) => html`<div class="tel-ligne${i === 0 ? ' tel-ligne--choisie' : ''}"><b>N° ${n}</b><span>${a}</span></div>`)}
-        </div>
-        <div class="tel-vue tel-vue--scan" data-vue="1" data-superpose>
-          <p class="tel-titre">N° 1042 · article 2 sur 3</p>
-          <div class="tel-viseur"><span class="em-code">${brut('<i></i>'.repeat(22))}</span><span class="tel-laser"></span></div>
-          <p class="tel-ok">Article scanné</p>
-        </div>
-        <div class="tel-vue tel-vue--fin" data-vue="2" data-superpose>
-          <span class="tel-coche">${brut('<svg viewBox="0 0 48 48"><path d="m12 25 8 8 16-18" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>')}</span>
-          <p class="tel-titre">Colis prêt</p>
-          <p>N° 1042 · 3 articles emballés</p>
-        </div>
-      </div>
-      <p class="telephone-note">Écrans illustratifs</p>
-    </div>
-  </div>
-</section>
-
-<section class="composer clair" id="composer">
-  <div class="conteneur composer-grille">
-    <div class="composer-texte">
+<section class="fin sombre" id="fin">
+  ${c.media({ nom: 'grok/accueil-final', alt: 'Un colis fermé seul sur un convoyeur à rouleaux, éclairé de cyan', classe: 'fin-fond', sizes: '100vw', cadrageMobile: '66% 50%', attrs: 'data-fx="zoom" data-fx-force="10"' })}
+  <div class="conteneur fin-grille">
+    <div class="fin-texte">
       <p class="surtitre" data-anime>${c.t('accueil.composer.surtitre')}</p>
-      <h2 class="titre-section" data-anime="lignes">${c.t('accueil.composer.titre1')} <em>${c.t('accueil.composer.titre2')}</em></h2>
+      <h2 class="titre-final" data-anime="lignes">${c.t('accueil.fin.titre1')} <em>${c.t('accueil.fin.titre2')}</em></h2>
       <p data-anime>${c.t('accueil.composer.texte')}</p>
-      <fieldset class="composer-choix" data-composer-choix>
-        <legend class="visuellement-cache">${c.t('accueil.composer.legende')}</legend>
-        ${S.map((s) => html`<button type="button" class="choix" data-systeme="${s.cle}" aria-pressed="true">${icone(s.cle)}<span>${s.court}</span></button>`)}
-      </fieldset>
-      <p class="composer-action">
+      <p class="fin-actions" data-anime>
         <a class="bouton" href="${c.url('demonstration', '', 'systemes=' + S.map((s) => s.cle).join(','))}" data-libelle="${c.libelle('demonstration')}" data-composer-lien data-survol="magnetique">${c.t('accueil.composer.action')}</a>
+        <span class="fin-client">${c.t('commun.dejaClient')} <a class="lien-connexion" href="${c.site.connexion}" target="_blank" rel="noopener" data-service-reel aria-label="${c.s('commun.connexionAria')}">${c.t('commun.connexion')}</a></span>
       </p>
     </div>
     ${anneauComposer(c, S)}
   </div>
 </section>
-
-<section class="fin sombre" id="fin">
-  ${c.media({ nom: 'grok/accueil-final', alt: 'Un colis fermé seul sur un convoyeur à rouleaux, éclairé de cyan', classe: 'fin-fond', sizes: '100vw', cadrageMobile: '66% 50%', attrs: 'data-fx="zoom" data-fx-force="12"' })}
-  <div class="conteneur fin-contenu">
-    <h2 class="titre-final" data-anime="lignes">${c.t('accueil.fin.titre1')} <em>${c.t('accueil.fin.titre2')}</em></h2>
-    <p data-anime>${c.t('accueil.fin.texte')}</p>
-    <p class="fin-actions" data-anime>
-      ${c.lien('demonstration', { classe: 'bouton', texte: c.t('accueil.fin.action'), attrs: 'data-survol="magnetique"' })}
-      <span class="fin-client">${c.t('commun.dejaClient')} <a class="lien-connexion" href="${c.site.connexion}" target="_blank" rel="noopener" data-service-reel aria-label="${c.s('commun.connexionAria')}">${c.t('commun.connexion')}</a></span>
-    </p>
-  </div>
-</section>
 `;
 };
 
-/* Anneau du composeur : six segments de 60°, allumés selon les systèmes choisis (accueil et page démonstration). */
-export function anneauComposer(c, S) {
+/* Anneau à composer (accueil et page démonstration) : six segments de 60° et, sur l'anneau, six boutons
+   (un par système) qui allument ou éteignent leur segment. Le segment lui-même se clique aussi (souris). */
+export function anneauComposer(c, S, { aide = true } = {}) {
   const r = 150, cx = 200, cy = 200, ecart = 4;
   const arc = (i) => {
     const a0 = (-90 + i * 60 + ecart / 2) * Math.PI / 180, a1 = (-90 + (i + 1) * 60 - ecart / 2) * Math.PI / 180;
     return `M ${(cx + r * Math.cos(a0)).toFixed(1)} ${(cy + r * Math.sin(a0)).toFixed(1)} A ${r} ${r} 0 0 1 ${(cx + r * Math.cos(a1)).toFixed(1)} ${(cy + r * Math.sin(a1)).toFixed(1)}`;
   };
-  const etiquette = (i) => { const a = (-90 + i * 60 + 30) * Math.PI / 180; return { x: cx + 190 * Math.cos(a), y: cy + 190 * Math.sin(a) }; };
-  return html`<div class="composer-anneau" data-visuel data-effet="anneau-composer">
+  const place = (i) => { const a = (-90 + i * 60 + 30) * Math.PI / 180; return { x: (50 + 37.5 * Math.cos(a)).toFixed(2), y: (50 + 37.5 * Math.sin(a)).toFixed(2) }; };
+  return html`<div class="composer" data-composer>
+  <div class="composer-anneau" data-visuel data-effet="anneau-composer" data-composer-choix>
     <svg viewBox="0 0 400 400" aria-hidden="true">
       <circle class="ca-fond" cx="200" cy="200" r="${r}"/>
-      ${S.map((s, i) => html`<path class="ca-segment" data-segment="${s.cle}" d="${arc(i)}"/>`)}
-      ${S.map((s, i) => { const p = etiquette(i); return html`<g class="ca-etiquette" data-etiquette="${s.cle}" transform="translate(${(p.x - 17).toFixed(1)} ${(p.y - 17).toFixed(1)})"><circle cx="17" cy="17" r="17"/>${iconeSvg(s.cle, 5, 5, 24)}</g>`; })}
+      ${S.map((s, i) => html`<path class="ca-segment est-choisi" data-segment="${s.cle}" d="${arc(i)}"/>`)}
     </svg>
-    <p class="ca-centre" aria-live="polite"><strong data-composer-n>6</strong><span data-composer-texte>${c.s('accueil.composer.compte').replace('{n}', '6')}</span></p>
-  </div>`;
+    ${S.map((s, i) => { const p = place(i); return html`<button type="button" class="ca-bouton" style="left:${p.x}%;top:${p.y}%" data-systeme="${s.cle}" aria-pressed="true" aria-label="${s.nom}" title="${s.nom}">${icone(s.cle)}</button>`; })}
+    <p class="ca-centre" aria-live="polite"><strong data-composer-n>6</strong><span data-composer-texte data-gabarit="${c.s('accueil.composer.compte')}" data-aucun="${c.s('accueil.composer.aucun')}">${c.s('accueil.composer.compte').replace('{n}', '6')}</span></p>
+  </div>
+  <p class="ca-liste" data-composer-liste>${S.map((s) => s.court).join(' · ')}</p>
+  ${aide ? html`<p class="ca-aide">${c.t('accueil.composer.aide')}</p>` : ''}
+</div>`;
 }

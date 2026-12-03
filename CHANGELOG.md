@@ -1,5 +1,22 @@
 # Journal des versions · Manager 360
 
+## v2 · 3 décembre 2026
+
+D'après l'audit d'expérience (accueil trop long, peu de choses à toucher, pages intérieures en longues listes). Même direction, mêmes textes du site, même périmètre.
+
+- **Accueil plus court** : 6 sections au lieu de 8 (7 écrans sur ordinateur au lieu de 11,8 ; 8,7 sur téléphone au lieu de 15,5).
+- **Ouverture jouable** : les six pastilles de l'orbite se cliquent (la fiche du système s'affiche au centre, avec un lien vers lui) et l'anneau se fait tourner à la souris ou au doigt ; l'orbite s'arrête sous la souris.
+- **« Six outils, un seul système »** : six fenêtres de logiciels en désordre se rangent autour de l'anneau au défilement, reliées par des rayons ; la phrase du principe s'allume toujours mot à mot.
+- **Les six systèmes en cartes compactes** : photo et titre ; au survol, l'écran du système monte et rejoue son animation ; carrousel sur téléphone.
+- **Le tour d'une commande lancé par un bouton** (8 s, il part aussi seul à la première venue) ; chaque étape de l'anneau se touche ; l'appli de préparation est intégrée aux étapes (la section téléphone disparaît).
+- **Tableau de bord qui réagit** : un clic sur un statut fait avancer la commande et les chiffres « À préparer » et « Colis prêts » suivent.
+- **Composez votre système dans l'appel final** : six icônes posées sur l'anneau (plus de cases à cocher), le bouton emporte le choix vers la démonstration.
+- **Les six systèmes en console** : une fenêtre à six onglets (clavier compris, adresse `#site`, `#erp`… à jour et partageable), photo, écran du système, place dans le tour, « Système suivant » ; 2,5 écrans au lieu de 8,1.
+- **Le tour d'une commande** : bouton « Lancer la commande » sur la ligne des six étapes ; 5 nouvelles photos pour les étapes 1, 2, 3, 4 et 6 (chaque étape a désormais la sienne).
+- **Démonstration** : l'anneau à composer dans l'étape 1 ; nouvelle photo dans la colonne de droite ; à l'envoi (simulé), le colis se ferme, le ruban passe et le tampon « Demande prête » tombe.
+- **Harmonisation** : échelle de tailles de texte resserrée (13, 14, 16, 20, 28, 44 et 72 px au lieu d'une vingtaine), titres de section à 44 px, arrondis unifiés, voiles des photos plus légers, photos moins répétées d'une page à l'autre ; pied de page avec les six systèmes.
+- 6 nouvelles images générées par Grok (20 au total).
+
 ## v1 · 3 décembre 2026
 
 Première version de la maquette (direction « Orbite 360 », en français).

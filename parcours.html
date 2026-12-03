@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/rubik-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/heebo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#06163a">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -116,7 +116,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <h1 class="ouv-titre" data-anime="gsap"><span class="ligne-masque"><span class="ouv-ligne">Du clic</span></span><span class="ligne-masque"><span class="ouv-ligne"><em>jusqu&#39;au client.</em></span></span></h1>
     <p class="par-intro ouv-apparait" data-anime="gsap">Une commande traverse les systèmes de Manager 360. Voici son tour, étape par étape.</p>
     <p class="par-info ouv-apparait" data-anime="gsap" data-info-cle>6 étapes, de la commande au service client</p>
-    <p class="ouv-apparait" data-anime="gsap"><a href="/demonstration" class="bouton" data-libelle="Démonstration" data-action-principale data-survol="magnetique">Demander une démonstration</a></p>
+    <p class="par-actions ouv-apparait" data-anime="gsap"><a href="/demonstration" class="bouton" data-libelle="Démonstration" data-action-principale data-survol="magnetique">Demander une démonstration</a><button type="button" class="bouton bouton--contour" data-par-lancer data-libelle-lancer="Lancer la commande" data-libelle-rejouer="Relancer la commande"><svg class="icone-lecture" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg><span data-libelle-bouton>Lancer la commande</span></button></p>
   </div>
   <div class="conteneur par-ligne-cadre">
     <div class="par-ligne-rail" data-effet="ligne-commande">
@@ -141,7 +141,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <div class="chapitre-visuel">
           <figure class="media chapitre-photo" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/grok/systeme-site-1600.webp" srcset="/assets/images/grok/systeme-site-640.webp 640w, /assets/images/grok/systeme-site-1168.webp 1168w, /assets/images/grok/systeme-site-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 40vw" alt="Mains tenant un téléphone au-dessus d&#39;un bureau, un colis à côté" width="1600" height="1000" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/parcours-commande-1600.webp" srcset="/assets/images/grok/parcours-commande-640.webp 640w, /assets/images/grok/parcours-commande-1168.webp 1168w, /assets/images/grok/parcours-commande-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 40vw" alt="Le soir, un client passe commande sur son téléphone depuis son canapé" width="1600" height="1000" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
           <div class="ecran-mini ecran-site ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Boutique en ligne</span></div>
@@ -163,7 +163,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <div class="chapitre-visuel">
           <figure class="media chapitre-photo" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/grok/systeme-erp-1600.webp" srcset="/assets/images/grok/systeme-erp-640.webp 640w, /assets/images/grok/systeme-erp-1168.webp 1168w, /assets/images/grok/systeme-erp-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 40vw" alt="Bureau au crépuscule, un grand écran vu de dos éclaire la table" width="1600" height="1000" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/parcours-erp-1600.webp" srcset="/assets/images/grok/parcours-erp-640.webp 640w, /assets/images/grok/parcours-erp-1168.webp 1168w, /assets/images/grok/parcours-erp-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 40vw" alt="Un gestionnaire, de dos, devant deux écrans près du stock et d&#39;un chariot de colis" width="1600" height="1000" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
           <div class="ecran-mini ecran-erp ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">ERP · Activité</span></div>
@@ -183,7 +183,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <div class="chapitre-visuel">
           <figure class="media chapitre-photo" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/grok/systeme-applis-1600.webp" srcset="/assets/images/grok/systeme-applis-640.webp 640w, /assets/images/grok/systeme-applis-1168.webp 1168w, /assets/images/grok/systeme-applis-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 40vw" alt="Un préparateur, de dos, consulte son téléphone dans une allée de stock" width="1600" height="1000" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/parcours-equipe-1600.webp" srcset="/assets/images/grok/parcours-equipe-640.webp 640w, /assets/images/grok/parcours-equipe-1168.webp 1168w, /assets/images/grok/parcours-equipe-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 40vw" alt="Un préparateur, de dos, attrape un carton en hauteur dans une allée du stock, un téléphone au bras" width="1600" height="1000" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
           <div class="ecran-mini ecran-applis ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Appli · Commandes</span></div>
@@ -201,7 +201,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <div class="chapitre-visuel">
           <figure class="media chapitre-photo" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/grok/systeme-preparation-1600.webp" srcset="/assets/images/grok/systeme-preparation-640.webp 640w, /assets/images/grok/systeme-preparation-1168.webp 1168w, /assets/images/grok/systeme-preparation-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 40vw" alt="Mains gantées scannant un carton sur la table d&#39;emballage" width="1600" height="1000" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/parcours-scan-1600.webp" srcset="/assets/images/grok/parcours-scan-640.webp 640w, /assets/images/grok/parcours-scan-1168.webp 1168w, /assets/images/grok/parcours-scan-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 40vw" alt="Vue du dessus : deux mains ferment un carton au ruban adhésif, un scanner à côté" width="1600" height="1000" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
           <div class="ecran-mini ecran-preparation ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Préparation · N° 1042</span></div>
@@ -240,7 +240,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <div class="chapitre-visuel">
           <figure class="media chapitre-photo" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/grok/systeme-standard-1600.webp" srcset="/assets/images/grok/systeme-standard-640.webp 640w, /assets/images/grok/systeme-standard-1168.webp 1168w, /assets/images/grok/systeme-standard-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 40vw" alt="Casque micro posé près d&#39;un téléphone de bureau aux touches éclairées" width="1600" height="1000" loading="lazy" decoding="async">
+    <img src="/assets/images/grok/parcours-appel-1600.webp" srcset="/assets/images/grok/parcours-appel-640.webp 640w, /assets/images/grok/parcours-appel-1168.webp 1168w, /assets/images/grok/parcours-appel-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 40vw" alt="Un conseiller, de dos, avec son casque, face à une fenêtre aux lumières de la ville" width="1600" height="1000" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
           <div class="ecran-mini ecran-standard ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Standard · Appel entrant</span></div>
@@ -283,6 +283,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <nav aria-label="Plan du site">
       <p><strong>Plan du site</strong></p>
       <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/systemes" data-libelle="Les six systèmes">Les six systèmes</a></li><li><a href="/parcours" data-libelle="Le tour d&#39;une commande" aria-current="page">Le tour d&#39;une commande</a></li><li><a href="/demonstration" data-libelle="Démonstration">Démonstration</a></li></ul>
+    </nav>
+    <nav aria-label="Les six systèmes">
+      <p><strong>Les six systèmes</strong></p>
+      <ul class="pied-systemes"><li><a href="/systemes#site" data-libelle="Les six systèmes">Site de vente</a></li><li><a href="/systemes#erp" data-libelle="Les six systèmes">ERP</a></li><li><a href="/systemes#applis" data-libelle="Les six systèmes">Applications</a></li><li><a href="/systemes#preparation" data-libelle="Les six systèmes">Préparation</a></li><li><a href="/systemes#standard" data-libelle="Les six systèmes">Standard VoIP</a></li><li><a href="/systemes#crm" data-libelle="Les six systèmes">CRM</a></li></ul>
     </nav>
     <div>
       <p><strong>Informations</strong></p>

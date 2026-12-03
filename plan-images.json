@@ -197,5 +197,101 @@
       1168,
       1600
     ]
+  },
+  {
+    "source": "recu/grok/parcours-commande.jpg",
+    "nom": "grok/parcours-commande",
+    "role": "carte-service",
+    "page": "parcours",
+    "emplacement": "Étape 1 du tour : le client commande",
+    "priorite": "Indispensable",
+    "largeurs": [
+      640,
+      1168,
+      1600
+    ],
+    "alt": "Le soir, un client passe commande sur son téléphone depuis son canapé",
+    "consigne_scene": "In a calm living room in the evening, a person seen from behind sits on a sofa holding a plain smartphone, the screen turned away and showing only a soft blue glow, a small lamp and a cardboard parcel on a side table, nobody facing the camera.",
+    "beaute": 4
+  },
+  {
+    "source": "recu/grok/parcours-erp.jpg",
+    "nom": "grok/parcours-erp",
+    "role": "carte-service",
+    "page": "parcours",
+    "emplacement": "Étape 2 du tour : la commande entre dans l'ERP",
+    "priorite": "Indispensable",
+    "largeurs": [
+      640,
+      1168,
+      1600
+    ],
+    "alt": "Un gestionnaire, de dos, devant deux écrans près du stock et d'un chariot de colis",
+    "consigne_scene": "Over-the-shoulder view of a manager seen strictly from behind at a standing desk next to a stockroom, two monitors turned slightly away showing only a soft cyan glow, a trolley of plain cardboard parcels beside the desk, night.",
+    "beaute": 4
+  },
+  {
+    "source": "recu/grok/parcours-equipe.jpg",
+    "nom": "grok/parcours-equipe",
+    "role": "carte-service",
+    "page": "parcours",
+    "emplacement": "Étape 3 du tour : l'équipe reçoit la commande",
+    "priorite": "Indispensable",
+    "largeurs": [
+      640,
+      1168,
+      1600
+    ],
+    "alt": "Un préparateur, de dos, attrape un carton en hauteur dans une allée du stock, un téléphone au bras",
+    "consigne_scene": "In a warehouse aisle, a picker seen from behind reaches up for a plain cardboard box on a steel shelf, a rugged smartphone strapped to the forearm with its screen not visible, cool blue light, shallow depth of field.",
+    "beaute": 5
+  },
+  {
+    "source": "recu/grok/parcours-scan.jpg",
+    "nom": "grok/parcours-scan",
+    "role": "carte-service",
+    "page": "parcours",
+    "emplacement": "Étape 4 du tour : scan et emballage",
+    "priorite": "Indispensable",
+    "largeurs": [
+      640,
+      1168,
+      1600
+    ],
+    "alt": "Vue du dessus : deux mains ferment un carton au ruban adhésif, un scanner à côté",
+    "consigne_scene": "Top-down view of a packing table: two hands sealing a plain cardboard box with a tape gun, a handheld scanner and a stack of folded boxes beside it, a cyan rim light along the edge of the table, deep navy shadows.",
+    "beaute": 5
+  },
+  {
+    "source": "recu/grok/parcours-appel.jpg",
+    "nom": "grok/parcours-appel",
+    "role": "carte-service",
+    "page": "parcours",
+    "emplacement": "Étape 6 du tour : le client appelle",
+    "priorite": "Indispensable",
+    "largeurs": [
+      640,
+      1168,
+      1600
+    ],
+    "alt": "Un conseiller, de dos, avec son casque, face à une fenêtre aux lumières de la ville",
+    "consigne_scene": "A customer service agent seen strictly from behind wearing a lightweight headset, sitting at a tidy desk facing a large window with soft city lights at night, a monitor glow blurred at the edge of the frame.",
+    "beaute": 5
+  },
+  {
+    "source": "recu/grok/demo-rencontre.jpg",
+    "nom": "grok/demo-rencontre",
+    "role": "carte-service",
+    "page": "demonstration",
+    "emplacement": "Page Démonstration : à côté du récapitulatif",
+    "priorite": "Conseillée",
+    "largeurs": [
+      640,
+      1168,
+      1600
+    ],
+    "alt": "Deux personnes, de dos, devant un grand écran dans une petite salle de réunion le soir",
+    "consigne_scene": "In a small meeting room in the evening, two people seen strictly from behind sit at a table facing a large wall screen that shows only a soft abstract blue gradient, a laptop closed on the table, warm lamp and cool blue light.",
+    "beaute": 4
   }
 ]

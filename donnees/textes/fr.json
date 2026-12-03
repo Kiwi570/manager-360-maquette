@@ -21,9 +21,17 @@
     "pause": "Pause",
     "lecture": "Lecture",
     "introLigne": "Un seul système pour toute l'activité",
-    "piedTexte": "Site de commerce et systèmes complémentaires : site de vente, ERP, applications, préparation de commandes, standard téléphonique et CRM."
+    "piedTexte": "Site de commerce et systèmes complémentaires : site de vente, ERP, applications, préparation de commandes, standard téléphonique et CRM.",
+    "piedSystemes": "Les six systèmes"
   },
   "pages": {
+    "404": {
+      "titre": "Page introuvable : Manager 360",
+      "description": "Cette page n'existe pas.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    },
     "accueil": {
       "titre": "Manager 360 : un seul système pour toute l'activité",
       "description": "Site de vente en ligne, ERP, applications, préparation de commandes, standard téléphonique VoIP et CRM réunis dans un seul système : Manager 360.",
@@ -51,13 +59,6 @@
       "nav": "Démonstration",
       "partageAlt": "Demander une démonstration de Manager 360",
       "accroche": "Demander une démonstration"
-    },
-    "404": {
-      "titre": "Page introuvable : Manager 360",
-      "description": "Cette page n'existe pas.",
-      "nav": "Page introuvable",
-      "partageAlt": "Page introuvable",
-      "accroche": "Page introuvable"
     }
   },
   "accueil": {
@@ -70,61 +71,59 @@
       "action": "Demander une démonstration",
       "second": "Voir les six systèmes",
       "info": "6 systèmes réunis",
-      "anneau": "L'anneau Manager 360 et ses six systèmes : site de vente, ERP, applications, préparation, standard VoIP et CRM"
+      "anneau": "L'anneau Manager 360 et ses six systèmes : site de vente, ERP, applications, préparation, standard VoIP et CRM",
+      "voir": "Voir ce système",
+      "aideSouris": "Cliquez une pastille, ou faites tourner l'anneau.",
+      "aideDoigt": "Touchez une pastille, ou faites tourner l'anneau du doigt."
     },
     "manifeste": {
       "surtitre": "Le principe",
+      "titre1": "Six outils,",
+      "titre2": "un seul système.",
       "texte": "La commande arrive sur le site. L'ERP la connaît. L'équipe la reçoit, la scanne, l'emballe. Le client suit sa commande. Et quand il appelle, le standard l'oriente et le CRM garde le fil."
     },
     "systemes": {
       "surtitre": "Les six systèmes",
-      "titre1": "Six outils,",
-      "titre2": "un seul système.",
-      "texte": "Chacun fait son métier ; ensemble, ils couvrent toute l'activité, de la vitrine au service client.",
-      "decouvrir": "Découvrir",
-      "tous": "Voir les six systèmes en détail"
+      "titre1": "Chacun son métier,",
+      "titre2": "tous reliés.",
+      "texte": "Ensemble, ils couvrent toute l'activité, de la vitrine au service client.",
+      "region": "Les six systèmes, liste que l'on peut faire défiler",
+      "glisser": "Faites glisser pour voir les six",
+      "survol": "Survolez une carte pour voir l'écran du système."
     },
     "tour": {
       "surtitre": "Le tour d'une commande",
       "titre1": "Une commande,",
       "titre2": "un tour complet.",
-      "texte": "Faites défiler : la commande fait le tour de l'anneau, et chaque étape montre le système qui prend le relais.",
+      "texte": "Lancez une commande : en huit secondes, elle fait le tour de l'anneau, et chaque étape montre le système qui prend le relais. Touchez une étape pour vous y arrêter.",
+      "lancer": "Lancer une commande",
+      "rejouer": "Relancer la commande",
       "etape": "Étape",
       "sur": "sur 6",
-      "lien": "Suivre le tour en détail"
+      "lien": "Le parcours en détail"
     },
     "tableau": {
       "surtitre": "Un seul écran",
       "titre1": "Toute l'activité,",
       "titre2": "sous les yeux.",
       "texte": "Un aperçu de ce que permet un système unique : les commandes, la préparation, les appels et les clients au même endroit.",
+      "aria": "Exemple de tableau de bord, données fictives",
+      "recentes": "Commandes récentes",
+      "avancer": "Faire avancer la commande N° {n}, statut :",
+      "aide": "Cliquez un statut : la commande avance et les chiffres suivent.",
       "note": "Exemple illustratif : toutes les données de cet écran sont fictives."
-    },
-    "appli": {
-      "surtitre": "L'appli de préparation",
-      "titre1": "La préparation,",
-      "titre2": "dans la poche.",
-      "texte": "L'appli guide l'équipe, commande après commande.",
-      "p1": "Ouvrir la commande à préparer",
-      "p2": "Scanner chaque article",
-      "p3": "Emballer : le colis est prêt",
-      "lien": "Le système de préparation"
     },
     "composer": {
       "surtitre": "À vous de choisir",
-      "titre1": "Composez",
-      "titre2": "votre système.",
-      "texte": "Cochez les systèmes qui vous intéressent : l'anneau se remplit, et la démonstration partira de votre choix.",
+      "texte": "Touchez les systèmes qui vous intéressent sur l'anneau : la démonstration partira de votre choix.",
       "compte": "{n} systèmes sur 6",
       "aucun": "Aucun système choisi",
       "action": "Demander une démo avec ce choix",
-      "legende": "Systèmes à inclure dans la démonstration"
+      "aide": "Touchez une icône pour retirer ou ajouter un système."
     },
     "fin": {
       "titre1": "Voyons-le",
-      "titre2": "sur votre activité.",
-      "texte": "Une démonstration de Manager 360, à partir des systèmes qui vous intéressent.",
-      "action": "Demander une démonstration"
+      "titre2": "sur votre activité."
     }
   },
   "systemes": {
@@ -132,7 +131,7 @@
       "surtitre": "Les six systèmes",
       "titre1": "Six systèmes.",
       "titre2": "Un seul ensemble.",
-      "texte": "Chacun a son rôle, tous vivent dans Manager 360. Choisissez un système pour le découvrir.",
+      "texte": "Chacun a son rôle, tous vivent dans Manager 360. Choisissez un onglet : la console montre le système, son écran et sa place dans le tour d'une commande.",
       "action": "Demander une démonstration",
       "index": "Les six systèmes"
     },
@@ -144,7 +143,8 @@
       "titre2": "ça donne quoi ?",
       "texte": "Suivez une commande d'un bout à l'autre : du panier jusqu'au service client.",
       "action": "Voir le tour d'une commande"
-    }
+    },
+    "suivant": "Système suivant"
   },
   "parcours": {
     "tete": {
@@ -154,7 +154,9 @@
       "texte": "Une commande traverse les systèmes de Manager 360. Voici son tour, étape par étape.",
       "action": "Demander une démonstration",
       "info": "6 étapes, de la commande au service client",
-      "ligne": "Les six étapes du tour d'une commande"
+      "ligne": "Les six étapes du tour d'une commande",
+      "lancer": "Lancer la commande",
+      "relancer": "Relancer la commande"
     },
     "etape": "Étape {n}",
     "systeme": "Système : ",
@@ -172,7 +174,7 @@
       "surtitre": "Démonstration",
       "titre1": "Demander",
       "titre2": "une démonstration.",
-      "texte": "Trois étapes, environ une minute. Commencez par choisir les systèmes à voir sur l'anneau.",
+      "texte": "Trois étapes, environ une minute. Commencez par composer votre anneau : les systèmes à voir pendant la démonstration.",
       "info": "1. Vos systèmes · 2. Votre activité · 3. Vos coordonnées",
       "action": "Commencer la demande"
     },
@@ -180,7 +182,7 @@
       "titre": "Votre demande",
       "deroule": "Étape {n} sur 3",
       "e1": "Vos systèmes",
-      "e1texte": "Les systèmes cochés sur l'anneau sont repris ici ; modifiez-les si besoin.",
+      "e1texte": "Touchez une icône sur l'anneau pour retirer ou ajouter un système.",
       "e2": "Votre activité",
       "activite": "Votre activité",
       "activiteChoix": "Choisissez",
@@ -202,7 +204,7 @@
       "suivant": "Étape suivante",
       "precedent": "Retour",
       "envoyer": "Envoyer la demande",
-      "donnees": "Vos données servent uniquement à organiser la démonstration. Politique de confidentialité : à compléter.",
+      "donnees": "Vos données servent uniquement à organiser la démonstration.",
       "simule": "Formulaire simulé dans cette maquette : rien n'est envoyé.",
       "erreurSysteme": "Choisissez au moins un système.",
       "recap": "Récapitulatif",
@@ -210,7 +212,8 @@
       "recapActivite": "Activité",
       "recapEquipe": "Équipe",
       "recapVide": "à préciser",
-      "merci": "Merci : votre demande est prête. Dans cette maquette, rien n'a été envoyé."
+      "merci": "Merci : votre demande est prête. Dans cette maquette, rien n'a été envoyé.",
+      "tampon": "Demande prête"
     },
     "client": {
       "titre": "Déjà client ?",

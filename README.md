@@ -6,13 +6,14 @@ Direction « Orbite 360 » : nuit bleue et sections claires qui alternent, l'ann
 - Adresse de la maquette : https://manager-360-maquette.vercel.app
 - Langue : français (le site actuel est en hébreu ; à la demande de l'utilisateur, la maquette est en français).
 - Pages : accueil, Les six systèmes, Le tour d'une commande, Demander une démonstration, 404.
+- Version : v2 (3 décembre 2026), d'après l'audit d'expérience : voir `CHANGELOG.md`.
 
 ## Fiche des informations à fournir par le client
 
 À compléter avant la mise en ligne définitive :
 
 - **Mentions légales** : raison sociale, adresse, numéro d'immatriculation (ou équivalent), directeur de la publication. *À compléter.*
-- **Politique de confidentialité** (formulaire de démonstration) : données collectées, finalité, durée de conservation, droits. *À compléter.*
+- **Politique de confidentialité** (formulaire de démonstration) : données collectées, finalité, durée de conservation, droits. *À compléter* (lien à ajouter sous le formulaire, à côté de la phrase « Vos données servent uniquement à organiser la démonstration »).
 - **Hébergeur** : Vercel Inc. (adresse à vérifier sur le site de Vercel au moment de la mise en ligne). *À compléter.*
 - **Coordonnées** : téléphone, e-mail, adresse. Le site actuel n'en montre aucune ; la maquette n'en affiche donc pas (le menu et la barre du téléphone proposent « Demander une démo » et « Se connecter »).
 - **Crédits des images** : toutes les photos de la maquette sont des illustrations générées par IA (Grok), marquées « Illustration générée ». *Mention à garder sur le site final.*
@@ -32,7 +33,7 @@ Retiré ou remplacé faute d'information sur le site actuel :
 - `noindex` : balise robots dans `source/gabarits/commun.mjs` et en-tête `X-Robots-Tag` dans `vercel.json`.
 - Écrans illustratifs et leurs données fictives (tableau de bord, écrans des systèmes) : à remplacer par de vraies captures du logiciel si le client le souhaite.
 - Formulaire de démonstration simulé : à brancher sur un vrai envoi.
-- Mentions « à compléter » du pied de page et du formulaire.
+- Mentions « à compléter » du pied de page.
 
 À garder : la mention « Illustration générée » sur les images créées par IA.
 
@@ -43,3 +44,4 @@ Retiré ou remplacé faute d'information sur le site actuel :
 - Images : `plan-images.json` puis le pipeline de la bibliothèque des maquettes (`produire.mjs`).
 - Le lien « Se connecter » mène à la vraie page de connexion (https://manager-360.com/), dans un nouvel onglet. Il porte `data-service-reel` : l'audit du projet l'accepte comme service prévu, et non comme lien vers l'ancien site.
 - Audit : `node _audit/audit.mjs` (rapport dans `_audit/rapport/rapport.md`).
+- Interactions v2 : orbite de l'accueil (pastilles cliquables, rotation au glisser), console des systèmes (onglets, adresse `#site`, `#erp`… à jour), tour d'une commande lancé par un bouton, statuts du tableau de bord qui avancent au clic, anneau à composer (accueil et étape 1 de la démonstration), colis et tampon à l'envoi du formulaire.
