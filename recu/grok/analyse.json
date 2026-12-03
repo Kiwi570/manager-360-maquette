@@ -1,0 +1,904 @@
+{
+  "dossier": "/home/claude/manager-360-maquette/recu/grok",
+  "date": "2026-12-03T15:10:06.364Z",
+  "detection": "mesures sharp seulement",
+  "planches": [
+    "planche.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [],
+  "images": [
+    {
+      "fichier": "accueil-entrepot.jpg",
+      "nom": "accueil-entrepot",
+      "drapeau": null,
+      "largeur": 1792,
+      "hauteur": 1008,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 320317,
+      "transparence": false,
+      "sujet": {
+        "x": 43.8,
+        "y": 33.3,
+        "l": 25,
+        "h": 66.7,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        55,
+        74
+      ],
+      "cadrage_css": "55% 74%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.92,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.58,
+          "ton": "sombre",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "bas",
+          "score": 0.54,
+          "ton": "sombre",
+          "recouvre_sujet": 0.25
+        },
+        {
+          "cote": "droite",
+          "score": 0.4,
+          "ton": "sombre",
+          "recouvre_sujet": 0.15
+        }
+      ],
+      "qualite": {
+        "nettete": 17.4,
+        "bruit": 0.45,
+        "compression": 1.19,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "bedcf4b6f6f0f8f8",
+      "drapeaux": [
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "accueil-final.jpg",
+      "nom": "accueil-final",
+      "drapeau": null,
+      "largeur": 1760,
+      "hauteur": 990,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 364047,
+      "transparence": false,
+      "sujet": {
+        "x": 37.5,
+        "y": 16.7,
+        "l": 56.3,
+        "h": 72.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        68,
+        61
+      ],
+      "cadrage_css": "68% 61%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.89,
+          "ton": "sombre",
+          "recouvre_sujet": 0.05
+        },
+        {
+          "cote": "haut",
+          "score": 0.68,
+          "ton": "sombre",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "bas",
+          "score": 0.44,
+          "ton": "sombre",
+          "recouvre_sujet": 0.38
+        },
+        {
+          "cote": "droite",
+          "score": 0.22,
+          "ton": "sombre",
+          "recouvre_sujet": 0.61
+        }
+      ],
+      "qualite": {
+        "nettete": 12.3,
+        "bruit": 0.4,
+        "compression": 1.44,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "c3cdd6dcfcb49cd6",
+      "drapeaux": [
+        "calme gauche/haut"
+      ]
+    },
+    {
+      "fichier": "accueil-ouverture-mobile.jpg",
+      "nom": "accueil-ouverture-mobile",
+      "drapeau": null,
+      "largeur": 1008,
+      "hauteur": 1792,
+      "ratio": "9:16",
+      "ratio_valeur": 0.563,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 269841,
+      "transparence": false,
+      "sujet": {
+        "x": 44.4,
+        "y": 50,
+        "l": 44.4,
+        "h": 37.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        68,
+        64
+      ],
+      "cadrage_css": "68% 64%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.98,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.94,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.64,
+          "ton": "sombre",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "bas",
+          "score": 0.63,
+          "ton": "sombre",
+          "recouvre_sujet": 0.29
+        }
+      ],
+      "qualite": {
+        "nettete": 24.9,
+        "bruit": 0.53,
+        "compression": 1.15,
+        "faible": true,
+        "raisons": [
+          "1008 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "c8988c34bcbc9cfc",
+      "drapeaux": [
+        "petite",
+        "calme haut/gauche"
+      ]
+    },
+    {
+      "fichier": "accueil-ouverture.jpg",
+      "nom": "accueil-ouverture",
+      "drapeau": null,
+      "largeur": 1728,
+      "hauteur": 1152,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 336917,
+      "transparence": false,
+      "sujet": {
+        "x": 53.1,
+        "y": 36.4,
+        "l": 34.4,
+        "h": 45.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        73,
+        54
+      ],
+      "cadrage_css": "73% 54%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.93,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "haut",
+          "score": 0.86,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.78,
+          "ton": "sombre",
+          "recouvre_sujet": 0.17
+        },
+        {
+          "cote": "droite",
+          "score": 0.57,
+          "ton": "sombre",
+          "recouvre_sujet": 0.31
+        }
+      ],
+      "qualite": {
+        "nettete": 20.1,
+        "bruit": 0.56,
+        "compression": 1.16,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "84b4bcfccef4f4fc",
+      "drapeaux": [
+        "calme gauche/haut/bas"
+      ]
+    },
+    {
+      "fichier": "parcours-livraison.jpg",
+      "nom": "parcours-livraison",
+      "drapeau": null,
+      "largeur": 1728,
+      "hauteur": 1152,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 321906,
+      "transparence": false,
+      "sujet": {
+        "x": 9.4,
+        "y": 4.5,
+        "l": 68.8,
+        "h": 63.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        61,
+        38
+      ],
+      "cadrage_css": "61% 38%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.73,
+          "ton": "sombre",
+          "recouvre_sujet": 0.06
+        },
+        {
+          "cote": "droite",
+          "score": 0.47,
+          "ton": "sombre",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "gauche",
+          "score": 0.44,
+          "ton": "sombre",
+          "recouvre_sujet": 0.49
+        },
+        {
+          "cote": "haut",
+          "score": 0.33,
+          "ton": "sombre",
+          "recouvre_sujet": 0.6
+        }
+      ],
+      "qualite": {
+        "nettete": 9.7,
+        "bruit": 0.47,
+        "compression": 1.27,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "1c1c3d3934a484f8",
+      "drapeaux": [
+        "calme bas"
+      ]
+    },
+    {
+      "fichier": "parcours-ouverture-mobile.jpg",
+      "nom": "parcours-ouverture-mobile",
+      "drapeau": null,
+      "largeur": 1008,
+      "hauteur": 1792,
+      "ratio": "9:16",
+      "ratio_valeur": 0.563,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 299751,
+      "transparence": false,
+      "sujet": {
+        "x": 16.7,
+        "y": 31.3,
+        "l": 77.8,
+        "h": 40.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        65,
+        61
+      ],
+      "cadrage_css": "65% 61%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.87,
+          "ton": "sombre",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "gauche",
+          "score": 0.67,
+          "ton": "sombre",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "bas",
+          "score": 0.6,
+          "ton": "sombre",
+          "recouvre_sujet": 0.15
+        },
+        {
+          "cote": "droite",
+          "score": 0.52,
+          "ton": "sombre",
+          "recouvre_sujet": 0.35
+        }
+      ],
+      "qualite": {
+        "nettete": 12.6,
+        "bruit": 0.51,
+        "compression": 1.28,
+        "faible": true,
+        "raisons": [
+          "1008 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "f0f0fab3f8f8b1ff",
+      "drapeaux": [
+        "petite",
+        "calme haut/gauche"
+      ]
+    },
+    {
+      "fichier": "parcours-ouverture.jpg",
+      "nom": "parcours-ouverture",
+      "drapeau": null,
+      "largeur": 1728,
+      "hauteur": 1152,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 341691,
+      "transparence": false,
+      "sujet": {
+        "x": 46.9,
+        "y": 9.1,
+        "l": 46.9,
+        "h": 59.1,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        64,
+        45
+      ],
+      "cadrage_css": "64% 45%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.91,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.72,
+          "ton": "sombre",
+          "recouvre_sujet": 0.04
+        },
+        {
+          "cote": "haut",
+          "score": 0.59,
+          "ton": "sombre",
+          "recouvre_sujet": 0.35
+        },
+        {
+          "cote": "droite",
+          "score": 0.29,
+          "ton": "sombre",
+          "recouvre_sujet": 0.5
+        }
+      ],
+      "qualite": {
+        "nettete": 18.4,
+        "bruit": 0.52,
+        "compression": 1.23,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "ece9eddcf8f3e1e0",
+      "drapeaux": [
+        "calme gauche/bas"
+      ]
+    },
+    {
+      "fichier": "systeme-applis.jpg",
+      "nom": "systeme-applis",
+      "drapeau": null,
+      "largeur": 1728,
+      "hauteur": 1152,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 319066,
+      "transparence": false,
+      "sujet": {
+        "x": 28.1,
+        "y": 13.6,
+        "l": 53.1,
+        "h": 81.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        44
+      ],
+      "cadrage_css": "49% 44%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.56,
+          "ton": "sombre",
+          "recouvre_sujet": 0.24
+        },
+        {
+          "cote": "bas",
+          "score": 0.56,
+          "ton": "sombre",
+          "recouvre_sujet": 0.46
+        },
+        {
+          "cote": "haut",
+          "score": 0.5,
+          "ton": "sombre",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "droite",
+          "score": 0.48,
+          "ton": "sombre",
+          "recouvre_sujet": 0.43
+        }
+      ],
+      "qualite": {
+        "nettete": 7.3,
+        "bruit": 0.37,
+        "compression": 1.34,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "b227646d2fccecec",
+      "drapeaux": []
+    },
+    {
+      "fichier": "systeme-crm.jpg",
+      "nom": "systeme-crm",
+      "drapeau": null,
+      "largeur": 1728,
+      "hauteur": 1152,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 307975,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 4.5,
+        "l": 96.9,
+        "h": 81.8,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        49,
+        59
+      ],
+      "cadrage_css": "49% 59%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.46,
+          "ton": "sombre",
+          "recouvre_sujet": 0.84
+        },
+        {
+          "cote": "bas",
+          "score": 0.41,
+          "ton": "sombre",
+          "recouvre_sujet": 0.59
+        },
+        {
+          "cote": "droite",
+          "score": 0.35,
+          "ton": "sombre",
+          "recouvre_sujet": 0.75
+        },
+        {
+          "cote": "gauche",
+          "score": 0.31,
+          "ton": "sombre",
+          "recouvre_sujet": 0.82
+        }
+      ],
+      "qualite": {
+        "nettete": 10.1,
+        "bruit": 0.38,
+        "compression": 1.44,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "a332303838383cff",
+      "drapeaux": []
+    },
+    {
+      "fichier": "systeme-erp.jpg",
+      "nom": "systeme-erp",
+      "drapeau": null,
+      "largeur": 1728,
+      "hauteur": 1152,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 311650,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 13.6,
+        "l": 78.1,
+        "h": 63.6,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        37,
+        48
+      ],
+      "cadrage_css": "37% 48%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.63,
+          "ton": "sombre",
+          "recouvre_sujet": 0.29
+        },
+        {
+          "cote": "bas",
+          "score": 0.59,
+          "ton": "sombre",
+          "recouvre_sujet": 0.27
+        },
+        {
+          "cote": "haut",
+          "score": 0.55,
+          "ton": "sombre",
+          "recouvre_sujet": 0.48
+        },
+        {
+          "cote": "gauche",
+          "score": 0.39,
+          "ton": "sombre",
+          "recouvre_sujet": 0.64
+        }
+      ],
+      "qualite": {
+        "nettete": 8,
+        "bruit": 0.39,
+        "compression": 1.35,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "a22434b694642034",
+      "drapeaux": []
+    },
+    {
+      "fichier": "systeme-preparation.jpg",
+      "nom": "systeme-preparation",
+      "drapeau": null,
+      "largeur": 1728,
+      "hauteur": 1152,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 395575,
+      "transparence": false,
+      "sujet": {
+        "x": 34.4,
+        "y": 4.5,
+        "l": 59.4,
+        "h": 54.5,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        68,
+        39
+      ],
+      "cadrage_css": "68% 39%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.67,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "gauche",
+          "score": 0.66,
+          "ton": "sombre",
+          "recouvre_sujet": 0.08
+        },
+        {
+          "cote": "haut",
+          "score": 0.45,
+          "ton": "sombre",
+          "recouvre_sujet": 0.52
+        },
+        {
+          "cote": "droite",
+          "score": 0.44,
+          "ton": "sombre",
+          "recouvre_sujet": 0.46
+        }
+      ],
+      "qualite": {
+        "nettete": 16.7,
+        "bruit": 0.63,
+        "compression": 1.23,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "ae2eccd038b3f272",
+      "drapeaux": [
+        "calme bas/gauche"
+      ]
+    },
+    {
+      "fichier": "systeme-site.jpg",
+      "nom": "systeme-site",
+      "drapeau": null,
+      "largeur": 1700,
+      "hauteur": 1133,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 447030,
+      "transparence": false,
+      "sujet": {
+        "x": 3.1,
+        "y": 9.1,
+        "l": 90.6,
+        "h": 68.2,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        48
+      ],
+      "cadrage_css": "45% 48%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.61,
+          "ton": "sombre",
+          "recouvre_sujet": 0.32
+        },
+        {
+          "cote": "droite",
+          "score": 0.48,
+          "ton": "sombre",
+          "recouvre_sujet": 0.57
+        },
+        {
+          "cote": "haut",
+          "score": 0.46,
+          "ton": "sombre",
+          "recouvre_sujet": 0.67
+        },
+        {
+          "cote": "gauche",
+          "score": 0.43,
+          "ton": "sombre",
+          "recouvre_sujet": 0.63
+        }
+      ],
+      "qualite": {
+        "nettete": 10.5,
+        "bruit": 0.44,
+        "compression": 0.93,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "a4a42636f3fcece2",
+      "drapeaux": []
+    },
+    {
+      "fichier": "systeme-standard.jpg",
+      "nom": "systeme-standard",
+      "drapeau": null,
+      "largeur": 1728,
+      "hauteur": 1152,
+      "ratio": "3:2",
+      "ratio_valeur": 1.5,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 347713,
+      "transparence": false,
+      "sujet": {
+        "x": 6.3,
+        "y": 4.5,
+        "l": 62.5,
+        "h": 59.1,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        32,
+        31
+      ],
+      "cadrage_css": "32% 31%",
+      "zones_calmes": [
+        {
+          "cote": "bas",
+          "score": 0.79,
+          "ton": "sombre",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "droite",
+          "score": 0.69,
+          "ton": "sombre",
+          "recouvre_sujet": 0.13
+        },
+        {
+          "cote": "gauche",
+          "score": 0.48,
+          "ton": "sombre",
+          "recouvre_sujet": 0.5
+        },
+        {
+          "cote": "haut",
+          "score": 0.45,
+          "ton": "sombre",
+          "recouvre_sujet": 0.54
+        }
+      ],
+      "qualite": {
+        "nettete": 10.1,
+        "bruit": 0.49,
+        "compression": 1.31,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "c6c488b8f2dc98b0",
+      "drapeaux": [
+        "calme bas/droite"
+      ]
+    },
+    {
+      "fichier": "systemes-ouverture.jpg",
+      "nom": "systemes-ouverture",
+      "drapeau": null,
+      "largeur": 1792,
+      "hauteur": 1008,
+      "ratio": "16:9",
+      "ratio_valeur": 1.778,
+      "orientation": "paysage",
+      "format": "jpeg",
+      "poids": 339253,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 11.1,
+        "l": 90.6,
+        "h": 83.3,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        29,
+        50
+      ],
+      "cadrage_css": "29% 50%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.46,
+          "ton": "sombre",
+          "recouvre_sujet": 0.62
+        },
+        {
+          "cote": "bas",
+          "score": 0.45,
+          "ton": "sombre",
+          "recouvre_sujet": 0.76
+        },
+        {
+          "cote": "droite",
+          "score": 0.36,
+          "ton": "sombre",
+          "recouvre_sujet": 0.64
+        },
+        {
+          "cote": "gauche",
+          "score": 0.29,
+          "ton": "sombre",
+          "recouvre_sujet": 0.83
+        }
+      ],
+      "qualite": {
+        "nettete": 20.3,
+        "bruit": 0.39,
+        "compression": 1.2,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "63868e8e32e48692",
+      "drapeaux": []
+    }
+  ]
+}

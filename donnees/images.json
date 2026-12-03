@@ -1,0 +1,921 @@
+{
+  "grok/accueil-ouverture": {
+    "nom": "grok/accueil-ouverture",
+    "source": "recu/grok/accueil-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Entrepôt de préparation de commandes la nuit, allées de rayonnages éclairées de bleu",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "31c489e4fd3d5194",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "68% 64%"
+    },
+    "cadrage": "60% 50%",
+    "sujet": {
+      "x": 53.1,
+      "y": 36.4,
+      "l": 34.4,
+      "h": 45.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.93,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.86,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.78,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.57,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-ouverture-640.webp",
+      "grok/accueil-ouverture-1280.webp",
+      "grok/accueil-ouverture-1920.webp",
+      "grok/accueil-ouverture-mobile-640.webp",
+      "grok/accueil-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/accueil-ouverture-640.webp": 14190,
+      "grok/accueil-ouverture-1280.webp": 40402,
+      "grok/accueil-ouverture-1920.webp": 67802,
+      "grok/accueil-ouverture-mobile-640.webp": 23750,
+      "grok/accueil-ouverture-mobile-1080.webp": 48828
+    },
+    "media": "c.media({ nom: 'grok/accueil-ouverture', alt: \"Entrepôt de préparation de commandes la nuit, allées de rayonnages éclairées de bleu\", cadrage: '60% 50%', cadrageMobile: '68% 64%', sizes: '100vw', priorite: true })"
+  },
+  "grok/systeme-site": {
+    "nom": "grok/systeme-site",
+    "source": "recu/grok/systeme-site.jpg",
+    "role": "carte-service",
+    "alt": "Mains tenant un téléphone au-dessus d'un bureau, un colis à côté",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "ac8bb5012190860f",
+    "ratio": "16:10",
+    "largeurs": [
+      640,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "45% 50%",
+    "sujet": {
+      "x": 3.1,
+      "y": 8.6,
+      "l": 90.6,
+      "h": 72.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.61,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.48,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.46,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.43,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 12,
+      "width": 1700,
+      "height": 1063,
+      "source": [
+        1700,
+        1133
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/systeme-site-640.webp",
+      "grok/systeme-site-1168.webp",
+      "grok/systeme-site-1600.webp"
+    ],
+    "poids": {
+      "grok/systeme-site-640.webp": 12630,
+      "grok/systeme-site-1168.webp": 27558,
+      "grok/systeme-site-1600.webp": 40440
+    },
+    "media": "c.media({ nom: 'grok/systeme-site', alt: \"Mains tenant un téléphone au-dessus d'un bureau, un colis à côté\", cadrage: '45% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "grok/systeme-erp": {
+    "nom": "grok/systeme-erp",
+    "source": "recu/grok/systeme-erp.jpg",
+    "role": "carte-service",
+    "alt": "Bureau au crépuscule, un grand écran vu de dos éclaire la table",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "e5f2d542439acf6d",
+    "ratio": "16:10",
+    "largeurs": [
+      640,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "37% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 13.3,
+      "l": 78.1,
+      "h": 67.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.63,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.59,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.55,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.39,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 13,
+      "width": 1728,
+      "height": 1080,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/systeme-erp-640.webp",
+      "grok/systeme-erp-1168.webp",
+      "grok/systeme-erp-1600.webp"
+    ],
+    "poids": {
+      "grok/systeme-erp-640.webp": 11228,
+      "grok/systeme-erp-1168.webp": 23144,
+      "grok/systeme-erp-1600.webp": 35196
+    },
+    "media": "c.media({ nom: 'grok/systeme-erp', alt: \"Bureau au crépuscule, un grand écran vu de dos éclaire la table\", cadrage: '37% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "grok/systeme-applis": {
+    "nom": "grok/systeme-applis",
+    "source": "recu/grok/systeme-applis.jpg",
+    "role": "carte-service",
+    "alt": "Un préparateur, de dos, consulte son téléphone dans une allée de stock",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "641e6ed48549ef73",
+    "ratio": "16:10",
+    "largeurs": [
+      640,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "49% 45%",
+    "sujet": {
+      "x": 28.1,
+      "y": 12.7,
+      "l": 53.1,
+      "h": 87.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.56,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.56,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.5,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.48,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 19,
+      "width": 1728,
+      "height": 1080,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/systeme-applis-640.webp",
+      "grok/systeme-applis-1168.webp",
+      "grok/systeme-applis-1600.webp"
+    ],
+    "poids": {
+      "grok/systeme-applis-640.webp": 15520,
+      "grok/systeme-applis-1168.webp": 30836,
+      "grok/systeme-applis-1600.webp": 44334
+    },
+    "media": "c.media({ nom: 'grok/systeme-applis', alt: \"Un préparateur, de dos, consulte son téléphone dans une allée de stock\", cadrage: '49% 45%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "grok/systeme-preparation": {
+    "nom": "grok/systeme-preparation",
+    "source": "recu/grok/systeme-preparation.jpg",
+    "role": "carte-service",
+    "alt": "Mains gantées scannant un carton sur la table d'emballage",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "d2a5d231b0457418",
+    "ratio": "16:10",
+    "largeurs": [
+      640,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "68% 42%",
+    "sujet": {
+      "x": 34.4,
+      "y": 4.8,
+      "l": 59.4,
+      "h": 58.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.67,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.66,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.45,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.44,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1080,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/systeme-preparation-640.webp",
+      "grok/systeme-preparation-1168.webp",
+      "grok/systeme-preparation-1600.webp"
+    ],
+    "poids": {
+      "grok/systeme-preparation-640.webp": 15936,
+      "grok/systeme-preparation-1168.webp": 39634,
+      "grok/systeme-preparation-1600.webp": 62832
+    },
+    "media": "c.media({ nom: 'grok/systeme-preparation', alt: \"Mains gantées scannant un carton sur la table d'emballage\", cadrage: '68% 42%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "grok/systeme-standard": {
+    "nom": "grok/systeme-standard",
+    "source": "recu/grok/systeme-standard.jpg",
+    "role": "carte-service",
+    "alt": "Casque micro posé près d'un téléphone de bureau aux touches éclairées",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "de65825cfba23177",
+    "ratio": "16:10",
+    "largeurs": [
+      640,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "32% 33%",
+    "sujet": {
+      "x": 6.3,
+      "y": 4.8,
+      "l": 62.5,
+      "h": 63
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.79,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.69,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.48,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.45,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1080,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/systeme-standard-640.webp",
+      "grok/systeme-standard-1168.webp",
+      "grok/systeme-standard-1600.webp"
+    ],
+    "poids": {
+      "grok/systeme-standard-640.webp": 12976,
+      "grok/systeme-standard-1168.webp": 28514,
+      "grok/systeme-standard-1600.webp": 44490
+    },
+    "media": "c.media({ nom: 'grok/systeme-standard', alt: \"Casque micro posé près d'un téléphone de bureau aux touches éclairées\", cadrage: '32% 33%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "grok/systeme-crm": {
+    "nom": "grok/systeme-crm",
+    "source": "recu/grok/systeme-crm.jpg",
+    "role": "carte-service",
+    "alt": "Au comptoir, un colis passe des mains du commerçant à celles d'un client",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "5f8f10614dd23bc8",
+    "ratio": "16:10",
+    "largeurs": [
+      640,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "49% 58%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.9,
+      "h": 87.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.46,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.41,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.35,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.31,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 52,
+      "width": 1728,
+      "height": 1080,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/systeme-crm-640.webp",
+      "grok/systeme-crm-1168.webp",
+      "grok/systeme-crm-1600.webp"
+    ],
+    "poids": {
+      "grok/systeme-crm-640.webp": 11374,
+      "grok/systeme-crm-1168.webp": 23826,
+      "grok/systeme-crm-1600.webp": 35488
+    },
+    "media": "c.media({ nom: 'grok/systeme-crm', alt: \"Au comptoir, un colis passe des mains du commerçant à celles d'un client\", cadrage: '49% 58%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  },
+  "grok/accueil-entrepot": {
+    "nom": "grok/accueil-entrepot",
+    "source": "recu/grok/accueil-entrepot.jpg",
+    "role": "section-fond",
+    "alt": "Allée d'entrepôt vue d'en bas, un trait de lumière cyan au sol",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "238dd5957282bb4f",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 50%"
+    },
+    "cadrage": "58% 50%",
+    "sujet": {
+      "x": 43.8,
+      "y": 33.3,
+      "l": 25,
+      "h": 66.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.92,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.58,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.54,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.4,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-entrepot-640.webp",
+      "grok/accueil-entrepot-1280.webp",
+      "grok/accueil-entrepot-1920.webp",
+      "grok/accueil-entrepot-2560.webp",
+      "grok/accueil-entrepot-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/accueil-entrepot-640.webp": 12596,
+      "grok/accueil-entrepot-1280.webp": 33842,
+      "grok/accueil-entrepot-1920.webp": 59826,
+      "grok/accueil-entrepot-2560.webp": 87876,
+      "grok/accueil-entrepot-mobile-640.webp": 30834
+    },
+    "media": "c.media({ nom: 'grok/accueil-entrepot', alt: \"Allée d'entrepôt vue d'en bas, un trait de lumière cyan au sol\", cadrage: '58% 50%', cadrageMobile: '50% 50%', sizes: '100vw' })"
+  },
+  "grok/accueil-final": {
+    "nom": "grok/accueil-final",
+    "source": "recu/grok/accueil-final.jpg",
+    "role": "section-fond",
+    "alt": "Un colis fermé seul sur un convoyeur à rouleaux, éclairé de cyan",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "c0682646d0e6da56",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 52%"
+    },
+    "cadrage": "64% 52%",
+    "sujet": {
+      "x": 37.5,
+      "y": 16.7,
+      "l": 56.3,
+      "h": 72.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.89,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.68,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.44,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1760,
+      "height": 990,
+      "source": [
+        1760,
+        990
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,45 fois (source de 1760 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-final-640.webp",
+      "grok/accueil-final-1280.webp",
+      "grok/accueil-final-1920.webp",
+      "grok/accueil-final-2560.webp",
+      "grok/accueil-final-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/accueil-final-640.webp": 10414,
+      "grok/accueil-final-1280.webp": 25430,
+      "grok/accueil-final-1920.webp": 44084,
+      "grok/accueil-final-2560.webp": 65242,
+      "grok/accueil-final-mobile-640.webp": 21904
+    },
+    "media": "c.media({ nom: 'grok/accueil-final', alt: \"Un colis fermé seul sur un convoyeur à rouleaux, éclairé de cyan\", cadrage: '64% 52%', cadrageMobile: '50% 52%', sizes: '100vw' })"
+  },
+  "grok/systemes-ouverture": {
+    "nom": "grok/systemes-ouverture",
+    "source": "recu/grok/systemes-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Espace ouvert où le bureau rejoint le stock : écrans, rayonnages et table d'emballage",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "97bbfffb65b69e08",
+    "ratio": "21:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 62%"
+    },
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 90.6,
+      "h": 92.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.46,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.45,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.36,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.29,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 240,
+      "width": 1792,
+      "height": 768,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/systemes-ouverture-640.webp",
+      "grok/systemes-ouverture-1280.webp",
+      "grok/systemes-ouverture-1920.webp",
+      "grok/systemes-ouverture-mobile-640.webp",
+      "grok/systemes-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/systemes-ouverture-640.webp": 13396,
+      "grok/systemes-ouverture-1280.webp": 34220,
+      "grok/systemes-ouverture-1920.webp": 58338,
+      "grok/systemes-ouverture-mobile-640.webp": 14690,
+      "grok/systemes-ouverture-mobile-1080.webp": 28734
+    },
+    "media": "c.media({ nom: 'grok/systemes-ouverture', alt: \"Espace ouvert où le bureau rejoint le stock : écrans, rayonnages et table d'emballage\", cadrageMobile: '50% 62%', sizes: '100vw', priorite: true })"
+  },
+  "grok/parcours-ouverture": {
+    "nom": "grok/parcours-ouverture",
+    "source": "recu/grok/parcours-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Un colis fraîchement fermé sur la table d'emballage, une étiquette vierge, un scanner à côté",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "286bb4768e01cfe7",
+    "ratio": null,
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "65% 61%"
+    },
+    "cadrage": "64% 55%",
+    "sujet": {
+      "x": 46.9,
+      "y": 9.1,
+      "l": 46.9,
+      "h": 59.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.91,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.72,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.59,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.29,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/parcours-ouverture-640.webp",
+      "grok/parcours-ouverture-1280.webp",
+      "grok/parcours-ouverture-1920.webp",
+      "grok/parcours-ouverture-mobile-640.webp",
+      "grok/parcours-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/parcours-ouverture-640.webp": 11872,
+      "grok/parcours-ouverture-1280.webp": 34762,
+      "grok/parcours-ouverture-1920.webp": 63006,
+      "grok/parcours-ouverture-mobile-640.webp": 22962,
+      "grok/parcours-ouverture-mobile-1080.webp": 51454
+    },
+    "media": "c.media({ nom: 'grok/parcours-ouverture', alt: \"Un colis fraîchement fermé sur la table d'emballage, une étiquette vierge, un scanner à côté\", cadrage: '64% 55%', cadrageMobile: '65% 61%', sizes: '100vw', priorite: true })"
+  },
+  "grok/parcours-livraison": {
+    "nom": "grok/parcours-livraison",
+    "source": "recu/grok/parcours-livraison.jpg",
+    "role": "carte-service",
+    "alt": "Un colis posé sur le paillasson, juste derrière la porte d'entrée ouverte",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "dd6a6ab97c55285e",
+    "ratio": "16:10",
+    "largeurs": [
+      640,
+      1168,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "61% 41%",
+    "sujet": {
+      "x": 9.4,
+      "y": 4.8,
+      "l": 68.8,
+      "h": 67.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.73,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.47,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.44,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.33,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1080,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/parcours-livraison-640.webp",
+      "grok/parcours-livraison-1168.webp",
+      "grok/parcours-livraison-1600.webp"
+    ],
+    "poids": {
+      "grok/parcours-livraison-640.webp": 12060,
+      "grok/parcours-livraison-1168.webp": 26680,
+      "grok/parcours-livraison-1600.webp": 39918
+    },
+    "media": "c.media({ nom: 'grok/parcours-livraison', alt: \"Un colis posé sur le paillasson, juste derrière la porte d'entrée ouverte\", cadrage: '61% 41%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 10' })"
+  }
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20261203-155440-standard-cible-partiel",
+ "date": "2026-12-03T15:55:41.483Z",
+ "niveau": "standard",
+ "pages": "/,/parcours",
+ "etapes": [
+  "fichiers",
+  "films"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 1,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

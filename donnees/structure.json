@@ -1,0 +1,8 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Manager 360",
+  "applicationCategory": "BusinessApplication",
+  "description": "Site de commerce et systèmes complémentaires : site de vente en ligne, ERP, applications clients et préparation, préparation de commandes, standard téléphonique VoIP, CRM et service client. Un seul système pour toute l'activité.",
+  "url": "https://manager-360.com/"
+}

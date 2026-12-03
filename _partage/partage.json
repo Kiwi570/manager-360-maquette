@@ -1,0 +1,159 @@
+{
+  "avertissements": [
+    "logo pris dans assets/images (logo-clair.svg) : aucun logo dans donnees/images.json, vérifier que ce n'est pas celui du socle"
+  ],
+  "cartes": [
+    {
+      "page": "accueil",
+      "langue": "fr",
+      "fichier": "assets/partage/accueil-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/accueil-ouverture-1280.webp",
+      "poids": 59668,
+      "sujet": {
+        "x": 757,
+        "y": 229,
+        "l": 325,
+        "h": 287
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "demonstration",
+      "langue": "fr",
+      "fichier": "assets/partage/demonstration-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/systeme-erp-1600.webp",
+      "poids": 46023,
+      "sujet": {
+        "x": 600,
+        "y": 84,
+        "l": 600,
+        "h": 427
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "parcours",
+      "langue": "fr",
+      "fichier": "assets/partage/parcours-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/parcours-ouverture-1280.webp",
+      "poids": 48612,
+      "sujet": {
+        "x": 698,
+        "y": 57,
+        "l": 443,
+        "h": 372
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "systemes",
+      "langue": "fr",
+      "fichier": "assets/partage/systemes-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/systemes-ouverture-1280.webp",
+      "poids": 43951,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 583
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 235,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    }
+  ]
+}

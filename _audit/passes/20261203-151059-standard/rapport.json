@@ -1,0 +1,3678 @@
+{
+  "echecs": [
+    {
+      "niveau": "echec",
+      "controle": "premier écran : bouton principal hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "div.conteneur.hero-grille > div.hero-texte:nth-of-type(1) > p.hero-actions.hero-apparait:nth-of-type(3) > a.bouton:nth-of-type(1) « Demander une démonstration »",
+      "lieux": [
+        "320×568 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.hero-grille > div.hero-texte:nth-of-type(1) > p.hero-info.hero-apparait:nth-of-type(4) « 6 6 systèmes réunis »",
+      "lieux": [
+        "320×568 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > div.tour-anneau:nth-of-type(2) > div.tour-centre > span:nth-of-type(2) « sur 6 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.conteneur.tour-grille > div.tour-anneau:nth-of-type(2) > div.tour-centre > span.tour-centre-n:nth-of-type(1) « 1 »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "le contenu dépasse de son cadre",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "div.carte-visuel:nth-of-type(1) > div.ecran-mini.ecran-preparation > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Préparation · N° 1042 »",
+      "lieux": [
+        "320×568 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "le contenu dépasse de son cadre",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "div.carte-visuel:nth-of-type(1) > div.ecran-mini.ecran-standard > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Standard · Appel entrant »",
+      "lieux": [
+        "320×568 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par ul.systemes-grille.fx-fini > li.carte-systeme:nth-of-type(5) > div.carte-visuel:nth-of-type(1) > div.ecran-mini.ecran-standard « Standard · Appel entrant Appel entrant Ventes Serv »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "div.ecran-mini.ecran-standard > div.em-corps.em-standard:nth-of-type(2) > div.em-services:nth-of-type(2) > span.em-service--actif:nth-of-type(2) « Service client »",
+      "lieux": [
+        "320×568 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.orbite.orbite--js:nth-of-type(2) > ul.orbite-modules > li.orbite-module:nth-of-type(5) > span « Standard VoIP »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "div.conteneur.hero-grille > div.orbite.orbite--js:nth-of-type(2) > div.orbite-anneau > span.orbite-360 « 360° »",
+      "lieux": [
+        "320×568 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.telephone:nth-of-type(2) > div.telephone-ecran > div.tel-vue.tel-vue--fin:nth-of-type(3) > p.tel-titre:nth-of-type(1) « Colis prêt »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "div.telephone-ecran > div.tel-vue.tel-vue--liste:nth-of-type(1) > div.tel-ligne:nth-of-type(4) > b « N° 1045 »",
+      "lieux": [
+        "320×568 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.telephone:nth-of-type(2) > div.telephone-ecran > div.tel-vue.tel-vue--fin:nth-of-type(3) > p.tel-titre:nth-of-type(1) « Colis prêt »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "div.telephone-ecran > div.tel-vue.tel-vue--liste:nth-of-type(1) > div.tel-ligne:nth-of-type(4) > span « 4 articles »",
+      "lieux": [
+        "320×568 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.composer-grille > div.composer-anneau:nth-of-type(2) > p.ca-centre > span « 6 systèmes sur 6 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.composer-grille > div.composer-anneau:nth-of-type(2) > p.ca-centre > strong « 6 »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(2) > p.tour-etape-num:nth-of-type(1) « Étape 2 · ERP »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > p.tour-etape-num:nth-of-type(1) « Étape 1 · Site de vente »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(2) > p.tour-etape-num:nth-of-type(1) > span « · ERP »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > p.tour-etape-num:nth-of-type(1) « Étape 1 · Site de vente »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(3) > p.tour-etape-num:nth-of-type(1) « Étape 3 · Applications »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > p.tour-etape-num:nth-of-type(1) « Étape 1 · Site de vente »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(3) > p.tour-etape-num:nth-of-type(1) > span « · Applications »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > p.tour-etape-num:nth-of-type(1) « Étape 1 · Site de vente »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(4) > p.tour-etape-num:nth-of-type(1) « Étape 4 · Préparation »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > p.tour-etape-num:nth-of-type(1) « Étape 1 · Site de vente »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(4) > p.tour-etape-num:nth-of-type(1) > span « · Préparation »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > p.tour-etape-num:nth-of-type(1) « Étape 1 · Site de vente »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(5) > p.tour-etape-num:nth-of-type(1) « Étape 5 · Applications »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > p.tour-etape-num:nth-of-type(1) « Étape 1 · Site de vente »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(5) > p.tour-etape-num:nth-of-type(1) > span « · Applications »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > p.tour-etape-num:nth-of-type(1) « Étape 1 · Site de vente »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(6) > p.tour-etape-num:nth-of-type(1) « Étape 6 · Standard VoIP »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > p.tour-etape-num:nth-of-type(1) « Étape 1 · Site de vente »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(6) > p.tour-etape-num:nth-of-type(1) > span « · Standard VoIP »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > p.tour-etape-num:nth-of-type(1) « Étape 1 · Site de vente »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(2) > p.tour-etape-num:nth-of-type(1) « Étape 2 · ERP »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > p.tour-etape-num:nth-of-type(1) > span « · Site de vente »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(2) > p.tour-etape-num:nth-of-type(1) > span « · ERP »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > p.tour-etape-num:nth-of-type(1) > span « · Site de vente »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(3) > p.tour-etape-num:nth-of-type(1) « Étape 3 · Applications »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > p.tour-etape-num:nth-of-type(1) > span « · Site de vente »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(3) > p.tour-etape-num:nth-of-type(1) > span « · Applications »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > p.tour-etape-num:nth-of-type(1) > span « · Site de vente »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(4) > p.tour-etape-num:nth-of-type(1) « Étape 4 · Préparation »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > p.tour-etape-num:nth-of-type(1) > span « · Site de vente »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(4) > p.tour-etape-num:nth-of-type(1) > span « · Préparation »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > p.tour-etape-num:nth-of-type(1) > span « · Site de vente »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(5) > p.tour-etape-num:nth-of-type(1) « Étape 5 · Applications »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > p.tour-etape-num:nth-of-type(1) > span « · Site de vente »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(5) > p.tour-etape-num:nth-of-type(1) > span « · Applications »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > p.tour-etape-num:nth-of-type(1) > span « · Site de vente »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(6) > p.tour-etape-num:nth-of-type(1) « Étape 6 · Standard VoIP »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > p.tour-etape-num:nth-of-type(1) > span « · Site de vente »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(6) > p.tour-etape-num:nth-of-type(1) > span « · Standard VoIP »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > p.tour-etape-num:nth-of-type(1) > span « · Site de vente »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(2) > h3 « La commande entre dans l'ERP »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > h3 « Le client commande »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(3) > h3 « L'équipe la reçoit »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > h3 « Le client commande »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(4) > h3 « On scanne, on emballe »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > h3 « Le client commande »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(5) > h3 « Le client est tenu au courant »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > h3 « Le client commande »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(6) > h3 « Il appelle ? Tout est relié. »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > h3 « Le client commande »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(2) > h3 « La commande entre dans l'ERP »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > p:nth-of-type(2) « Il trouve le produit, remplit son panier, indique  »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(2) > p:nth-of-type(2) « Elle rejoint la gestion de l'entreprise et ses don »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > p:nth-of-type(2) « Il trouve le produit, remplit son panier, indique  »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(3) > p:nth-of-type(2) « La commande arrive dans l'appli de préparation, pr »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > p:nth-of-type(2) « Il trouve le produit, remplit son panier, indique  »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(4) > p:nth-of-type(2) « Chaque article est scanné, puis la commande est em »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > p:nth-of-type(2) « Il trouve le produit, remplit son panier, indique  »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(5) > h3 « Le client est tenu au courant »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > p:nth-of-type(2) « Il trouve le produit, remplit son panier, indique  »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(5) > p:nth-of-type(2) « Les mises à jour de sa commande lui parviennent pa »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > p:nth-of-type(2) « Il trouve le produit, remplit son panier, indique  »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(6) > p:nth-of-type(2) « Le standard dirige l'appel vers le bon service, et »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape.est-active:nth-of-type(1) > p:nth-of-type(2) « Il trouve le produit, remplit son panier, indique  »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(2) > p:nth-of-type(2) « Elle rejoint la gestion de l'entreprise et ses don »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "li.tour-etape.est-active:nth-of-type(1) > div.ecran-mini.ecran-site > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Boutique en ligne »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec li.tour-etape:nth-of-type(3) > div.ecran-mini.ecran-applis > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Appli · Commandes »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "li.tour-etape.est-active:nth-of-type(1) > div.ecran-mini.ecran-site > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Boutique en ligne »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(5) > p:nth-of-type(2) « Les mises à jour de sa commande lui parviennent pa »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "li.tour-etape.est-active:nth-of-type(1) > div.ecran-mini.ecran-site > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Boutique en ligne »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec li.tour-etape:nth-of-type(6) > div.ecran-mini.ecran-standard > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Standard · Appel entrant »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "li.tour-etape.est-active:nth-of-type(1) > div.ecran-mini.ecran-site > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Boutique en ligne »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec li.tour-etape:nth-of-type(2) > div.ecran-mini.ecran-erp > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « ERP · Activité »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "li.tour-etape.est-active:nth-of-type(1) > div.ecran-mini.ecran-site > div.em-corps.em-site:nth-of-type(2) > div.em-recherche:nth-of-type(1) « Rechercher un produit »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(1) > b « N° 1042 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "li.tour-etape.est-active:nth-of-type(1) > div.ecran-mini.ecran-site > div.em-corps.em-site:nth-of-type(2) > div.em-recherche:nth-of-type(1) « Rechercher un produit »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(1) > span « 3 articles »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "li.tour-etape.est-active:nth-of-type(1) > div.ecran-mini.ecran-site > div.em-corps.em-site:nth-of-type(2) > div.em-recherche:nth-of-type(1) « Rechercher un produit »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec li.tour-etape:nth-of-type(5) > div.ecran-mini.ecran-applis > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Appli · Commandes »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "li.tour-etape.est-active:nth-of-type(1) > div.ecran-mini.ecran-site > div.em-corps.em-site:nth-of-type(2) > div.em-recherche:nth-of-type(1) « Rechercher un produit »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-erp > div.em-corps.em-erp:nth-of-type(2) > div.em-kpi:nth-of-type(1) > span « Commandes »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.em-corps.em-site:nth-of-type(2) > div.em-produits:nth-of-type(2) > span.em-produit.em-p1:nth-of-type(1) > b « Ajouter »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-erp > div.em-corps.em-erp:nth-of-type(2) > div.em-kpi:nth-of-type(1) > strong « 128 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.em-corps.em-site:nth-of-type(2) > div.em-produits:nth-of-type(2) > span.em-produit.em-p1:nth-of-type(1) > b « Ajouter »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(2) > b « N° 1043 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.em-corps.em-site:nth-of-type(2) > div.em-produits:nth-of-type(2) > span.em-produit.em-p1:nth-of-type(1) > b « Ajouter »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(2) > em « À préparer »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.em-corps.em-site:nth-of-type(2) > div.em-produits:nth-of-type(2) > span.em-produit.em-p1:nth-of-type(1) > b « Ajouter »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(1) > b « N° 1042 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.em-corps.em-site:nth-of-type(2) > div.em-produits:nth-of-type(2) > span.em-produit.em-p1:nth-of-type(1) > b « Ajouter »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(1) > em « À préparer »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.em-corps.em-site:nth-of-type(2) > div.em-produits:nth-of-type(2) > span.em-produit.em-p1:nth-of-type(1) > b « Ajouter »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(2) > span « 1 article »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.em-corps.em-site:nth-of-type(2) > div.em-produits:nth-of-type(2) > span.em-produit.em-p2:nth-of-type(2) > b « Ajouter »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(1) > span « 3 articles »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.em-corps.em-site:nth-of-type(2) > div.em-produits:nth-of-type(2) > span.em-produit.em-p2:nth-of-type(2) > b « Ajouter »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne.em-ligne--maj:nth-of-type(3) > b « N° 1041 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.em-corps.em-site:nth-of-type(2) > div.em-produits:nth-of-type(2) > span.em-produit.em-p3:nth-of-type(3) > b « Ajouter »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne.em-ligne--maj:nth-of-type(3) > em « Mise à jour envoyée »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.em-corps.em-site:nth-of-type(2) > div.em-produits:nth-of-type(2) > span.em-produit.em-p3:nth-of-type(3) > b « Ajouter »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(2) > em « À préparer »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.em-corps.em-site:nth-of-type(2) > div.em-produits:nth-of-type(2) > span.em-produit.em-p3:nth-of-type(3) > b « Ajouter »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne.em-ligne--maj:nth-of-type(3) > span « 2 articles »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.em-corps.em-site:nth-of-type(2) > div.em-produits:nth-of-type(2) > span.em-produit.em-p4:nth-of-type(4) > b « Ajouter »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne.em-ligne--maj:nth-of-type(3) > em « Mise à jour envoyée »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.em-corps.em-site:nth-of-type(2) > div.em-produits:nth-of-type(2) > span.em-produit.em-p4:nth-of-type(4) > b « Ajouter »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-erp > div.em-corps.em-erp:nth-of-type(2) > div.em-kpi:nth-of-type(2) > span « Clients »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-site > div.em-corps.em-site:nth-of-type(2) > ul.em-etapes > li:nth-of-type(1) « Panier »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-erp > div.em-corps.em-erp:nth-of-type(2) > div.em-kpi:nth-of-type(2) > span « Clients »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-site > div.em-corps.em-site:nth-of-type(2) > ul.em-etapes > li:nth-of-type(2) « Livraison »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-erp > div.em-corps.em-erp:nth-of-type(2) > div.em-kpi:nth-of-type(2) > strong « 342 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-site > div.em-corps.em-site:nth-of-type(2) > ul.em-etapes > li:nth-of-type(2) « Livraison »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-standard > div.em-corps.em-standard:nth-of-type(2) > div.em-services:nth-of-type(2) > span.em-service--actif:nth-of-type(2) « Service client »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-site > div.em-corps.em-site:nth-of-type(2) > ul.em-etapes > li:nth-of-type(2) « Livraison »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-erp > div.em-corps.em-erp:nth-of-type(2) > div.em-kpi:nth-of-type(2) > strong « 342 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-site > div.em-corps.em-site:nth-of-type(2) > ul.em-etapes > li:nth-of-type(3) « Paiement »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(3) > p.tour-etape-num:nth-of-type(1) « Étape 3 · Applications »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(2) > p.tour-etape-num:nth-of-type(1) « Étape 2 · ERP »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(3) > p.tour-etape-num:nth-of-type(1) > span « · Applications »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(2) > p.tour-etape-num:nth-of-type(1) « Étape 2 · ERP »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(4) > p.tour-etape-num:nth-of-type(1) « Étape 4 · Préparation »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(2) > p.tour-etape-num:nth-of-type(1) « Étape 2 · ERP »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(4) > p.tour-etape-num:nth-of-type(1) > span « · Préparation »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(2) > p.tour-etape-num:nth-of-type(1) « Étape 2 · ERP »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(5) > p.tour-etape-num:nth-of-type(1) « Étape 5 · Applications »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(2) > p.tour-etape-num:nth-of-type(1) « Étape 2 · ERP »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(5) > p.tour-etape-num:nth-of-type(1) > span « · Applications »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(2) > p.tour-etape-num:nth-of-type(1) « Étape 2 · ERP »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(6) > p.tour-etape-num:nth-of-type(1) « Étape 6 · Standard VoIP »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(2) > p.tour-etape-num:nth-of-type(1) « Étape 2 · ERP »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(6) > p.tour-etape-num:nth-of-type(1) > span « · Standard VoIP »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(2) > p.tour-etape-num:nth-of-type(1) « Étape 2 · ERP »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(3) > p.tour-etape-num:nth-of-type(1) « Étape 3 · Applications »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape:nth-of-type(2) > p.tour-etape-num:nth-of-type(1) > span « · ERP »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(3) > p.tour-etape-num:nth-of-type(1) > span « · Applications »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape:nth-of-type(2) > p.tour-etape-num:nth-of-type(1) > span « · ERP »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(4) > p.tour-etape-num:nth-of-type(1) « Étape 4 · Préparation »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape:nth-of-type(2) > p.tour-etape-num:nth-of-type(1) > span « · ERP »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(4) > p.tour-etape-num:nth-of-type(1) > span « · Préparation »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape:nth-of-type(2) > p.tour-etape-num:nth-of-type(1) > span « · ERP »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(5) > p.tour-etape-num:nth-of-type(1) « Étape 5 · Applications »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape:nth-of-type(2) > p.tour-etape-num:nth-of-type(1) > span « · ERP »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(5) > p.tour-etape-num:nth-of-type(1) > span « · Applications »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape:nth-of-type(2) > p.tour-etape-num:nth-of-type(1) > span « · ERP »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(6) > p.tour-etape-num:nth-of-type(1) « Étape 6 · Standard VoIP »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape:nth-of-type(2) > p.tour-etape-num:nth-of-type(1) > span « · ERP »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(6) > p.tour-etape-num:nth-of-type(1) > span « · Standard VoIP »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape:nth-of-type(2) > p.tour-etape-num:nth-of-type(1) > span « · ERP »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(3) > h3 « L'équipe la reçoit »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(2) > h3 « La commande entre dans l'ERP »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(3) > p:nth-of-type(2) « La commande arrive dans l'appli de préparation, pr »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(2) > h3 « La commande entre dans l'ERP »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(4) > h3 « On scanne, on emballe »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(2) > h3 « La commande entre dans l'ERP »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(4) > p:nth-of-type(2) « Chaque article est scanné, puis la commande est em »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(2) > h3 « La commande entre dans l'ERP »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(5) > h3 « Le client est tenu au courant »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(2) > h3 « La commande entre dans l'ERP »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(6) > h3 « Il appelle ? Tout est relié. »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(2) > h3 « La commande entre dans l'ERP »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(6) > p:nth-of-type(2) « Le standard dirige l'appel vers le bon service, et »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(2) > h3 « La commande entre dans l'ERP »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(3) > p:nth-of-type(2) « La commande arrive dans l'appli de préparation, pr »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(2) > p:nth-of-type(2) « Elle rejoint la gestion de l'entreprise et ses don »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec li.tour-etape:nth-of-type(3) > div.ecran-mini.ecran-applis > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Appli · Commandes »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(2) > p:nth-of-type(2) « Elle rejoint la gestion de l'entreprise et ses don »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec li.tour-etape:nth-of-type(4) > div.ecran-mini.ecran-preparation > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Préparation · N° 1042 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(2) > p:nth-of-type(2) « Elle rejoint la gestion de l'entreprise et ses don »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-preparation > div.em-corps.em-prepa:nth-of-type(2) > ul.em-etapes > li:nth-of-type(1) « Article scanné »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(2) > p:nth-of-type(2) « Elle rejoint la gestion de l'entreprise et ses don »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(5) > p:nth-of-type(2) « Les mises à jour de sa commande lui parviennent pa »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(2) > p:nth-of-type(2) « Elle rejoint la gestion de l'entreprise et ses don »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(6) > p:nth-of-type(2) « Le standard dirige l'appel vers le bon service, et »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(2) > p:nth-of-type(2) « Elle rejoint la gestion de l'entreprise et ses don »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec li.tour-etape:nth-of-type(6) > div.ecran-mini.ecran-standard > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Standard · Appel entrant »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(2) > p:nth-of-type(2) « Elle rejoint la gestion de l'entreprise et ses don »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(1) > b « N° 1042 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "li.tour-etape:nth-of-type(2) > div.ecran-mini.ecran-erp > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « ERP · Activité »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(1) > span « 3 articles »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "li.tour-etape:nth-of-type(2) > div.ecran-mini.ecran-erp > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « ERP · Activité »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(1) > em « À préparer »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "li.tour-etape:nth-of-type(2) > div.ecran-mini.ecran-erp > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « ERP · Activité »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec li.tour-etape:nth-of-type(5) > div.ecran-mini.ecran-applis > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Appli · Commandes »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "li.tour-etape:nth-of-type(2) > div.ecran-mini.ecran-erp > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « ERP · Activité »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(2) > b « N° 1043 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-erp > div.em-corps.em-erp:nth-of-type(2) > div.em-kpi:nth-of-type(1) > span « Commandes »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(2) > span « 1 article »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-erp > div.em-corps.em-erp:nth-of-type(2) > div.em-kpi:nth-of-type(1) > span « Commandes »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(1) > b « N° 1042 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-erp > div.em-corps.em-erp:nth-of-type(2) > div.em-kpi:nth-of-type(1) > span « Commandes »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(1) > span « 3 articles »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-erp > div.em-corps.em-erp:nth-of-type(2) > div.em-kpi:nth-of-type(1) > span « Commandes »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-standard > div.em-corps.em-standard:nth-of-type(2) > div.em-appel:nth-of-type(1) > b « Appel entrant »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-erp > div.em-corps.em-erp:nth-of-type(2) > div.em-kpi:nth-of-type(1) > span « Commandes »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(2) > b « N° 1043 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-erp > div.em-corps.em-erp:nth-of-type(2) > div.em-kpi:nth-of-type(1) > strong « 128 »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(2) > em « À préparer »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-erp > div.em-corps.em-erp:nth-of-type(2) > div.em-kpi:nth-of-type(1) > strong « 128 »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(1) > em « À préparer »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-erp > div.em-corps.em-erp:nth-of-type(2) > div.em-kpi:nth-of-type(1) > strong « 128 »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne.em-ligne--maj:nth-of-type(3) > b « N° 1041 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.em-corps.em-erp:nth-of-type(2) > div.em-barres:nth-of-type(3) > span:nth-of-type(1) > em « Lun »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne.em-ligne--maj:nth-of-type(3) > span « 2 articles »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.em-corps.em-erp:nth-of-type(2) > div.em-barres:nth-of-type(3) > span:nth-of-type(2) > em « Mar »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(4) > p.tour-etape-num:nth-of-type(1) « Étape 4 · Préparation »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(3) > p.tour-etape-num:nth-of-type(1) « Étape 3 · Applications »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(4) > p.tour-etape-num:nth-of-type(1) > span « · Préparation »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(3) > p.tour-etape-num:nth-of-type(1) « Étape 3 · Applications »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(5) > p.tour-etape-num:nth-of-type(1) « Étape 5 · Applications »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(3) > p.tour-etape-num:nth-of-type(1) « Étape 3 · Applications »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(5) > p.tour-etape-num:nth-of-type(1) > span « · Applications »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(3) > p.tour-etape-num:nth-of-type(1) « Étape 3 · Applications »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(6) > p.tour-etape-num:nth-of-type(1) « Étape 6 · Standard VoIP »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(3) > p.tour-etape-num:nth-of-type(1) « Étape 3 · Applications »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(6) > p.tour-etape-num:nth-of-type(1) > span « · Standard VoIP »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(3) > p.tour-etape-num:nth-of-type(1) « Étape 3 · Applications »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(4) > p.tour-etape-num:nth-of-type(1) « Étape 4 · Préparation »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape:nth-of-type(3) > p.tour-etape-num:nth-of-type(1) > span « · Applications »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(4) > p.tour-etape-num:nth-of-type(1) > span « · Préparation »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape:nth-of-type(3) > p.tour-etape-num:nth-of-type(1) > span « · Applications »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(5) > p.tour-etape-num:nth-of-type(1) « Étape 5 · Applications »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape:nth-of-type(3) > p.tour-etape-num:nth-of-type(1) > span « · Applications »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(5) > p.tour-etape-num:nth-of-type(1) > span « · Applications »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape:nth-of-type(3) > p.tour-etape-num:nth-of-type(1) > span « · Applications »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(6) > p.tour-etape-num:nth-of-type(1) « Étape 6 · Standard VoIP »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape:nth-of-type(3) > p.tour-etape-num:nth-of-type(1) > span « · Applications »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(6) > p.tour-etape-num:nth-of-type(1) > span « · Standard VoIP »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape:nth-of-type(3) > p.tour-etape-num:nth-of-type(1) > span « · Applications »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(4) > h3 « On scanne, on emballe »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(3) > h3 « L'équipe la reçoit »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(5) > h3 « Le client est tenu au courant »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(3) > h3 « L'équipe la reçoit »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(6) > h3 « Il appelle ? Tout est relié. »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(3) > h3 « L'équipe la reçoit »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(4) > p:nth-of-type(2) « Chaque article est scanné, puis la commande est em »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(3) > p:nth-of-type(2) « La commande arrive dans l'appli de préparation, pr »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(5) > h3 « Le client est tenu au courant »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(3) > p:nth-of-type(2) « La commande arrive dans l'appli de préparation, pr »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(5) > p:nth-of-type(2) « Les mises à jour de sa commande lui parviennent pa »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(3) > p:nth-of-type(2) « La commande arrive dans l'appli de préparation, pr »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(6) > p:nth-of-type(2) « Le standard dirige l'appel vers le bon service, et »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(3) > p:nth-of-type(2) « La commande arrive dans l'appli de préparation, pr »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(5) > p:nth-of-type(2) « Les mises à jour de sa commande lui parviennent pa »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "li.tour-etape:nth-of-type(3) > div.ecran-mini.ecran-applis > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Appli · Commandes »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec li.tour-etape:nth-of-type(6) > div.ecran-mini.ecran-standard > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Standard · Appel entrant »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "li.tour-etape:nth-of-type(3) > div.ecran-mini.ecran-applis > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Appli · Commandes »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec li.tour-etape:nth-of-type(5) > div.ecran-mini.ecran-applis > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Appli · Commandes »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(1) > b « N° 1042 »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec li.tour-etape:nth-of-type(5) > div.ecran-mini.ecran-applis > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Appli · Commandes »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(1) > span « 3 articles »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec li.tour-etape:nth-of-type(5) > div.ecran-mini.ecran-applis > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Appli · Commandes »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(1) > em « À préparer »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-standard > div.em-corps.em-standard:nth-of-type(2) > div.em-appel:nth-of-type(1) > b « Appel entrant »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(1) > em « À préparer »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(1) > b « N° 1042 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(2) > b « N° 1043 »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(1) > em « À préparer »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(2) > b « N° 1043 »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(1) > span « 3 articles »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(2) > span « 1 article »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(1) > em « À préparer »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(2) > span « 1 article »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(1) > em « À préparer »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(2) > em « À préparer »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(2) > b « N° 1043 »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne.em-ligne--maj:nth-of-type(3) > b « N° 1041 »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(2) > em « À préparer »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne.em-ligne--maj:nth-of-type(3) > b « N° 1041 »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(2) > span « 1 article »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne.em-ligne--maj:nth-of-type(3) > span « 2 articles »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(2) > em « À préparer »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne.em-ligne--maj:nth-of-type(3) > span « 2 articles »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(2) > em « À préparer »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne.em-ligne--maj:nth-of-type(3) > em « Mise à jour envoyée »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(5) > p.tour-etape-num:nth-of-type(1) « Étape 5 · Applications »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(4) > p.tour-etape-num:nth-of-type(1) « Étape 4 · Préparation »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(5) > p.tour-etape-num:nth-of-type(1) > span « · Applications »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(4) > p.tour-etape-num:nth-of-type(1) « Étape 4 · Préparation »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(6) > p.tour-etape-num:nth-of-type(1) « Étape 6 · Standard VoIP »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(4) > p.tour-etape-num:nth-of-type(1) « Étape 4 · Préparation »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(6) > p.tour-etape-num:nth-of-type(1) > span « · Standard VoIP »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(4) > p.tour-etape-num:nth-of-type(1) « Étape 4 · Préparation »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(5) > p.tour-etape-num:nth-of-type(1) « Étape 5 · Applications »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape:nth-of-type(4) > p.tour-etape-num:nth-of-type(1) > span « · Préparation »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(5) > p.tour-etape-num:nth-of-type(1) > span « · Applications »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape:nth-of-type(4) > p.tour-etape-num:nth-of-type(1) > span « · Préparation »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(6) > p.tour-etape-num:nth-of-type(1) « Étape 6 · Standard VoIP »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape:nth-of-type(4) > p.tour-etape-num:nth-of-type(1) > span « · Préparation »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(6) > p.tour-etape-num:nth-of-type(1) > span « · Standard VoIP »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape:nth-of-type(4) > p.tour-etape-num:nth-of-type(1) > span « · Préparation »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(5) > h3 « Le client est tenu au courant »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(4) > h3 « On scanne, on emballe »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(6) > h3 « Il appelle ? Tout est relié. »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(4) > h3 « On scanne, on emballe »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(5) > h3 « Le client est tenu au courant »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(4) > p:nth-of-type(2) « Chaque article est scanné, puis la commande est em »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(6) > p:nth-of-type(2) « Le standard dirige l'appel vers le bon service, et »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(4) > p:nth-of-type(2) « Chaque article est scanné, puis la commande est em »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(5) > p:nth-of-type(2) « Les mises à jour de sa commande lui parviennent pa »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "li.tour-etape:nth-of-type(4) > div.ecran-mini.ecran-preparation > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Préparation · N° 1042 »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(5) > p:nth-of-type(2) « Les mises à jour de sa commande lui parviennent pa »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-preparation > div.em-corps.em-prepa:nth-of-type(2) > ul.em-etapes > li:nth-of-type(1) « Article scanné »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec li.tour-etape:nth-of-type(6) > div.ecran-mini.ecran-standard > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Standard · Appel entrant »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-preparation > div.em-corps.em-prepa:nth-of-type(2) > ul.em-etapes > li:nth-of-type(1) « Article scanné »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-standard > div.em-corps.em-standard:nth-of-type(2) > div.em-services:nth-of-type(2) > span:nth-of-type(1) « Ventes »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-preparation > div.em-corps.em-prepa:nth-of-type(2) > ul.em-etapes > li:nth-of-type(2) « Commande complète »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-standard > div.em-corps.em-standard:nth-of-type(2) > div.em-services:nth-of-type(2) > span:nth-of-type(1) « Ventes »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-preparation > div.em-corps.em-prepa:nth-of-type(2) > ul.em-etapes > li.em-fin:nth-of-type(3) « Colis emballé »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(6) > p.tour-etape-num:nth-of-type(1) « Étape 6 · Standard VoIP »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(5) > p.tour-etape-num:nth-of-type(1) « Étape 5 · Applications »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(6) > p.tour-etape-num:nth-of-type(1) > span « · Standard VoIP »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(5) > p.tour-etape-num:nth-of-type(1) « Étape 5 · Applications »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(6) > p.tour-etape-num:nth-of-type(1) « Étape 6 · Standard VoIP »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape:nth-of-type(5) > p.tour-etape-num:nth-of-type(1) > span « · Applications »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec ol.tour-etapes > li.tour-etape:nth-of-type(6) > p.tour-etape-num:nth-of-type(1) > span « · Standard VoIP »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "ol.tour-etapes > li.tour-etape:nth-of-type(5) > p.tour-etape-num:nth-of-type(1) > span « · Applications »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(6) > h3 « Il appelle ? Tout est relié. »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(5) > h3 « Le client est tenu au courant »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(6) > p:nth-of-type(2) « Le standard dirige l'appel vers le bon service, et »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(5) > h3 « Le client est tenu au courant »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(6) > p:nth-of-type(2) « Le standard dirige l'appel vers le bon service, et »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(5) > p:nth-of-type(2) « Les mises à jour de sa commande lui parviennent pa »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec li.tour-etape:nth-of-type(6) > div.ecran-mini.ecran-standard > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Standard · Appel entrant »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.tour-grille > ol.tour-etapes > li.tour-etape:nth-of-type(5) > p:nth-of-type(2) « Les mises à jour de sa commande lui parviennent pa »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-standard > div.em-corps.em-standard:nth-of-type(2) > div.em-appel:nth-of-type(1) > b « Appel entrant »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(1) > b « N° 1042 »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-standard > div.em-corps.em-standard:nth-of-type(2) > div.em-appel:nth-of-type(1) > b « Appel entrant »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne:nth-of-type(1) > span « 3 articles »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par ul.systemes-grille > li.carte-systeme:nth-of-type(5) > div.carte-visuel:nth-of-type(1) > div.ecran-mini.ecran-standard « Standard · Appel entrant Appel entrant Ventes Serv »",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "div.ecran-mini.ecran-standard > div.em-corps.em-standard:nth-of-type(2) > div.em-services:nth-of-type(2) > span.em-service--actif:nth-of-type(2) « Service client »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : bouton principal hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "div.conteneur.introuvable-grille > div:nth-of-type(2) > p.introuvable-actions:nth-of-type(2) > a.bouton:nth-of-type(1) « Revenir à l'accueil »",
+      "lieux": [
+        "320×568 normal",
+        "844×390 normal",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.introuvable-grille > div:nth-of-type(2) > p.hero-info:nth-of-type(3) « Le tour d'une commande »",
+      "lieux": [
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : titre h1 invisible",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.introuvable-grille > div:nth-of-type(2) > h1.titre-section « Cette page a fait un tour de trop. »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.00:1 (minimum 3:1)",
+      "etape": "mesures",
+      "page": "/demonstration",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "div.demo-anneau:nth-of-type(1) > div.composer-anneau > p.ca-centre > strong « 6 »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "2.56:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/demonstration",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "div.demo-anneau:nth-of-type(1) > div.composer-anneau > p.ca-centre > span « 6 systèmes sur 6 »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "positions non recalculées après un changement de hauteur",
+      "detail": "décalage de 40 px",
+      "etape": "parcours",
+      "page": "/",
+      "taille": "1366×768",
+      "selecteur": "Site de vente",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "positions non recalculées après un changement de hauteur",
+      "detail": "décalage de 12 px",
+      "etape": "parcours",
+      "page": "/",
+      "taille": "1366×768",
+      "selecteur": "ERP",
+      "lieux": [
+        "1366×768"
+      ]
+    }
+  ],
+  "aRegarder": [
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "demonstration.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : effet signature qui ne se manipule pas (point 1)",
+      "detail": "aucun élément data-grille=\"manipuler\" sur l’accueil : objet à attraper, faire tourner ou glisser (module objet-a-faire-tourner, lumiere-au-pointeur…)",
+      "etape": "grille",
+      "page": "/",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : rien ne relie les sections (point 4)",
+      "detail": "sur aucune page : élément du métier qui relie les sections et les pages (fil dans la marge, objet unique qui change, lumière qui passe, carte, folio, frise), marqué data-grille=\"fil\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : aucun titre ne fait l’événement (point 5)",
+      "detail": "sur aucune page : titre fabriqué par le métier, axe de police animé ou titre joué avec l’image (modules axes-au-defilement, titre-cousu, texte-grave-en-direct), marqué data-grille=\"typo\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : action principale sans retour physique (point 7)",
+      "detail": "ajout au panier, réservation, envoi ou filtre : quelque chose de l’objet part, se pose ou se transforme (module envol-vers-le-panier, tampon « reçu »), marqué data-grille=\"retour\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : objet d’ouverture hors du premier écran",
+      "detail": "312 × 0 px visibles : l’intro et le voile s’ouvrent depuis le centre de l’écran à cette taille",
+      "etape": "grille",
+      "page": "/demonstration",
+      "taille": "390×844",
+      "lieux": [
+        "390×844"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#principe « Le principe La commande arrive sur le site. L'ERP  »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.hero-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li.carte-systeme:nth-of-type(1) > div.carte-visuel:nth-of-type(1) > figure.media.carte-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.carte-visuel:nth-of-type(1) > div.ecran-mini.ecran-site > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Boutique en ligne »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.carte-visuel:nth-of-type(1) > div.ecran-mini.ecran-site > div.em-corps.em-site:nth-of-type(2) > div.em-recherche:nth-of-type(1) « Rechercher un produit »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.ecran-mini.ecran-site > div.em-corps.em-site:nth-of-type(2) > ul.em-etapes > li.em-fin:nth-of-type(4) « Commande terminée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li.carte-systeme:nth-of-type(2) > div.carte-visuel:nth-of-type(1) > figure.media.carte-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.carte-visuel:nth-of-type(1) > div.ecran-mini.ecran-erp > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « ERP · Activité »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li.carte-systeme:nth-of-type(3) > div.carte-visuel:nth-of-type(1) > figure.media.carte-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.carte-visuel:nth-of-type(1) > div.ecran-mini.ecran-applis > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Appli · Commandes »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne.em-ligne--maj:nth-of-type(3) > em « Mise à jour envoyée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li.carte-systeme:nth-of-type(4) > div.carte-visuel:nth-of-type(1) > figure.media.carte-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.carte-visuel:nth-of-type(1) > div.ecran-mini.ecran-preparation > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Préparation · N° 1042 »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.ecran-mini.ecran-preparation > div.em-corps.em-prepa:nth-of-type(2) > ul.em-etapes > li:nth-of-type(1) « Article scanné »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.ecran-mini.ecran-preparation > div.em-corps.em-prepa:nth-of-type(2) > ul.em-etapes > li:nth-of-type(2) « Commande complète »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.ecran-mini.ecran-preparation > div.em-corps.em-prepa:nth-of-type(2) > ul.em-etapes > li.em-fin:nth-of-type(3) « Colis emballé »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li.carte-systeme:nth-of-type(5) > div.carte-visuel:nth-of-type(1) > figure.media.carte-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.carte-visuel:nth-of-type(1) > div.ecran-mini.ecran-standard > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Standard · Appel entrant »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.ecran-mini.ecran-standard > div.em-corps.em-standard:nth-of-type(2) > div.em-appel:nth-of-type(1) > b « Appel entrant »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.ecran-mini.ecran-standard > div.em-corps.em-standard:nth-of-type(2) > div.em-services:nth-of-type(2) > span.em-service--actif:nth-of-type(2) « Service client »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li.carte-systeme:nth-of-type(6) > div.carte-visuel:nth-of-type(1) > figure.media.carte-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.carte-visuel:nth-of-type(1) > div.ecran-mini.ecran-crm > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « CRM · Fiche client »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.em-corps.em-crm:nth-of-type(2) > div.em-fiche > div > b « Client N° 2187 »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.em-corps.em-crm:nth-of-type(2) > div.em-fiche > div > span « Relation suivie »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.ecran-mini.ecran-crm > div.em-corps.em-crm:nth-of-type(2) > ol.em-fil > li:nth-of-type(1) « Commande passée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.ecran-mini.ecran-crm > div.em-corps.em-crm:nth-of-type(2) > ol.em-fil > li:nth-of-type(2) « Colis expédié »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.ecran-mini.ecran-crm > div.em-corps.em-crm:nth-of-type(2) > ol.em-fil > li:nth-of-type(3) « Appel au service client »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li.tour-etape.est-active:nth-of-type(1) > div.ecran-mini.ecran-site > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Boutique en ligne »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "li.tour-etape:nth-of-type(6) > div.ecran-mini.ecran-standard > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Standard · Appel entrant »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#appli > figure.media.appli-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#fin > figure.media.fin-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "li.tour-etape:nth-of-type(2) > div.ecran-mini.ecran-erp > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « ERP · Activité »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "li.tour-etape:nth-of-type(3) > div.ecran-mini.ecran-applis > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Appli · Commandes »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "li.tour-etape:nth-of-type(4) > div.ecran-mini.ecran-preparation > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Préparation · N° 1042 »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "sansJs",
+      "selecteur": "li.tour-etape:nth-of-type(5) > div.ecran-mini.ecran-applis > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Appli · Commandes »",
+      "lieux": [
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/demonstration",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.demo-suite-grille > article.demo-carte:nth-of-type(1) > figure.media.demo-carte-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/demonstration",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.demo-suite-grille > article.demo-carte:nth-of-type(2) > figure.media.demo-carte-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.par-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#etape-1 > div.chapitre-visuel:nth-of-type(1) > figure.media.chapitre-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.chapitre-visuel:nth-of-type(1) > div.ecran-mini.ecran-site > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Boutique en ligne »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#etape-2 > div.chapitre-visuel:nth-of-type(1) > figure.media.chapitre-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.chapitre-visuel:nth-of-type(1) > div.ecran-mini.ecran-erp > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « ERP · Activité »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#etape-3 > div.chapitre-visuel:nth-of-type(1) > figure.media.chapitre-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.chapitre-visuel:nth-of-type(1) > div.ecran-mini.ecran-applis > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Appli · Commandes »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#etape-4 > div.chapitre-visuel:nth-of-type(1) > figure.media.chapitre-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.chapitre-visuel:nth-of-type(1) > div.ecran-mini.ecran-preparation > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Préparation · N° 1042 »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#etape-5 > div.chapitre-visuel:nth-of-type(1) > figure.media.chapitre-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#etape-6 > div.chapitre-visuel:nth-of-type(1) > figure.media.chapitre-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.chapitre-visuel:nth-of-type(1) > div.ecran-mini.ecran-standard > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Standard · Appel entrant »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#fin > figure.media.fin-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.sys-bandeau-cadre:nth-of-type(2) > figure.media.sys-bandeau > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.sys-grille > div.sys-visuel:nth-of-type(2) > figure.media.sys-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.sys-visuel:nth-of-type(2) > div.ecran-mini.ecran-site > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Boutique en ligne »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.sys-grille > div.sys-visuel:nth-of-type(2) > div.ecran-mini.ecran-site > p.em-note « Écran illustratif · données fictives »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.sys-visuel:nth-of-type(2) > div.ecran-mini.ecran-erp > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « ERP · Activité »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.sys-grille > div.sys-visuel:nth-of-type(2) > div.ecran-mini.ecran-erp > p.em-note « Écran illustratif · données fictives »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#applis > figure.media.sys-plein-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.sys-visuel:nth-of-type(2) > div.ecran-mini.ecran-applis > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Appli · Commandes »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.sys-grille > div.sys-visuel:nth-of-type(2) > div.ecran-mini.ecran-applis > p.em-note « Écran illustratif · données fictives »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.sys-visuel:nth-of-type(2) > div.ecran-mini.ecran-preparation > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Préparation · N° 1042 »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.sys-grille > div.sys-visuel:nth-of-type(2) > div.ecran-mini.ecran-preparation > p.em-note « Écran illustratif · données fictives »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.sys-visuel:nth-of-type(2) > div.ecran-mini.ecran-standard > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Standard · Appel entrant »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.sys-grille > div.sys-visuel:nth-of-type(2) > div.ecran-mini.ecran-standard > p.em-note « Écran illustratif · données fictives »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#crm > figure.media.sys-plein-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.sys-visuel:nth-of-type(2) > div.ecran-mini.ecran-crm > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « CRM · Fiche client »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.sys-grille > div.sys-visuel:nth-of-type(2) > div.ecran-mini.ecran-crm > p.em-note « Écran illustratif · données fictives »",
+      "lieux": [
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "rechargement au milieu de la page",
+      "detail": "écran différent à la même position après rechargement (6.0 %), voir comparaisons/rechargement-parcours-*.png",
+      "etape": "parcours",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "rechargement au milieu de la page",
+      "detail": "écran différent à la même position après rechargement (6.7 %), voir comparaisons/rechargement-systemes-*.png",
+      "etape": "parcours",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "fluidité",
+      "detail": "3 % d'images de plus de 50 ms",
+      "etape": "fluidite",
+      "page": "/",
+      "taille": "1366×768",
+      "mode": "défilement à la molette, processeur ralenti 4 fois",
+      "lieux": [
+        "1366×768 défilement à la molette, processeur ralenti 4 fois"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "effet qui ne bouge pas au défilement",
+      "detail": "index-systemes : il ne bouge ni au défilement ni tout seul à cette taille (effet au survol, au clic, ou réservé à l'ordinateur ?) ; il ne compte pas comme effet de section",
+      "etape": "mouvement",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "nav.conteneur.sys-index",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    }
+  ],
+  "nonLances": [
+    {
+      "controle": "mesures:balayage",
+      "raison": "page.evaluate: TypeError: Cannot read properties of undefined (reading 'visible')",
+      "etape": "mesures"
+    },
+    {
+      "controle": "Safari (WebKit)",
+      "raison": "WebKit ne peut pas s’installer ici : vérification à faire dans Safari sur le Mac (liste dans le rapport)",
+      "etape": "safari"
+    }
+  ],
+  "oks": {
+    "vercel.json": 1,
+    ".vercelignore": 1,
+    "robots.txt": 1,
+    "numéro de version": 1,
+    "langues": 1,
+    "grille wouahou": 3,
+    "mesures": 55,
+    "films d’ouverture": 8,
+    "films de transition": 8,
+    "bords de l’écran": 5,
+    "intro accélérable et passable": 7,
+    "menu": 1,
+    "clavier": 5,
+    "liens et boutons": 5,
+    "liens profonds": 15,
+    "liens vers la page en cours": 4,
+    "changements de hauteur": 4,
+    "fluidité": 8,
+    "défilement selon l’appareil": 5,
+    "mouvement": 8,
+    "effets du plan": 13,
+    "souris immobile": 4,
+    "vitesse": 4,
+    "captures": 1
+  },
+  "infos": [
+    "Numéro de version des fichiers : ?v=1",
+    "Journal v1 : 6 étape(s) notée(s), 43 min de travail pour 115 min de budget, 5 min d’attente de l’utilisateur.",
+    "Audit standard : étapes lourdes sur /, /demonstration, /parcours, /systemes.",
+    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.",
+    "Ouverture / (1366×768) : 2584 ms depuis le premier octet",
+    "Ouverture /demonstration (1366×768) : 2450 ms depuis le premier octet",
+    "Ouverture /parcours (1366×768) : 2691 ms depuis le premier octet",
+    "Ouverture /systemes (1366×768) : 2662 ms depuis le premier octet",
+    "Ouverture / (390×844) : 2657 ms depuis le premier octet",
+    "Ouverture /demonstration (390×844) : 2468 ms depuis le premier octet",
+    "Ouverture /parcours (390×844) : 2487 ms depuis le premier octet",
+    "Ouverture /systemes (390×844) : 2522 ms depuis le premier octet",
+    "bords de l’écran /demonstration 1366×768 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Bords de l’écran : 330 images d’intro, 24 de voile et 92 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.",
+    "Aucun parcours propre au projet (_audit/parcours.mjs) : filtres, calculateurs, panier, réservation, fenêtres testés seulement par les contrôles généraux.",
+    "Tient dans l'écran / : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /demonstration : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /parcours : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /systemes : aucune section épinglée ou plein écran.",
+    "Fluidité /demonstration 1366×768 (molette) : 0 % d'images lentes sur 121, tâche la plus longue 0 ms",
+    "Fluidité /parcours 1366×768 (molette) : 0 % d'images lentes sur 249, tâche la plus longue 0 ms",
+    "Fluidité /systemes 1366×768 (molette) : 0 % d'images lentes sur 343, tâche la plus longue 0 ms",
+    "Fluidité / 390×844 (doigt) : 0 % d'images lentes sur 1412, tâche la plus longue 62 ms",
+    "Fluidité /demonstration 390×844 (doigt) : 0 % d'images lentes sur 1339, tâche la plus longue 0 ms",
+    "Fluidité /parcours 390×844 (doigt) : 0 % d'images lentes sur 1337, tâche la plus longue 0 ms",
+    "Fluidité /systemes 390×844 (doigt) : 0 % d'images lentes sur 1348, tâche la plus longue 0 ms",
+    "Vitesse / : 0.63 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /demonstration : 0.43 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /parcours : 0.47 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /systemes : 0.51 s de calcul au chargement (téléphone ralenti)."
+  ],
+  "grille": [
+    {
+      "cle": "manipuler",
+      "nom": "1. L’effet signature se manipule",
+      "statut": "absent",
+      "detail": "aucun data-grille=\"manipuler\" sur l’accueil"
+    },
+    {
+      "cle": "intro",
+      "nom": "2. L’intro devient la page",
+      "statut": "présent",
+      "detail": "objet d’ouverture sur 4 page(s), versObjet dans l’intro"
+    },
+    {
+      "cle": "voile",
+      "nom": "3. La transition reprend le motif",
+      "statut": "présent",
+      "detail": "voile en iris"
+    },
+    {
+      "cle": "fil",
+      "nom": "4. Quelque chose relie les sections et les pages",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    },
+    {
+      "cle": "typo",
+      "nom": "5. Un titre fait l’événement sur chaque page",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    },
+    {
+      "cle": "scene",
+      "nom": "6. La scène est un geste du métier",
+      "statut": "sans objet",
+      "detail": "aucune scène épinglée marquée ni galerie générique"
+    },
+    {
+      "cle": "retour",
+      "nom": "7. L’action principale a un retour physique",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    }
+  ]
+}

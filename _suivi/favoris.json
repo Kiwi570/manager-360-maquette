@@ -1,0 +1,257 @@
+{
+ "explication": "Maquettes favorites de l'utilisateur : le niveau et le style visés, sur l'accueil ET les pages intérieures. Jamais à copier (ni leur idée, ni leur mise en page) : même harmonie, même fluidité, même soin.",
+ "activite": [
+  "numérique"
+ ],
+ "metier": "logiciel ERP CRM gestion e-commerce",
+ "besoin": [],
+ "ton": [
+  "énergique"
+ ],
+ "univers": [],
+ "ambiance": [],
+ "concept": [],
+ "depot": "manager-360-maquette",
+ "favorites_dans_la_bibliotheque": 22,
+ "favorites": [
+  {
+   "rang": 1,
+   "maquette": "bvcomm-maquette",
+   "client": "fournisseur de téléphonie IP, internet d'affaires et câblage pour les entreprises au Québec, site bilingue",
+   "metier": "opérateur télécom pour entreprises",
+   "pourquoi": "Télécom pour entreprises : net et contrasté, un seul fil de cuivre rouge relie tout, faisceau de fibres WebGL, comparateur.",
+   "proche": [
+    "même activité",
+    "ambiance énergique"
+   ],
+   "lumiere": "mixte",
+   "note_maquette": 84,
+   "en_ligne": "https://bvcomm-maquette.vercel.app",
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "bvcomm-maquette/debut",
+     "note_section": 5,
+     "titre": "Un fournisseur.Une facture.Une équipe.",
+     "capture": "medias/bvcomm-maquette/debut-p1440.jpg",
+     "video": "medias/bvcomm-maquette/debut-p720.mp4",
+     "fiche": "sections/bvcomm-maquette/debut.json",
+     "en_ligne": "https://bvcomm-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "manifeste",
+     "id": "bvcomm-maquette/un-seul-fournisseur",
+     "note_section": 5,
+     "titre": "Plus personne ne se renvoie la balle.",
+     "capture": "medias/bvcomm-maquette/un-seul-fournisseur-p1440.jpg",
+     "video": "medias/bvcomm-maquette/un-seul-fournisseur-p720.mp4",
+     "fiche": "sections/bvcomm-maquette/un-seul-fournisseur.json",
+     "en_ligne": "https://bvcomm-maquette.vercel.app"
+    },
+    {
+     "page": "en/evaluation",
+     "role": "ouverture",
+     "id": "bvcomm-maquette/en-evaluation-debut",
+     "note_section": 3,
+     "titre": "Free technical assessment.",
+     "capture": "medias/bvcomm-maquette/en-evaluation-debut-p1440.jpg",
+     "video": null,
+     "fiche": "sections/bvcomm-maquette/en-evaluation-debut.json",
+     "en_ligne": "https://bvcomm-maquette.vercel.app/en/evaluation"
+    },
+    {
+     "page": "en/telephonie",
+     "role": "manifeste",
+     "id": "bvcomm-maquette/en-telephonie-voip",
+     "note_section": 3,
+     "titre": "What is VoIP?",
+     "capture": "medias/bvcomm-maquette/en-telephonie-voip-p1440.jpg",
+     "video": null,
+     "fiche": "sections/bvcomm-maquette/en-telephonie-voip.json",
+     "en_ligne": "https://bvcomm-maquette.vercel.app/en/telephonie"
+    }
+   ]
+  },
+  {
+   "rang": 2,
+   "maquette": "meteofr-maquette",
+   "client": "service de météo indépendant par commune avec application Android (prévisions, radar, vigilance)",
+   "metier": "service météo",
+   "pourquoi": "Météo : bleu ciel, données en grand, cartes et courbes.",
+   "proche": [
+    "même activité",
+    "ambiance énergique"
+   ],
+   "lumiere": "mixte",
+   "note_maquette": 83,
+   "en_ligne": "https://meteofr-maquette.vercel.app",
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "meteofr-maquette/ciel",
+     "note_section": 5,
+     "titre": "Le ciel de votre commune, en direct.",
+     "capture": "medias/meteofr-maquette/ciel-p1440.jpg",
+     "video": "medias/meteofr-maquette/ciel-p720.mp4",
+     "fiche": "sections/meteofr-maquette/ciel.json",
+     "en_ligne": "https://meteofr-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "outil-interactif",
+     "id": "meteofr-maquette/heures",
+     "note_section": 5,
+     "titre": "Les 24 prochaines heures, en accéléré",
+     "capture": "medias/meteofr-maquette/heures-p1440.jpg",
+     "video": "medias/meteofr-maquette/heures-p720.mp4",
+     "fiche": "sections/meteofr-maquette/heures.json",
+     "en_ligne": "https://meteofr-maquette.vercel.app"
+    },
+    {
+     "page": "commune",
+     "role": "ouverture",
+     "id": "meteofr-maquette/commune-debut",
+     "note_section": 5,
+     "titre": "Paris",
+     "capture": "medias/meteofr-maquette/commune-debut-p1440.jpg",
+     "video": "medias/meteofr-maquette/commune-debut-p720.mp4",
+     "fiche": "sections/meteofr-maquette/commune-debut.json",
+     "en_ligne": "https://meteofr-maquette.vercel.app/commune"
+    },
+    {
+     "page": "application",
+     "role": "offre",
+     "id": "meteofr-maquette/application-fonctions",
+     "note_section": 4,
+     "titre": "Tout ce que fait l'appli",
+     "capture": "medias/meteofr-maquette/application-fonctions-p1440.jpg",
+     "video": "medias/meteofr-maquette/application-fonctions-p720.mp4",
+     "fiche": "sections/meteofr-maquette/application-fonctions.json",
+     "en_ligne": "https://meteofr-maquette.vercel.app/application"
+    }
+   ]
+  },
+  {
+   "rang": 3,
+   "maquette": "ice-attitude-maquette",
+   "client": "association de team building survie douce, stages de survie, anniversaires et EVG en forêt, à Marly-le-Roi et partout en France",
+   "metier": "stages de survie en forêt",
+   "pourquoi": "Survie en forêt : nuit de forêt et braise orange, feu WebGL qu'on attise, journée où le soleil tourne, équipe autour du feu.",
+   "proche": [
+    "activité proche"
+   ],
+   "lumiere": "sombre",
+   "note_maquette": 87,
+   "en_ligne": "https://ice-attitude-maquette.vercel.app",
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "ice-attitude-maquette/ouverture",
+     "note_section": 5,
+     "titre": "ICE Attitude, ICE Attitude",
+     "capture": "medias/ice-attitude-maquette/ouverture-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/ouverture-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/ouverture.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "étapes",
+     "id": "ice-attitude-maquette/journee",
+     "note_section": 5,
+     "titre": "Une journée en forêt",
+     "capture": "medias/ice-attitude-maquette/journee-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/journee-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/journee.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app"
+    },
+    {
+     "page": "stage-survie",
+     "role": "ouverture",
+     "id": "ice-attitude-maquette/stage-survie-ouverture",
+     "note_section": 4,
+     "titre": "Les bases de la survie",
+     "capture": "medias/ice-attitude-maquette/stage-survie-ouverture-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/stage-survie-ouverture-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/stage-survie-ouverture.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app/stage-survie"
+    },
+    {
+     "page": "team-building",
+     "role": "manifeste",
+     "id": "ice-attitude-maquette/team-building-objectifs",
+     "note_section": 4,
+     "titre": "Ce que vos équipes y gagnent",
+     "capture": "medias/ice-attitude-maquette/team-building-objectifs-p1440.jpg",
+     "video": "medias/ice-attitude-maquette/team-building-objectifs-p720.mp4",
+     "fiche": "sections/ice-attitude-maquette/team-building-objectifs.json",
+     "en_ligne": "https://ice-attitude-maquette.vercel.app/team-building"
+    }
+   ]
+  },
+  {
+   "rang": 4,
+   "maquette": "nolanis-maquette",
+   "client": "Agence de communication visuelle à Strasbourg : print et web, espaces publicitaires, publipostage, photo et vidéo, objets publicitaires, sauvegarde en ligne, formation photo",
+   "metier": "agence de communication visuelle",
+   "pourquoi": "Agence de communication : beige, éventail de couleurs, cartes nettes, sommaire des métiers.",
+   "proche": [
+    "activité proche",
+    "ambiance énergique"
+   ],
+   "lumiere": "clair",
+   "note_maquette": 86,
+   "en_ligne": "https://nolanis-maquette.vercel.app",
+   "vues": [
+    {
+     "page": "accueil",
+     "role": "ouverture",
+     "id": "nolanis-maquette/debut",
+     "note_section": 5,
+     "titre": "Votre agence de communication visuelle à Strasbourg",
+     "capture": "medias/nolanis-maquette/debut-p1440.jpg",
+     "video": "medias/nolanis-maquette/debut-p720.mp4",
+     "fiche": "sections/nolanis-maquette/debut.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app"
+    },
+    {
+     "page": "accueil",
+     "role": "services",
+     "id": "nolanis-maquette/services",
+     "note_section": 4,
+     "titre": "La liasse des épreuves",
+     "capture": "medias/nolanis-maquette/services-p1440.jpg",
+     "video": "medias/nolanis-maquette/services-p720.mp4",
+     "fiche": "sections/nolanis-maquette/services.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app"
+    },
+    {
+     "page": "formations",
+     "role": "ouverture",
+     "id": "nolanis-maquette/formations-debut",
+     "note_section": 4,
+     "titre": "Choisir l’image juste",
+     "capture": "medias/nolanis-maquette/formations-debut-p1440.jpg",
+     "video": "medias/nolanis-maquette/formations-debut-p720.mp4",
+     "fiche": "sections/nolanis-maquette/formations-debut.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app/formations"
+    },
+    {
+     "page": "contact",
+     "role": "outil-interactif",
+     "id": "nolanis-maquette/contact-devis",
+     "note_section": 4,
+     "titre": "Votre demande, en trois étapes",
+     "capture": "medias/nolanis-maquette/contact-devis-p1440.jpg",
+     "video": "medias/nolanis-maquette/contact-devis-p720.mp4",
+     "fiche": "sections/nolanis-maquette/contact-devis.json",
+     "en_ligne": "https://nolanis-maquette.vercel.app/contact"
+    }
+   ]
+  }
+ ]
+}

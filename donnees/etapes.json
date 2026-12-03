@@ -1,0 +1,8 @@
+[
+  { "n": 1, "systeme": "site", "titre": "Le client commande", "texte": "Il trouve le produit, remplit son panier, indique la livraison et paie : commande terminée.", "image": "grok/systeme-site", "alt": "Mains tenant un téléphone au-dessus d'un bureau, un colis à côté" },
+  { "n": 2, "systeme": "erp", "titre": "La commande entre dans l'ERP", "texte": "Elle rejoint la gestion de l'entreprise et ses données, au même endroit que le reste de l'activité.", "image": "grok/systeme-erp", "alt": "Bureau au crépuscule, un grand écran vu de dos éclaire la table" },
+  { "n": 3, "systeme": "applis", "titre": "L'équipe la reçoit", "texte": "La commande arrive dans l'appli de préparation, prête à être traitée.", "image": "grok/systeme-applis", "alt": "Un préparateur, de dos, consulte son téléphone dans une allée de stock" },
+  { "n": 4, "systeme": "preparation", "titre": "On scanne, on emballe", "texte": "Chaque article est scanné, puis la commande est emballée.", "image": "grok/systeme-preparation", "alt": "Mains gantées scannant un carton sur la table d'emballage" },
+  { "n": 5, "systeme": "applis", "titre": "Le client est tenu au courant", "texte": "Les mises à jour de sa commande lui parviennent par l'application.", "image": "grok/parcours-livraison", "alt": "Un colis posé sur le paillasson, juste derrière la porte d'entrée ouverte" },
+  { "n": 6, "systeme": "standard", "titre": "Il appelle ? Tout est relié.", "texte": "Le standard dirige l'appel vers le bon service, et le CRM garde le fil de la relation.", "image": "grok/systeme-standard", "alt": "Casque micro posé près d'un téléphone de bureau aux touches éclairées" }
+]

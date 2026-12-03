@@ -1,0 +1,115 @@
+{
+  "projet": "manager-360-maquette",
+  "client": "Manager 360",
+  "siteActuel": "https://manager-360.com/",
+  "versions": [
+    {
+      "version": 1,
+      "skill": "v11.1",
+      "perimetre": [
+        "accueil",
+        "systemes",
+        "parcours",
+        "demonstration",
+        "404"
+      ],
+      "etapes": [
+        {
+          "etape": "analyse, bibliothèque et questions",
+          "budget": 20,
+          "debut": "2026-12-03T15:25:55+01:00",
+          "fin": "2026-12-03T15:31:23+01:00"
+        },
+        {
+          "etape": "plans et document Grok",
+          "budget": 10,
+          "debut": "2026-12-03T15:31:57+01:00",
+          "fin": "2026-12-03T15:35:10+01:00"
+        },
+        {
+          "etape": "construction : accueil",
+          "budget": 40,
+          "debut": "2026-12-03T15:35:15+01:00",
+          "fin": "2026-12-03T15:50:30+01:00"
+        },
+        {
+          "etape": "construction : pages d'onglet, démonstration et 404 (avant l'aperçu, pendant l'attente prévue des images)",
+          "budget": 40,
+          "debut": "2026-12-03T15:50:30+01:00",
+          "fin": "2026-12-03T15:53:30+01:00"
+        },
+        {
+          "etape": "aperçu de l'accueil en films",
+          "budget": 5,
+          "debut": "2026-12-03T15:53:30+01:00",
+          "fin": "2026-12-03T15:57:30+01:00"
+        },
+        {
+          "etape": "contrôles des pages intérieures (audit rapide)",
+          "budget": 0,
+          "debut": "2026-12-03T14:58:34.828Z",
+          "fin": "2026-12-03T15:10:58.820Z"
+        },
+        {
+          "etape": "audit standard, passe des formats, regard neuf et corrections",
+          "budget": 25,
+          "debut": "2026-12-03T15:10:58.821Z",
+          "fin": "2026-12-03T17:14:30+01:00"
+        },
+        {
+          "etape": "livraison",
+          "budget": 5,
+          "debut": "2026-12-03T17:14:30+01:00",
+          "fin": "2026-12-03T16:14:32.066Z"
+        }
+      ],
+      "attentes": [
+        {
+          "pour": "réponses aux questions (direction, pages, langue)",
+          "debut": "2026-12-03T15:31:23+01:00",
+          "fin": "2026-12-03T15:31:55+01:00"
+        },
+        {
+          "pour": "validation des plans",
+          "debut": "2026-12-03T15:35:10+01:00",
+          "fin": "2026-12-03T15:35:40+01:00"
+        },
+        {
+          "pour": "images Grok",
+          "debut": "2026-12-03T15:35:40+01:00",
+          "fin": "2026-12-03T15:38:40+01:00"
+        },
+        {
+          "pour": "réponse à l'aperçu",
+          "debut": "2026-12-03T15:57:30+01:00",
+          "fin": "2026-12-03T14:58:34.828Z"
+        }
+      ],
+      "allersRetours": 0,
+      "modules": [
+        "aucun module repris : effets écrits sur le socle (orbite, tour, composeur)"
+      ],
+      "audit": {
+        "niveau": "standard + passe des formats",
+        "echecsPremierPassage": 70,
+        "relances": 7,
+        "corrections": [
+          "tour empilé sans JavaScript",
+          "fonds en dégradé déplacés en pseudo-éléments (contraste mesuré sur photo)",
+          "mention IA en haut à gauche sous les écrans illustratifs",
+          "états de départ des ouvertures intérieures posés en CSS (flash sous le voile)",
+          "premier écran sur petits téléphones et écrans bas",
+          "deux images Grok rééchantillonnées (blocs de compression)",
+          "déclencheurs du tableau sur un cadre fixe",
+          "mode du tour sans rechargement au changement de format",
+          "intro raccourcie (2,1 s)"
+        ]
+      },
+      "effetsRetires": [
+        "index-systemes (ne bougeait qu’à l’ouverture : remplacé par l’apparition en cascade)"
+      ],
+      "grilleDispenses": {},
+      "notes": "Site actuel : une seule page de connexion en hébreu (RTL), aucune image, logo SVG en ligne. Passes : rapide ciblée (70 échecs), standard (182, surtout le tour empilé sans JavaScript), standard (10), films ciblés (0), formats --complet mesures+écran (4, puis 2, puis 0)."
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "client": "Manager 360",
+  "activite": "services-b2b",
+  "direction": "Orbite 360",
+  "date": "2026-12-03T14:34:40.958Z",
+  "images": [
+    {
+      "nom": "accueil-ouverture",
+      "fichier": "accueil-ouverture.jpg",
+      "page": "accueil",
+      "emplacement": "Ouverture de l'accueil, fond derrière l'anneau 360 (assombri) (ordinateur)",
+      "role": "ouverture",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "A vast modern fulfilment warehouse at night seen from a high mezzanine, long straight aisles of tall steel shelving with neatly stacked plain cardboard boxes receding into darkness, thin cyan and blue light strips along the aisles, the left half of the frame dark and calm, nobody in the frame. Landscape composition, aspect ratio 3:2, generous empty space on the left third of the frame for a title. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "accueil-ouverture",
+      "fichier": "accueil-ouverture-mobile.jpg",
+      "page": "accueil",
+      "emplacement": "Ouverture de l'accueil, fond derrière l'anneau 360 (assombri) (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "A vast modern fulfilment warehouse at night seen from a high mezzanine, long straight aisles of tall steel shelving with neatly stacked plain cardboard boxes receding into darkness, thin cyan and blue light strips along the aisles, the left half of the frame dark and calm, nobody in the frame. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "systeme-site",
+      "fichier": "systeme-site.jpg",
+      "page": "accueil",
+      "emplacement": "Carte « Site de vente en ligne » (accueil, systèmes, tour d'une commande)",
+      "role": "carte-service",
+      "format": "16:10",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop",
+        "écrans"
+      ],
+      "consigne": "Close-up of two hands holding a plain smartphone above a dark wooden desk at dusk, the screen turned slightly away showing only a soft blue glow, a small sealed cardboard parcel and a ceramic cup beside it, one warm desk lamp in the background. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "systeme-erp",
+      "fichier": "systeme-erp.jpg",
+      "page": "accueil",
+      "emplacement": "Carte « ERP » (accueil, systèmes, tour d'une commande)",
+      "role": "carte-service",
+      "format": "16:10",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "écrans",
+        "texte parasite"
+      ],
+      "consigne": "A tidy modern office at blue hour: an empty desk with one large monitor seen from behind and slightly from the side, its glow casting cyan light on the desk, a closed notebook and a pen, a large window with soft city lights blurred behind, nobody in the frame. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "systeme-applis",
+      "fichier": "systeme-applis.jpg",
+      "page": "accueil",
+      "emplacement": "Carte « Applications clients et préparation » (accueil, systèmes, tour d'une commande)",
+      "role": "carte-service",
+      "format": "16:10",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "écrans"
+      ],
+      "consigne": "In a stockroom aisle, a warehouse worker seen strictly from behind holds a rugged smartphone at chest height, the screen not visible, steel shelves with plain cardboard boxes on both sides, cool blue light, shallow depth of field. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "systeme-preparation",
+      "fichier": "systeme-preparation.jpg",
+      "page": "accueil",
+      "emplacement": "Carte « Préparation de commandes » (accueil, systèmes, tour d'une commande)",
+      "role": "carte-service",
+      "format": "16:10",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop"
+      ],
+      "consigne": "Close-up of gloved hands scanning a plain cardboard box with a handheld barcode scanner, a thin red laser line across the box, a packing table with a tape dispenser and folded boxes, blue ambient light, no readable label. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "systeme-standard",
+      "fichier": "systeme-standard.jpg",
+      "page": "accueil",
+      "emplacement": "Carte « Standard téléphonique VoIP » (accueil, systèmes, tour d'une commande)",
+      "role": "carte-service",
+      "format": "16:10",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "écrans"
+      ],
+      "consigne": "A customer service desk in the evening: a lightweight headset with a boom microphone resting on the desk next to a plain desk phone with softly glowing keys, a monitor glow blurred in the background, nobody in the frame. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "systeme-crm",
+      "fichier": "systeme-crm.jpg",
+      "page": "accueil",
+      "emplacement": "Carte « CRM et service client » (accueil, systèmes, tour d'une commande)",
+      "role": "carte-service",
+      "format": "16:10",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop"
+      ],
+      "consigne": "At a small shop counter in the evening, the shopkeeper seen from behind hands a neatly packed plain parcel across the counter to a customer whose face is out of frame, only the customer's hands visible, warm practical light mixing with cool blue light. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "accueil-entrepot",
+      "fichier": "accueil-entrepot.jpg",
+      "page": "accueil",
+      "emplacement": "Fond de la section « L'appli de préparation » (assombri, téléphone par-dessus)",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Low angle along a single warehouse aisle, tall steel racks filled with plain cardboard boxes on both sides, a narrow beam of cyan light on the polished concrete floor, deep navy shadows, the left half of the frame calm and dark, nobody in the frame. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "accueil-final",
+      "fichier": "accueil-final.jpg",
+      "page": "accueil",
+      "emplacement": "Fond de l'appel final « Demander une démonstration »",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "A single sealed plain cardboard parcel sitting on a steel roller conveyor at night, a cyan rim light outlining it, the rest of the warehouse dissolved in deep navy darkness, generous empty space on the left, nobody in the frame. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "systemes-ouverture",
+      "fichier": "systemes-ouverture.jpg",
+      "page": "systemes",
+      "emplacement": "Bandeau d'ouverture de la page « Les six systèmes », sous le grand titre",
+      "role": "ouverture",
+      "format": "21:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "écrans"
+      ],
+      "consigne": "Wide view of a modern open-plan space where a small office meets a stockroom: on the left desks with monitors facing away, on the right steel shelves of plain cardboard boxes, a packing table in the middle, blue-hour light through tall windows, the subject spread across the middle band of the frame, nobody in the frame. Panoramic composition, aspect ratio 21:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "parcours-ouverture",
+      "fichier": "parcours-ouverture.jpg",
+      "page": "parcours",
+      "emplacement": "Ouverture de la page « Le tour d'une commande » (ordinateur)",
+      "role": "ouverture",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "texte parasite"
+      ],
+      "consigne": "Close-up of a freshly taped plain cardboard parcel on a packing table on the right of the frame, a blank white shipping label on top, a roll of tape and a handheld scanner beside it, the parcel outlined by a cyan rim light, dark navy background, calm empty space on the left. Landscape composition, aspect ratio 3:2, generous empty space on the left third of the frame for a title. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "parcours-ouverture",
+      "fichier": "parcours-ouverture-mobile.jpg",
+      "page": "parcours",
+      "emplacement": "Ouverture de la page « Le tour d'une commande » (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "texte parasite"
+      ],
+      "consigne": "Close-up of a freshly taped plain cardboard parcel on a packing table on the right of the frame, a blank white shipping label on top, a roll of tape and a handheld scanner beside it, the parcel outlined by a cyan rim light, dark navy background, calm empty space on the left. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "parcours-livraison",
+      "fichier": "parcours-livraison.jpg",
+      "page": "parcours",
+      "emplacement": "Étape 5 du tour d'une commande : le client reçoit son colis",
+      "role": "carte-service",
+      "format": "16:10",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "mains en trop"
+      ],
+      "consigne": "Seen from inside a home's entrance, a plain cardboard parcel resting on the doormat just inside a half-open front door, a hand reaching down to pick it up, evening light, cool blue tones with a warm porch lamp outside. Aspect ratio 16:10, main subject well inside the central area with generous margins on every side, so the image can be cropped. Editorial commercial photography, calm and precise, nocturnal, quietly confident mood, palette of deep midnight navy, electric blue, cyan highlights and cool white, cool blue ambient light with crisp cyan accent lights and a few soft practical lamps, tactile corrugated cardboard, brushed steel shelving, matte black plastic and smooth concrete, set in a modern logistics hub of a small online retail company on a winter evening, shallow depth of field, subtle film grain, calm minimal composition with generous empty space, photorealistic, high detail. No screen with readable content, no chart with numbers, no handshake, no puzzle pieces, no thumbs up, nobody looking at the camera, no client logos, no fake document. Only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

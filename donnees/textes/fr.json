@@ -1,0 +1,227 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "langueAutre": "Autre langue",
+    "actionEntete": "Demander une démo",
+    "actionCourte": "Démo",
+    "connexion": "Se connecter",
+    "connexionAria": "Se connecter à Manager 360 (nouvel onglet)",
+    "dejaClient": "Déjà client ?",
+    "sommaire": "Plan du site",
+    "confort": "Informations",
+    "retourHaut": "Retour en haut",
+    "mentions": "Mentions légales : à compléter",
+    "confidentialite": "Politique de confidentialité : à compléter",
+    "maquette": "Maquette de présentation : les écrans montrés sont des illustrations, leurs données sont fictives.",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "illustratif": "Écran illustratif · données fictives",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Un seul système pour toute l'activité",
+    "piedTexte": "Site de commerce et systèmes complémentaires : site de vente, ERP, applications, préparation de commandes, standard téléphonique et CRM."
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Manager 360 : un seul système pour toute l'activité",
+      "description": "Site de vente en ligne, ERP, applications, préparation de commandes, standard téléphonique VoIP et CRM réunis dans un seul système : Manager 360.",
+      "nav": "Accueil",
+      "partageAlt": "Manager 360 : un seul système pour toute l'activité",
+      "accroche": "Un seul système pour toute l'activité"
+    },
+    "systemes": {
+      "titre": "Les six systèmes de Manager 360",
+      "description": "Site de vente, ERP, applications clients et préparation, préparation de commandes, standard VoIP, CRM : le rôle de chacun des six systèmes de Manager 360.",
+      "nav": "Les six systèmes",
+      "partageAlt": "Les six systèmes de Manager 360",
+      "accroche": "Six systèmes, un seul ensemble"
+    },
+    "parcours": {
+      "titre": "Le tour d'une commande dans Manager 360",
+      "description": "Du panier jusqu'au service client : une commande traverse les six systèmes de Manager 360, étape par étape.",
+      "nav": "Le tour d'une commande",
+      "partageAlt": "Le tour d'une commande dans Manager 360",
+      "accroche": "Du clic jusqu'au client"
+    },
+    "demonstration": {
+      "titre": "Demander une démonstration de Manager 360",
+      "description": "Choisissez les systèmes qui vous intéressent et demandez une démonstration de Manager 360, en trois étapes.",
+      "nav": "Démonstration",
+      "partageAlt": "Demander une démonstration de Manager 360",
+      "accroche": "Demander une démonstration"
+    },
+    "404": {
+      "titre": "Page introuvable : Manager 360",
+      "description": "Cette page n'existe pas.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    }
+  },
+  "accueil": {
+    "hero": {
+      "surtitre": "Site de commerce et systèmes complémentaires",
+      "titre1": "Un seul système",
+      "titre2a": "pour",
+      "titre2b": "toute l'activité.",
+      "texte": "Site de vente, ERP, applications, préparation de commandes, standard téléphonique et CRM : Manager 360 réunit les six outils de l'activité dans un même système.",
+      "action": "Demander une démonstration",
+      "second": "Voir les six systèmes",
+      "info": "6 systèmes réunis",
+      "anneau": "L'anneau Manager 360 et ses six systèmes : site de vente, ERP, applications, préparation, standard VoIP et CRM"
+    },
+    "manifeste": {
+      "surtitre": "Le principe",
+      "texte": "La commande arrive sur le site. L'ERP la connaît. L'équipe la reçoit, la scanne, l'emballe. Le client suit sa commande. Et quand il appelle, le standard l'oriente et le CRM garde le fil."
+    },
+    "systemes": {
+      "surtitre": "Les six systèmes",
+      "titre1": "Six outils,",
+      "titre2": "un seul système.",
+      "texte": "Chacun fait son métier ; ensemble, ils couvrent toute l'activité, de la vitrine au service client.",
+      "decouvrir": "Découvrir",
+      "tous": "Voir les six systèmes en détail"
+    },
+    "tour": {
+      "surtitre": "Le tour d'une commande",
+      "titre1": "Une commande,",
+      "titre2": "un tour complet.",
+      "texte": "Faites défiler : la commande fait le tour de l'anneau, et chaque étape montre le système qui prend le relais.",
+      "etape": "Étape",
+      "sur": "sur 6",
+      "lien": "Suivre le tour en détail"
+    },
+    "tableau": {
+      "surtitre": "Un seul écran",
+      "titre1": "Toute l'activité,",
+      "titre2": "sous les yeux.",
+      "texte": "Un aperçu de ce que permet un système unique : les commandes, la préparation, les appels et les clients au même endroit.",
+      "note": "Exemple illustratif : toutes les données de cet écran sont fictives."
+    },
+    "appli": {
+      "surtitre": "L'appli de préparation",
+      "titre1": "La préparation,",
+      "titre2": "dans la poche.",
+      "texte": "L'appli guide l'équipe, commande après commande.",
+      "p1": "Ouvrir la commande à préparer",
+      "p2": "Scanner chaque article",
+      "p3": "Emballer : le colis est prêt",
+      "lien": "Le système de préparation"
+    },
+    "composer": {
+      "surtitre": "À vous de choisir",
+      "titre1": "Composez",
+      "titre2": "votre système.",
+      "texte": "Cochez les systèmes qui vous intéressent : l'anneau se remplit, et la démonstration partira de votre choix.",
+      "compte": "{n} systèmes sur 6",
+      "aucun": "Aucun système choisi",
+      "action": "Demander une démo avec ce choix",
+      "legende": "Systèmes à inclure dans la démonstration"
+    },
+    "fin": {
+      "titre1": "Voyons-le",
+      "titre2": "sur votre activité.",
+      "texte": "Une démonstration de Manager 360, à partir des systèmes qui vous intéressent.",
+      "action": "Demander une démonstration"
+    }
+  },
+  "systemes": {
+    "tete": {
+      "surtitre": "Les six systèmes",
+      "titre1": "Six systèmes.",
+      "titre2": "Un seul ensemble.",
+      "texte": "Chacun a son rôle, tous vivent dans Manager 360. Choisissez un système pour le découvrir.",
+      "action": "Demander une démonstration",
+      "index": "Les six systèmes"
+    },
+    "role": "Son rôle",
+    "dansLeTour": "Dans le tour d'une commande : étape {n}",
+    "demo": "Une démo avec ce système",
+    "suite": {
+      "titre1": "Et ensemble,",
+      "titre2": "ça donne quoi ?",
+      "texte": "Suivez une commande d'un bout à l'autre : du panier jusqu'au service client.",
+      "action": "Voir le tour d'une commande"
+    }
+  },
+  "parcours": {
+    "tete": {
+      "surtitre": "Le tour d'une commande",
+      "titre1": "Du clic",
+      "titre2": "jusqu'au client.",
+      "texte": "Une commande traverse les systèmes de Manager 360. Voici son tour, étape par étape.",
+      "action": "Demander une démonstration",
+      "info": "6 étapes, de la commande au service client",
+      "ligne": "Les six étapes du tour d'une commande"
+    },
+    "etape": "Étape {n}",
+    "systeme": "Système : ",
+    "progres": "Étape {n} sur 6",
+    "fin": {
+      "titre1": "Le tour est bouclé.",
+      "titre2": "À vous de le voir.",
+      "texte": "Une démonstration de Manager 360, avec les systèmes qui comptent pour vous.",
+      "action": "Demander une démonstration",
+      "second": "Revoir les six systèmes"
+    }
+  },
+  "demo": {
+    "tete": {
+      "surtitre": "Démonstration",
+      "titre1": "Demander",
+      "titre2": "une démonstration.",
+      "texte": "Trois étapes, environ une minute. Commencez par choisir les systèmes à voir sur l'anneau.",
+      "info": "1. Vos systèmes · 2. Votre activité · 3. Vos coordonnées",
+      "action": "Commencer la demande"
+    },
+    "form": {
+      "titre": "Votre demande",
+      "deroule": "Étape {n} sur 3",
+      "e1": "Vos systèmes",
+      "e1texte": "Les systèmes cochés sur l'anneau sont repris ici ; modifiez-les si besoin.",
+      "e2": "Votre activité",
+      "activite": "Votre activité",
+      "activiteChoix": "Choisissez",
+      "a1": "Boutique en ligne",
+      "a2": "Commerce avec magasin et vente en ligne",
+      "a3": "Grossiste ou distributeur",
+      "a4": "Autre activité",
+      "equipe": "Taille de l'équipe",
+      "t1": "1 à 5 personnes",
+      "t2": "6 à 20 personnes",
+      "t3": "21 à 50 personnes",
+      "t4": "Plus de 50 personnes",
+      "e3": "Vos coordonnées",
+      "nom": "Nom et prénom",
+      "entreprise": "Entreprise",
+      "tel": "Téléphone",
+      "email": "E-mail",
+      "message": "Un mot sur votre besoin (facultatif)",
+      "suivant": "Étape suivante",
+      "precedent": "Retour",
+      "envoyer": "Envoyer la demande",
+      "donnees": "Vos données servent uniquement à organiser la démonstration. Politique de confidentialité : à compléter.",
+      "simule": "Formulaire simulé dans cette maquette : rien n'est envoyé.",
+      "erreurSysteme": "Choisissez au moins un système.",
+      "recap": "Récapitulatif",
+      "recapSystemes": "Systèmes",
+      "recapActivite": "Activité",
+      "recapEquipe": "Équipe",
+      "recapVide": "à préciser",
+      "merci": "Merci : votre demande est prête. Dans cette maquette, rien n'a été envoyé."
+    },
+    "client": {
+      "titre": "Déjà client ?",
+      "texte": "Retrouvez votre accès à Manager 360 sur la page de connexion.",
+      "action": "Se connecter"
+    }
+  },
+  "introuvable": {
+    "titre1": "Cette page a fait",
+    "titre2": "un tour de trop.",
+    "texte": "Elle n'existe pas, ou plus. Le reste du site, lui, est bien là.",
+    "retour": "Revenir à l'accueil"
+  }
+}

@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Le tour d&#39;une commande dans Manager 360</title>
+<meta name="description" content="Du panier jusqu&#39;au service client : une commande traverse les six systèmes de Manager 360, étape par étape.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://manager-360-maquette.vercel.app/parcours">
+<style>:root{--fond:#06163a;--texte:#ffffff;--voile-fond:#06163a;--ouverture-fond:#06163a;--menu-fond:#06163a}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/rubik-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/heebo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#06163a">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Manager 360">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Le tour d&#39;une commande dans Manager 360">
+<meta property="og:description" content="Du panier jusqu&#39;au service client : une commande traverse les six systèmes de Manager 360, étape par étape.">
+<meta property="og:url" content="https://manager-360-maquette.vercel.app/parcours">
+<meta property="og:image" content="https://manager-360-maquette.vercel.app/assets/partage/parcours-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Le tour d&#39;une commande dans Manager 360">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Manager 360","applicationCategory":"BusinessApplication","description":"Site de commerce et systèmes complémentaires : site de vente en ligne, ERP, applications clients et préparation, préparation de commandes, standard téléphonique VoIP, CRM et service client. Un seul système pour toute l'activité.","url":"https://manager-360.com/"}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Le tour d&#39;une commande</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-anneau" data-ouverture-objet><svg class="ouverture-svg" viewBox="0 0 120 120" aria-hidden="true"><path class="arc arc-haut" d="M25 42a40 40 0 0 1 68-16" fill="none" stroke="#1687ed" stroke-width="10" stroke-linecap="round"/><path class="arc arc-bas" d="M95 78a40 40 0 0 1-68 16" fill="none" stroke="#21c7ed" stroke-width="10" stroke-linecap="round"/><path class="pointe pointe-haut" d="m87 18 9 9-13 2" fill="none" stroke="#1687ed" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path class="pointe pointe-bas" d="m33 102-9-9 13-2" fill="none" stroke="#21c7ed" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="ouverture-degres"><span data-degres>0</span>°</span></div>
+  <p class="ouverture-nom">Manager 360</p>
+  <p class="ouverture-ligne">Un seul système pour toute l&#39;activité</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Manager 360, Accueil" data-libelle="Accueil">
+      <img src="/assets/images/logo-clair.svg" alt="" width="40" height="40"><span>Manager 360</span>
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/systemes" data-libelle="Les six systèmes">Les six systèmes</a></li><li><a href="/parcours" data-libelle="Le tour d&#39;une commande" aria-current="page">Le tour d&#39;une commande</a></li><li><a href="/demonstration" data-libelle="Démonstration">Démonstration</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="lien-connexion entete-connexion" href="https://manager-360.com/" target="_blank" rel="noopener" data-service-reel aria-label="Se connecter à Manager 360 (nouvel onglet)">Se connecter<svg class="fleche-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="bouton" href="/demonstration" data-libelle="Démonstration">Demander une démo</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/systemes" class="menu-lien" data-libelle="Les six systèmes">Les six systèmes</a></li><li style="--i:2"><a href="/parcours" class="menu-lien" data-libelle="Le tour d&#39;une commande" aria-current="page">Le tour d&#39;une commande</a></li><li style="--i:3"><a href="/demonstration" class="menu-lien" data-libelle="Démonstration">Démonstration</a></li></ul>
+  <p class="menu-actions"><a href="/demonstration" class="bouton" data-libelle="Démonstration">Demander une démo</a><a class="bouton bouton--contour" href="https://manager-360.com/" target="_blank" rel="noopener" data-service-reel aria-label="Se connecter à Manager 360 (nouvel onglet)">Se connecter<svg class="fleche-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="par-tete sombre" id="debut">
+  <figure class="media par-fond" data-grok data-iris-centre style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/parcours-ouverture-mobile-640.webp 640w, /assets/images/grok/parcours-ouverture-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/parcours-ouverture-1280.webp" srcset="/assets/images/grok/parcours-ouverture-640.webp 640w, /assets/images/grok/parcours-ouverture-1280.webp 1280w, /assets/images/grok/parcours-ouverture-1920.webp 1920w" sizes="100vw" alt="Un colis fraîchement fermé sur la table d’emballage, une étiquette vierge, un scanner à côté" width="1280" height="853" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur par-tete-contenu">
+    <p class="surtitre ouv-apparait" data-anime="gsap">Le tour d&#39;une commande</p>
+    <h1 class="ouv-titre" data-anime="gsap"><span class="ligne-masque"><span class="ouv-ligne">Du clic</span></span><span class="ligne-masque"><span class="ouv-ligne"><em>jusqu&#39;au client.</em></span></span></h1>
+    <p class="par-intro ouv-apparait" data-anime="gsap">Une commande traverse les systèmes de Manager 360. Voici son tour, étape par étape.</p>
+    <p class="par-info ouv-apparait" data-anime="gsap" data-info-cle>6 étapes, de la commande au service client</p>
+    <p class="ouv-apparait" data-anime="gsap"><a href="/demonstration" class="bouton" data-libelle="Démonstration" data-action-principale data-survol="magnetique">Demander une démonstration</a></p>
+  </div>
+  <div class="conteneur par-ligne-cadre">
+    <div class="par-ligne-rail" data-effet="ligne-commande">
+      <ol class="par-ligne" aria-label="Les six étapes du tour d&#39;une commande" data-anime="cascade">
+        <li><a href="#etape-1" data-sans-transition><span class="par-ligne-point">1</span><span class="par-ligne-nom">Site de vente</span></a></li><li><a href="#etape-2" data-sans-transition><span class="par-ligne-point">2</span><span class="par-ligne-nom">ERP</span></a></li><li><a href="#etape-3" data-sans-transition><span class="par-ligne-point">3</span><span class="par-ligne-nom">Applications</span></a></li><li><a href="#etape-4" data-sans-transition><span class="par-ligne-point">4</span><span class="par-ligne-nom">Préparation</span></a></li><li><a href="#etape-5" data-sans-transition><span class="par-ligne-point">5</span><span class="par-ligne-nom">Applications</span></a></li><li><a href="#etape-6" data-sans-transition><span class="par-ligne-point">6</span><span class="par-ligne-nom">Standard VoIP</span></a></li>
+      </ol>
+      <span class="par-ligne-colis" aria-hidden="true"></span>
+    </div>
+  </div>
+</section>
+<div class="par-corps clair" data-section>
+  <div class="conteneur par-corps-grille">
+    <aside class="par-sommaire" data-sommaire aria-label="Les six étapes du tour d&#39;une commande">
+      <div class="par-mini" data-effet="anneau-lecture" aria-hidden="true">
+        <svg viewBox="0 0 120 120"><circle class="par-mini-piste" cx="60" cy="60" r="50"/><circle class="par-mini-progres" cx="60" cy="60" r="50" pathLength="1" transform="rotate(-90 60 60)"/></svg>
+        <span class="par-mini-n"><strong data-par-n>1</strong>/6</span>
+      </div>
+      <ul><li><a href="#etape-1" data-sans-transition>1. Le client commande</a></li><li><a href="#etape-2" data-sans-transition>2. La commande entre dans l&#39;ERP</a></li><li><a href="#etape-3" data-sans-transition>3. L&#39;équipe la reçoit</a></li><li><a href="#etape-4" data-sans-transition>4. On scanne, on emballe</a></li><li><a href="#etape-5" data-sans-transition>5. Le client est tenu au courant</a></li><li><a href="#etape-6" data-sans-transition>6. Il appelle ? Tout est relié.</a></li></ul>
+    </aside>
+    <div class="par-chapitres">
+      <section class="chapitre" id="etape-1">
+        <div class="chapitre-visuel">
+          <figure class="media chapitre-photo" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/systeme-site-1600.webp" srcset="/assets/images/grok/systeme-site-640.webp 640w, /assets/images/grok/systeme-site-1168.webp 1168w, /assets/images/grok/systeme-site-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 40vw" alt="Mains tenant un téléphone au-dessus d&#39;un bureau, un colis à côté" width="1600" height="1000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+          <div class="ecran-mini ecran-site ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Boutique en ligne</span></div>
+  <div class="em-corps em-site">
+    <div class="em-recherche">Rechercher un produit</div>
+    <div class="em-produits"><span class="em-produit em-p1"><i></i><b>Ajouter</b></span><span class="em-produit em-p2"><i></i><b>Ajouter</b></span><span class="em-produit em-p3"><i></i><b>Ajouter</b></span><span class="em-produit em-p4"><i></i><b>Ajouter</b></span></div>
+    <ul class="em-etapes">
+      <li style="--d:0"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Panier</li><li style="--d:1"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Livraison</li><li style="--d:2"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Paiement</li><li class="em-fin" style="--d:3"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Commande terminée</li>
+    </ul>
+  </div></div>
+        </div>
+        <div class="chapitre-texte">
+          <p class="chapitre-num" data-anime>Étape 1</p>
+          <h2 data-anime="lignes">Le client commande</h2>
+          <p data-anime>Il trouve le produit, remplit son panier, indique la livraison et paie : commande terminée.</p>
+          <p class="chapitre-sys" data-anime>Système : <a href="/systemes#site" class="chapitre-badge" data-libelle="Les six systèmes"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h2l2.2 9.2a1 1 0 0 0 1 .8h7.6a1 1 0 0 0 1-.8L19.5 9H7.2" /><circle cx="10" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg>Site de vente en ligne</a></p>
+        </div>
+      </section><section class="chapitre chapitre--inverse" id="etape-2">
+        <div class="chapitre-visuel">
+          <figure class="media chapitre-photo" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/systeme-erp-1600.webp" srcset="/assets/images/grok/systeme-erp-640.webp 640w, /assets/images/grok/systeme-erp-1168.webp 1168w, /assets/images/grok/systeme-erp-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 40vw" alt="Bureau au crépuscule, un grand écran vu de dos éclaire la table" width="1600" height="1000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+          <div class="ecran-mini ecran-erp ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">ERP · Activité</span></div>
+  <div class="em-corps em-erp">
+    <div class="em-kpi"><span>Commandes</span><strong>128</strong></div>
+    <div class="em-kpi"><span>Clients</span><strong>342</strong></div>
+    <div class="em-barres"><span style="--h:38%;--d:0"><i></i><em>Lun</em></span><span style="--h:62%;--d:1"><i></i><em>Mar</em></span><span style="--h:48%;--d:2"><i></i><em>Mer</em></span><span style="--h:80%;--d:3"><i></i><em>Jeu</em></span><span style="--h:70%;--d:4"><i></i><em>Ven</em></span></div>
+  </div></div>
+        </div>
+        <div class="chapitre-texte">
+          <p class="chapitre-num" data-anime>Étape 2</p>
+          <h2 data-anime="lignes">La commande entre dans l&#39;ERP</h2>
+          <p data-anime>Elle rejoint la gestion de l&#39;entreprise et ses données, au même endroit que le reste de l&#39;activité.</p>
+          <p class="chapitre-sys" data-anime>Système : <a href="/systemes#erp" class="chapitre-badge" data-libelle="Les six systèmes"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg>ERP</a></p>
+        </div>
+      </section><section class="chapitre" id="etape-3">
+        <div class="chapitre-visuel">
+          <figure class="media chapitre-photo" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/systeme-applis-1600.webp" srcset="/assets/images/grok/systeme-applis-640.webp 640w, /assets/images/grok/systeme-applis-1168.webp 1168w, /assets/images/grok/systeme-applis-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 40vw" alt="Un préparateur, de dos, consulte son téléphone dans une allée de stock" width="1600" height="1000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+          <div class="ecran-mini ecran-applis ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Appli · Commandes</span></div>
+  <div class="em-corps em-applis">
+    <div class="em-ligne" style="--d:0"><b>N° 1042</b><span>3 articles</span><em>À préparer</em></div><div class="em-ligne" style="--d:1"><b>N° 1043</b><span>1 article</span><em>À préparer</em></div><div class="em-ligne em-ligne--maj" style="--d:2"><b>N° 1041</b><span>2 articles</span><em>Mise à jour envoyée</em></div>
+  </div></div>
+        </div>
+        <div class="chapitre-texte">
+          <p class="chapitre-num" data-anime>Étape 3</p>
+          <h2 data-anime="lignes">L&#39;équipe la reçoit</h2>
+          <p data-anime>La commande arrive dans l&#39;appli de préparation, prête à être traitée.</p>
+          <p class="chapitre-sys" data-anime>Système : <a href="/systemes#applis" class="chapitre-badge" data-libelle="Les six systèmes"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10.5 18h3"/><path d="M10 8h4M10 11h4"/></svg>Applications clients et préparation</a></p>
+        </div>
+      </section><section class="chapitre chapitre--inverse" id="etape-4">
+        <div class="chapitre-visuel">
+          <figure class="media chapitre-photo" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/systeme-preparation-1600.webp" srcset="/assets/images/grok/systeme-preparation-640.webp 640w, /assets/images/grok/systeme-preparation-1168.webp 1168w, /assets/images/grok/systeme-preparation-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 40vw" alt="Mains gantées scannant un carton sur la table d&#39;emballage" width="1600" height="1000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+          <div class="ecran-mini ecran-preparation ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Préparation · N° 1042</span></div>
+  <div class="em-corps em-prepa">
+    <div class="em-carton"><span class="em-code" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="em-laser" aria-hidden="true"></span></div>
+    <ul class="em-etapes">
+      <li style="--d:0"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Article scanné</li><li style="--d:1"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Commande complète</li><li class="em-fin" style="--d:2"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Colis emballé</li>
+    </ul>
+  </div></div>
+        </div>
+        <div class="chapitre-texte">
+          <p class="chapitre-num" data-anime>Étape 4</p>
+          <h2 data-anime="lignes">On scanne, on emballe</h2>
+          <p data-anime>Chaque article est scanné, puis la commande est emballée.</p>
+          <p class="chapitre-sys" data-anime>Système : <a href="/systemes#preparation" class="chapitre-badge" data-libelle="Les six systèmes"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6v12M7 6v12M10 6v12M14 6v12M16.5 6v12M20 6v12"/></svg>Préparation de commandes</a></p>
+        </div>
+      </section><section class="chapitre" id="etape-5">
+        <div class="chapitre-visuel">
+          <figure class="media chapitre-photo" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/parcours-livraison-1600.webp" srcset="/assets/images/grok/parcours-livraison-640.webp 640w, /assets/images/grok/parcours-livraison-1168.webp 1168w, /assets/images/grok/parcours-livraison-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 40vw" alt="Un colis posé sur le paillasson, juste derrière la porte d&#39;entrée ouverte" width="1600" height="1000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+          <div class="ecran-mini ecran-applis ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Appli · Commandes</span></div>
+  <div class="em-corps em-applis">
+    <div class="em-ligne" style="--d:0"><b>N° 1042</b><span>3 articles</span><em>À préparer</em></div><div class="em-ligne" style="--d:1"><b>N° 1043</b><span>1 article</span><em>À préparer</em></div><div class="em-ligne em-ligne--maj" style="--d:2"><b>N° 1041</b><span>2 articles</span><em>Mise à jour envoyée</em></div>
+  </div></div>
+        </div>
+        <div class="chapitre-texte">
+          <p class="chapitre-num" data-anime>Étape 5</p>
+          <h2 data-anime="lignes">Le client est tenu au courant</h2>
+          <p data-anime>Les mises à jour de sa commande lui parviennent par l&#39;application.</p>
+          <p class="chapitre-sys" data-anime>Système : <a href="/systemes#applis" class="chapitre-badge" data-libelle="Les six systèmes"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10.5 18h3"/><path d="M10 8h4M10 11h4"/></svg>Applications clients et préparation</a></p>
+        </div>
+      </section><section class="chapitre chapitre--inverse" id="etape-6">
+        <div class="chapitre-visuel">
+          <figure class="media chapitre-photo" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/systeme-standard-1600.webp" srcset="/assets/images/grok/systeme-standard-640.webp 640w, /assets/images/grok/systeme-standard-1168.webp 1168w, /assets/images/grok/systeme-standard-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 40vw" alt="Casque micro posé près d&#39;un téléphone de bureau aux touches éclairées" width="1600" height="1000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+          <div class="ecran-mini ecran-standard ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Standard · Appel entrant</span></div>
+  <div class="em-corps em-standard">
+    <div class="em-appel"><span class="em-onde" aria-hidden="true"></span><svg class="em-appel-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13v-1a7 7 0 0 1 14 0v1"/><rect x="3.5" y="13" width="4" height="6" rx="1.5"/><rect x="16.5" y="13" width="4" height="6" rx="1.5"/><path d="M18.5 19a3 3 0 0 1-3 2.5h-2"/></svg><b>Appel entrant</b></div>
+    <svg class="em-routes" viewBox="0 0 120 60" preserveAspectRatio="none" aria-hidden="true"><path class="em-route" d="M2 30 C 40 30, 60 12, 118 12"/><path class="em-route em-route--active" d="M2 30 C 40 30, 60 48, 118 48"/></svg>
+    <div class="em-services"><span>Ventes</span><span class="em-service--actif">Service client</span></div>
+  </div></div>
+        </div>
+        <div class="chapitre-texte">
+          <p class="chapitre-num" data-anime>Étape 6</p>
+          <h2 data-anime="lignes">Il appelle ? Tout est relié.</h2>
+          <p data-anime>Le standard dirige l&#39;appel vers le bon service, et le CRM garde le fil de la relation.</p>
+          <p class="chapitre-sys" data-anime>Système : <a href="/systemes#standard" class="chapitre-badge" data-libelle="Les six systèmes"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13v-1a7 7 0 0 1 14 0v1"/><rect x="3.5" y="13" width="4" height="6" rx="1.5"/><rect x="16.5" y="13" width="4" height="6" rx="1.5"/><path d="M18.5 19a3 3 0 0 1-3 2.5h-2"/></svg>Standard téléphonique (VoIP)</a> <a href="/systemes#crm" class="chapitre-badge" data-libelle="Les six systèmes"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg>CRM et service client</a></p>
+        </div>
+      </section>
+      <p class="note-illustratif">Écran illustratif · données fictives</p>
+    </div>
+  </div>
+</div>
+<section class="fin sombre par-fin" id="fin">
+  <figure class="media fin-fond" data-grok data-fx="zoom" data-fx-force="12" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accueil-entrepot-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/grok/accueil-entrepot-1280.webp" srcset="/assets/images/grok/accueil-entrepot-640.webp 640w, /assets/images/grok/accueil-entrepot-1280.webp 1280w, /assets/images/grok/accueil-entrepot-1920.webp 1920w, /assets/images/grok/accueil-entrepot-2560.webp 2560w" sizes="100vw" alt="Allée d’entrepôt vue d’en bas, un trait de lumière cyan au sol" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="conteneur fin-contenu">
+    <h2 class="titre-final" data-anime="lignes">Le tour est bouclé. <em>À vous de le voir.</em></h2>
+    <p data-anime>Une démonstration de Manager 360, avec les systèmes qui comptent pour vous.</p>
+    <p class="fin-actions" data-anime><a href="/demonstration" class="bouton" data-libelle="Démonstration" data-survol="magnetique">Demander une démonstration</a><a href="/systemes" class="bouton bouton--contour" data-libelle="Les six systèmes">Revoir les six systèmes</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-logo"><img src="/assets/images/logo-clair.svg" alt="" width="44" height="44"><strong>Manager 360</strong></p>
+      <p>Site de commerce et systèmes complémentaires : site de vente, ERP, applications, préparation de commandes, standard téléphonique et CRM.</p>
+    </div>
+    <nav aria-label="Plan du site">
+      <p><strong>Plan du site</strong></p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/systemes" data-libelle="Les six systèmes">Les six systèmes</a></li><li><a href="/parcours" data-libelle="Le tour d&#39;une commande" aria-current="page">Le tour d&#39;une commande</a></li><li><a href="/demonstration" data-libelle="Démonstration">Démonstration</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Informations</strong></p>
+      <ul>
+        <li><a class="lien-connexion" href="https://manager-360.com/" target="_blank" rel="noopener" data-service-reel aria-label="Se connecter à Manager 360 (nouvel onglet)">Se connecter<svg class="fleche-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+        <li class="pied-mention">Mentions légales : à compléter</li>
+        <li class="pied-mention">Politique de confidentialité : à compléter</li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Maquette de présentation : les écrans montrés sont des illustrations, leurs données sont fictives.</p><p>© Manager 360</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="https://manager-360.com/" target="_blank" rel="noopener" data-service-reel aria-label="Se connecter à Manager 360 (nouvel onglet)">Se connecter<svg class="fleche-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  <a class="bouton" href="/demonstration" data-libelle="Démonstration">Demander une démo</a>
+</div>
+</body>
+</html>

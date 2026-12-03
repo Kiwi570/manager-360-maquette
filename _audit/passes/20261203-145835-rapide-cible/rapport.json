@@ -1,0 +1,1561 @@
+{
+  "echecs": [
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/demonstration-fr.jpg",
+      "etape": "fichiers",
+      "page": "demonstration.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/accueil-fr.jpg",
+      "etape": "fichiers",
+      "page": "index.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/parcours-fr.jpg",
+      "etape": "fichiers",
+      "page": "parcours.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "image de partage",
+      "detail": "fichier introuvable : /assets/partage/systemes-fr.jpg",
+      "etape": "fichiers",
+      "page": "systemes.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : bouton principal hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/demonstration",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "div.conteneur.demo-grille > div.demo-principal > p.ouv-apparait.demo-commencer:nth-of-type(4) > a.bouton « Commencer la demande »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par div.conteneur.demo-grille > div.demo-principal > h1.ouv-titre > span.ligne-masque:nth-of-type(2) « une démonstration. »",
+      "etape": "mesures",
+      "page": "/demonstration",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "h1.ouv-titre > span.ligne-masque:nth-of-type(2) > span.ouv-ligne > em « une démonstration. »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "grok/systeme-site (4/5, faible, 38 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.chapitre-visuel:nth-of-type(1) > figure.media.chapitre-photo > picture > img « Mains tenant un téléphone au-dessus d'un bureau, u »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne.em-ligne--maj:nth-of-type(3) > span « 2 articles »",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "section#etape-3 > div.chapitre-visuel:nth-of-type(1) > figure.media.chapitre-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-applis > div.em-corps.em-applis:nth-of-type(2) > div.em-ligne.em-ligne--maj:nth-of-type(3) > span « 2 articles »",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "section#etape-5 > div.chapitre-visuel:nth-of-type(1) > figure.media.chapitre-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-site > div.em-corps.em-site:nth-of-type(2) > ul.em-etapes > li:nth-of-type(3) « Paiement »",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#etape-1 > div.chapitre-visuel:nth-of-type(1) > figure.media.chapitre-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "section#debut > div.conteneur.par-ligne-cadre:nth-of-type(2) > p.par-ligne-info « 6 étapes, de la commande au service client »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.chapitre-visuel:nth-of-type(1) > div.ecran-mini.ecran-site > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Boutique en ligne »",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "section#etape-1 > div.chapitre-visuel:nth-of-type(1) > figure.media.chapitre-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.chapitre-visuel:nth-of-type(1) > div.ecran-mini.ecran-applis > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Appli · Commandes »",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "section#etape-3 > div.chapitre-visuel:nth-of-type(1) > figure.media.chapitre-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.chapitre-visuel:nth-of-type(1) > div.ecran-mini.ecran-preparation > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Préparation · N° 1042 »",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "section#etape-4 > div.chapitre-visuel:nth-of-type(1) > figure.media.chapitre-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.chapitre-visuel:nth-of-type(1) > div.ecran-mini.ecran-applis > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Appli · Commandes »",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "section#etape-5 > div.chapitre-visuel:nth-of-type(1) > figure.media.chapitre-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.chapitre-visuel:nth-of-type(1) > div.ecran-mini.ecran-standard > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Standard · Appel entrant »",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "section#etape-6 > div.chapitre-visuel:nth-of-type(1) > figure.media.chapitre-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "section#debut > nav.conteneur.sys-index « Site de vente ERP Applications Préparation Standar »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "1.97:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.sys-tete-grille:nth-of-type(1) > div.sys-tete-texte:nth-of-type(1) > p.surtitre.ouv-apparait « Les six systèmes »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "2.01:1 sur les 10 % de la photo les moins favorables (minimum 3:1)",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.sys-tete-texte:nth-of-type(1) > h1.ouv-titre > span.ligne-masque:nth-of-type(1) > span.ouv-ligne « Six systèmes. »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "2.78:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#debut > div.conteneur.sys-tete-grille:nth-of-type(1) > div.sys-tete-cote.ouv-apparait:nth-of-type(2) > p « Chacun a son rôle, tous vivent dans Manager 360. C »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "2.43:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "ol > li:nth-of-type(1) > a > span.sys-index-num:nth-of-type(1) « 01 »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.ecran-mini.ecran-site > div.em-corps.em-site:nth-of-type(2) > ul.em-etapes > li.em-fin:nth-of-type(4) « Commande terminée »",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.sys-grille > div.sys-visuel:nth-of-type(2) > figure.media.sys-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "photo faible affichée en grand",
+      "detail": "grok/systeme-site (4/5, faible, 30 % de l'écran) : en vignette, ou une meilleure image",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.sys-visuel:nth-of-type(2) > figure.media.sys-photo > picture > img « Mains tenant un téléphone au-dessus d'un bureau, u »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "2.43:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "ol > li:nth-of-type(2) > a > span.sys-index-num:nth-of-type(1) « 02 »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "2.43:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "ol > li:nth-of-type(3) > a > span.sys-index-num:nth-of-type(1) « 03 »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "2.43:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "ol > li:nth-of-type(4) > a > span.sys-index-num:nth-of-type(1) « 04 »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "2.35:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "ol > li:nth-of-type(5) > a > span.sys-index-num:nth-of-type(1) « 05 »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste sur image",
+      "detail": "2.35:1 sur les 10 % de la photo les moins favorables (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "ol > li:nth-of-type(6) > a > span.sys-index-num:nth-of-type(1) « 06 »",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "section#debut > nav.conteneur.sys-index « 01 Site de vente 02 ERP 03 Applications 04 Prépara »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.sys-visuel:nth-of-type(2) > div.ecran-mini.ecran-site > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Boutique en ligne »",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.sys-grille > div.sys-visuel:nth-of-type(2) > figure.media.sys-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.sys-visuel:nth-of-type(2) > div.ecran-mini.ecran-preparation > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Préparation · N° 1042 »",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.sys-grille > div.sys-visuel:nth-of-type(2) > figure.media.sys-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec div.sys-visuel:nth-of-type(2) > div.ecran-mini.ecran-standard > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Standard · Appel entrant »",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "320×568",
+      "mode": "sansJs",
+      "selecteur": "div.conteneur.sys-grille > div.sys-visuel:nth-of-type(2) > figure.media.sys-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "ouverture : plus de 3 s",
+      "detail": "3515 ms depuis le premier octet",
+      "etape": "films",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "film",
+      "lieux": [
+        "1366×768 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/demonstration → /systemes",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "nav.conteneur.sys-index > ol > li « 01Site de vente »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/demonstration → /systemes",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "ol > li > a « 01Site de vente »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/demonstration → /systemes",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "nav.conteneur.sys-index > ol > li « 02ERP »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/demonstration → /systemes",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "ol > li > a « 02ERP »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/demonstration → /systemes",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "nav.conteneur.sys-index > ol > li « 03Applications »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/demonstration → /systemes",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "ol > li > a « 03Applications »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/demonstration → /systemes",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "nav.conteneur.sys-index > ol > li « 04Préparation »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/demonstration → /systemes",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "ol > li > a « 04Préparation »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/demonstration → /systemes",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "nav.conteneur.sys-index > ol > li « 05Standard VoIP »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/demonstration → /systemes",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "ol > li > a « 05Standard VoIP »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/demonstration → /systemes",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "nav.conteneur.sys-index > ol > li « 06CRM »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/demonstration → /systemes",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "ol > li > a « 06CRM »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/parcours → /systemes",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "nav.conteneur.sys-index > ol > li « 01Site de vente »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/parcours → /systemes",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "ol > li > a « 01Site de vente »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/parcours → /systemes",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "nav.conteneur.sys-index > ol > li « 02ERP »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/parcours → /systemes",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "ol > li > a « 02ERP »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/parcours → /systemes",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "nav.conteneur.sys-index > ol > li « 03Applications »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/parcours → /systemes",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "ol > li > a « 03Applications »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/parcours → /systemes",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "nav.conteneur.sys-index > ol > li « 04Préparation »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/parcours → /systemes",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "ol > li > a « 04Préparation »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/parcours → /systemes",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "nav.conteneur.sys-index > ol > li « 05Standard VoIP »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/parcours → /systemes",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "ol > li > a « 05Standard VoIP »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/parcours → /systemes",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "nav.conteneur.sys-index > ol > li « 06CRM »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/parcours → /systemes",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "ol > li > a « 06CRM »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/systemes → /parcours",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "div.conteneur.par-ligne-cadre > ol.par-ligne > li « 1Site de vente »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/systemes → /parcours",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "ol.par-ligne > li > a « 1Site de vente »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/systemes → /parcours",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "div.conteneur.par-ligne-cadre > ol.par-ligne > li « 2ERP »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/systemes → /parcours",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "ol.par-ligne > li > a « 2ERP »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/systemes → /parcours",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "div.conteneur.par-ligne-cadre > ol.par-ligne > li « 3Applications »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/systemes → /parcours",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "ol.par-ligne > li > a « 3Applications »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/systemes → /parcours",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "div.conteneur.par-ligne-cadre > ol.par-ligne > li « 4Préparation »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/systemes → /parcours",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "ol.par-ligne > li > a « 4Préparation »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/systemes → /parcours",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "div.conteneur.par-ligne-cadre > ol.par-ligne > li « 5Applications »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/systemes → /parcours",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "ol.par-ligne > li > a « 5Applications »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/systemes → /parcours",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "div.conteneur.par-ligne-cadre > ol.par-ligne > li « 6Standard VoIP »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/systemes → /parcours",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "ol.par-ligne > li > a « 6Standard VoIP »",
+      "lieux": [
+        "1366×768 film",
+        "390×844 film"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "transition : élément visible, caché puis réaffiché (flash)",
+      "detail": "",
+      "etape": "films",
+      "page": "/systemes → /parcours",
+      "taille": "1366×768",
+      "mode": "film",
+      "selecteur": "div.conteneur.par-ligne-cadre > ol.par-ligne > li.par-ligne-colis",
+      "lieux": [
+        "1366×768 film"
+      ]
+    }
+  ],
+  "aRegarder": [
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "demonstration.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : effet signature qui ne se manipule pas (point 1)",
+      "detail": "aucun élément data-grille=\"manipuler\" sur l’accueil : objet à attraper, faire tourner ou glisser (module objet-a-faire-tourner, lumiere-au-pointeur…)",
+      "etape": "grille",
+      "page": "/",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : rien ne relie les sections (point 4)",
+      "detail": "sur aucune page : élément du métier qui relie les sections et les pages (fil dans la marge, objet unique qui change, lumière qui passe, carte, folio, frise), marqué data-grille=\"fil\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : aucun titre ne fait l’événement (point 5)",
+      "detail": "sur aucune page : titre fabriqué par le métier, axe de police animé ou titre joué avec l’image (modules axes-au-defilement, titre-cousu, texte-grave-en-direct), marqué data-grille=\"typo\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : action principale sans retour physique (point 7)",
+      "detail": "ajout au panier, réservation, envoi ou filtre : quelque chose de l’objet part, se pose ou se transforme (module envol-vers-le-panier, tampon « reçu »), marqué data-grille=\"retour\"",
+      "etape": "grille",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "grille : objet d’ouverture hors du premier écran",
+      "detail": "312 × 0 px visibles : l’intro et le voile s’ouvrent depuis le centre de l’écran à cette taille",
+      "etape": "grille",
+      "page": "/demonstration",
+      "taille": "390×844",
+      "lieux": [
+        "390×844"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/demonstration",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.demo-suite-grille > article.demo-carte:nth-of-type(1) > figure.media.demo-carte-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/demonstration",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.demo-suite-grille > article.demo-carte:nth-of-type(2) > figure.media.demo-carte-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > figure.media.par-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#etape-1 > div.chapitre-visuel:nth-of-type(1) > figure.media.chapitre-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.chapitre-visuel:nth-of-type(1) > div.ecran-mini.ecran-site > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Boutique en ligne »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#etape-2 > div.chapitre-visuel:nth-of-type(1) > figure.media.chapitre-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.chapitre-visuel:nth-of-type(1) > div.ecran-mini.ecran-erp > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « ERP · Activité »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#etape-3 > div.chapitre-visuel:nth-of-type(1) > figure.media.chapitre-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.chapitre-visuel:nth-of-type(1) > div.ecran-mini.ecran-applis > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Appli · Commandes »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#etape-4 > div.chapitre-visuel:nth-of-type(1) > figure.media.chapitre-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.chapitre-visuel:nth-of-type(1) > div.ecran-mini.ecran-preparation > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Préparation · N° 1042 »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#etape-5 > div.chapitre-visuel:nth-of-type(1) > figure.media.chapitre-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#etape-6 > div.chapitre-visuel:nth-of-type(1) > figure.media.chapitre-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.chapitre-visuel:nth-of-type(1) > div.ecran-mini.ecran-standard > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Standard · Appel entrant »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#fin > figure.media.fin-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#debut > div.sys-bandeau-cadre:nth-of-type(2) > figure.media.sys-bandeau > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.sys-grille > div.sys-visuel:nth-of-type(2) > figure.media.sys-photo > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.sys-visuel:nth-of-type(2) > div.ecran-mini.ecran-site > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Boutique en ligne »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.sys-grille > div.sys-visuel:nth-of-type(2) > div.ecran-mini.ecran-site > p.em-note « Écran illustratif · données fictives »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.sys-visuel:nth-of-type(2) > div.ecran-mini.ecran-erp > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « ERP · Activité »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.sys-grille > div.sys-visuel:nth-of-type(2) > div.ecran-mini.ecran-erp > p.em-note « Écran illustratif · données fictives »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#applis > figure.media.sys-plein-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.sys-visuel:nth-of-type(2) > div.ecran-mini.ecran-applis > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Appli · Commandes »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.sys-grille > div.sys-visuel:nth-of-type(2) > div.ecran-mini.ecran-applis > p.em-note « Écran illustratif · données fictives »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.sys-visuel:nth-of-type(2) > div.ecran-mini.ecran-preparation > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Préparation · N° 1042 »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.sys-grille > div.sys-visuel:nth-of-type(2) > div.ecran-mini.ecran-preparation > p.em-note « Écran illustratif · données fictives »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.sys-visuel:nth-of-type(2) > div.ecran-mini.ecran-standard > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « Standard · Appel entrant »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.sys-grille > div.sys-visuel:nth-of-type(2) > div.ecran-mini.ecran-standard > p.em-note « Écran illustratif · données fictives »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#crm > figure.media.sys-plein-fond > figcaption.mention-ia « Illustration générée »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.sys-visuel:nth-of-type(2) > div.ecran-mini.ecran-crm > div.em-barre:nth-of-type(1) > span.em-titre:nth-of-type(2) « CRM · Fiche client »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "texte de contenu sous 13 px (ordinateur)",
+      "detail": "12.0 px : surtitres et légendes à 13 px au moins, textes de cartes à 15 px",
+      "etape": "mesures",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "div.conteneur.sys-grille > div.sys-visuel:nth-of-type(2) > div.ecran-mini.ecran-crm > p.em-note « Écran illustratif · données fictives »",
+      "lieux": [
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "retour avant : changement brusque",
+      "detail": "à 88 ms (différence 23 %) (films/retour-avant-1366.png)",
+      "etape": "films",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "mode": "retour avant",
+      "lieux": [
+        "1366×768 retour avant"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "retour arrière : changement brusque",
+      "detail": "à 77 ms (différence 31 %) (films/retour-arrière-390.png)",
+      "etape": "films",
+      "page": "/demonstration",
+      "taille": "390×844",
+      "mode": "retour arrière",
+      "lieux": [
+        "390×844 retour arrière"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "retour avant : changement brusque",
+      "detail": "à 72 ms (différence 35 %) (films/retour-avant-390.png)",
+      "etape": "films",
+      "page": "/systemes",
+      "taille": "390×844",
+      "mode": "retour avant",
+      "lieux": [
+        "390×844 retour avant"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "rechargement au milieu de la page",
+      "detail": "écran différent à la même position après rechargement (5.9 %), voir comparaisons/rechargement-parcours-*.png",
+      "etape": "parcours",
+      "page": "/parcours",
+      "taille": "1366×768",
+      "lieux": [
+        "1366×768"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "rechargement au milieu de la page",
+      "detail": "écran différent à la même position après rechargement (7.5 %), voir comparaisons/rechargement-systemes-*.png",
+      "etape": "parcours",
+      "page": "/systemes",
+      "taille": "1366×768",
+      "lieux": [
+        "1366×768"
+      ]
+    }
+  ],
+  "nonLances": [
+    {
+      "controle": "Safari (WebKit)",
+      "raison": "WebKit ne peut pas s’installer ici : vérification à faire dans Safari sur le Mac (liste dans le rapport)",
+      "etape": "safari"
+    }
+  ],
+  "oks": {
+    "vercel.json": 1,
+    ".vercelignore": 1,
+    "robots.txt": 1,
+    "numéro de version": 1,
+    "langues": 1,
+    "grille wouahou": 3,
+    "mesures": 18,
+    "films d’ouverture": 6,
+    "films de transition": 6,
+    "bords de l’écran": 3,
+    "intro accélérable et passable": 7,
+    "menu": 1,
+    "clavier": 3,
+    "liens et boutons": 3,
+    "liens profonds": 15,
+    "liens vers la page en cours": 3,
+    "changements de hauteur": 3,
+    "fluidité": 6,
+    "défilement selon l’appareil": 5,
+    "mouvement": 6,
+    "effets du plan": 13,
+    "souris immobile": 2,
+    "vitesse": 3,
+    "captures": 1
+  },
+  "infos": [
+    "Numéro de version des fichiers : ?v=1",
+    "Journal v1 : 5 étape(s) notée(s), 31 min de travail pour 115 min de budget, 5 min d’attente de l’utilisateur.",
+    "Audit rapide : étapes lourdes sur /demonstration, /parcours, /systemes.",
+    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.",
+    "Balayage des largeurs : non fait en audit rapide.",
+    "Ouverture /demonstration (1366×768) : 2594 ms depuis le premier octet",
+    "Ouverture /parcours (1366×768) : 2715 ms depuis le premier octet",
+    "Ouverture /demonstration (390×844) : 2675 ms depuis le premier octet",
+    "Ouverture /parcours (390×844) : 2733 ms depuis le premier octet",
+    "Ouverture /systemes (390×844) : 2894 ms depuis le premier octet",
+    "Bords de l’écran : 203 images d’intro, 17 de voile et 57 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.",
+    "Aucun parcours propre au projet (_audit/parcours.mjs) : filtres, calculateurs, panier, réservation, fenêtres testés seulement par les contrôles généraux.",
+    "Tient dans l'écran /demonstration : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /parcours : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /systemes : aucune section épinglée ou plein écran.",
+    "Fluidité /demonstration 1366×768 (molette) : 0 % d'images lentes sur 121, tâche la plus longue 0 ms",
+    "Fluidité /parcours 1366×768 (molette) : 0 % d'images lentes sur 231, tâche la plus longue 0 ms",
+    "Fluidité /systemes 1366×768 (molette) : 0 % d'images lentes sur 334, tâche la plus longue 0 ms",
+    "Fluidité /demonstration 390×844 (doigt) : 0 % d'images lentes sur 1339, tâche la plus longue 0 ms",
+    "Fluidité /parcours 390×844 (doigt) : 0 % d'images lentes sur 1337, tâche la plus longue 0 ms",
+    "Fluidité /systemes 390×844 (doigt) : 0 % d'images lentes sur 1342, tâche la plus longue 0 ms",
+    "Vitesse /demonstration : 0.31 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /parcours : 0.44 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /systemes : 0.44 s de calcul au chargement (téléphone ralenti)."
+  ],
+  "grille": [
+    {
+      "cle": "manipuler",
+      "nom": "1. L’effet signature se manipule",
+      "statut": "absent",
+      "detail": "aucun data-grille=\"manipuler\" sur l’accueil"
+    },
+    {
+      "cle": "intro",
+      "nom": "2. L’intro devient la page",
+      "statut": "présent",
+      "detail": "objet d’ouverture sur 4 page(s), versObjet dans l’intro"
+    },
+    {
+      "cle": "voile",
+      "nom": "3. La transition reprend le motif",
+      "statut": "présent",
+      "detail": "voile en iris"
+    },
+    {
+      "cle": "fil",
+      "nom": "4. Quelque chose relie les sections et les pages",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    },
+    {
+      "cle": "typo",
+      "nom": "5. Un titre fait l’événement sur chaque page",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    },
+    {
+      "cle": "scene",
+      "nom": "6. La scène est un geste du métier",
+      "statut": "sans objet",
+      "detail": "aucune scène épinglée marquée ni galerie générique"
+    },
+    {
+      "cle": "retour",
+      "nom": "7. L’action principale a un retour physique",
+      "statut": "absent",
+      "detail": "sur aucune page"
+    }
+  ]
+}

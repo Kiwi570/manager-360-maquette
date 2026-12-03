@@ -1,0 +1,19 @@
+{
+ "id": "20261203-154514-standard-cible-partiel",
+ "date": "2026-12-03T15:52:16.305Z",
+ "niveau": "standard",
+ "pages": "/,/systemes,/parcours",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "films",
+  "parcours",
+  "mouvement"
+ ],
+ "version": "1",
+ "echecs": 1,
+ "aRegarder": 4,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

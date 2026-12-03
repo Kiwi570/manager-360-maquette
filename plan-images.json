@@ -1,0 +1,201 @@
+[
+  {
+    "source": "recu/grok/accueil-ouverture.jpg",
+    "source_mobile": "recu/grok/accueil-ouverture-mobile.jpg",
+    "nom": "grok/accueil-ouverture",
+    "role": "ouverture",
+    "page": "accueil",
+    "emplacement": "Ouverture de l'accueil, fond derrière l'anneau 360 (assombri)",
+    "priorite": "Indispensable",
+    "mobile": "9:16",
+    "zone_texte": "gauche",
+    "alt": "Entrepôt de préparation de commandes la nuit, allées de rayonnages éclairées de bleu",
+    "consigne_scene": "A vast modern fulfilment warehouse at night seen from a high mezzanine, long straight aisles of tall steel shelving with neatly stacked plain cardboard boxes receding into darkness, thin cyan and blue light strips along the aisles, the left half of the frame dark and calm, nobody in the frame.",
+    "beaute": 5,
+    "cadrage": [
+      60,
+      50
+    ]
+  },
+  {
+    "source": "recu/grok/systeme-site.jpg",
+    "nom": "grok/systeme-site",
+    "role": "carte-service",
+    "page": "accueil",
+    "emplacement": "Carte « Site de vente en ligne » (accueil, systèmes, tour d'une commande)",
+    "priorite": "Indispensable",
+    "alt": "Mains tenant un téléphone au-dessus d'un bureau, un colis à côté",
+    "consigne_scene": "Close-up of two hands holding a plain smartphone above a dark wooden desk at dusk, the screen turned slightly away showing only a soft blue glow, a small sealed cardboard parcel and a ceramic cup beside it, one warm desk lamp in the background.",
+    "beaute": 4,
+    "largeurs": [
+      640,
+      1168,
+      1600
+    ]
+  },
+  {
+    "source": "recu/grok/systeme-erp.jpg",
+    "nom": "grok/systeme-erp",
+    "role": "carte-service",
+    "page": "accueil",
+    "emplacement": "Carte « ERP » (accueil, systèmes, tour d'une commande)",
+    "priorite": "Indispensable",
+    "alt": "Bureau au crépuscule, un grand écran vu de dos éclaire la table",
+    "consigne_scene": "A tidy modern office at blue hour: an empty desk with one large monitor seen from behind and slightly from the side, its glow casting cyan light on the desk, a closed notebook and a pen, a large window with soft city lights blurred behind, nobody in the frame.",
+    "beaute": 5,
+    "largeurs": [
+      640,
+      1168,
+      1600
+    ]
+  },
+  {
+    "source": "recu/grok/systeme-applis.jpg",
+    "nom": "grok/systeme-applis",
+    "role": "carte-service",
+    "page": "accueil",
+    "emplacement": "Carte « Applications clients et préparation » (accueil, systèmes, tour d'une commande)",
+    "priorite": "Indispensable",
+    "alt": "Un préparateur, de dos, consulte son téléphone dans une allée de stock",
+    "consigne_scene": "In a stockroom aisle, a warehouse worker seen strictly from behind holds a rugged smartphone at chest height, the screen not visible, steel shelves with plain cardboard boxes on both sides, cool blue light, shallow depth of field.",
+    "beaute": 4,
+    "largeurs": [
+      640,
+      1168,
+      1600
+    ]
+  },
+  {
+    "source": "recu/grok/systeme-preparation.jpg",
+    "nom": "grok/systeme-preparation",
+    "role": "carte-service",
+    "page": "accueil",
+    "emplacement": "Carte « Préparation de commandes » (accueil, systèmes, tour d'une commande)",
+    "priorite": "Indispensable",
+    "alt": "Mains gantées scannant un carton sur la table d'emballage",
+    "consigne_scene": "Close-up of gloved hands scanning a plain cardboard box with a handheld barcode scanner, a thin red laser line across the box, a packing table with a tape dispenser and folded boxes, blue ambient light, no readable label.",
+    "beaute": 5,
+    "largeurs": [
+      640,
+      1168,
+      1600
+    ]
+  },
+  {
+    "source": "recu/grok/systeme-standard.jpg",
+    "nom": "grok/systeme-standard",
+    "role": "carte-service",
+    "page": "accueil",
+    "emplacement": "Carte « Standard téléphonique VoIP » (accueil, systèmes, tour d'une commande)",
+    "priorite": "Indispensable",
+    "alt": "Casque micro posé près d'un téléphone de bureau aux touches éclairées",
+    "consigne_scene": "A customer service desk in the evening: a lightweight headset with a boom microphone resting on the desk next to a plain desk phone with softly glowing keys, a monitor glow blurred in the background, nobody in the frame.",
+    "beaute": 4,
+    "largeurs": [
+      640,
+      1168,
+      1600
+    ]
+  },
+  {
+    "source": "recu/grok/systeme-crm.jpg",
+    "nom": "grok/systeme-crm",
+    "role": "carte-service",
+    "page": "accueil",
+    "emplacement": "Carte « CRM et service client » (accueil, systèmes, tour d'une commande)",
+    "priorite": "Indispensable",
+    "alt": "Au comptoir, un colis passe des mains du commerçant à celles d'un client",
+    "consigne_scene": "At a small shop counter in the evening, the shopkeeper seen from behind hands a neatly packed plain parcel across the counter to a customer whose face is out of frame, only the customer's hands visible, warm practical light mixing with cool blue light.",
+    "beaute": 4,
+    "largeurs": [
+      640,
+      1168,
+      1600
+    ]
+  },
+  {
+    "source": "recu/grok/accueil-entrepot.jpg",
+    "nom": "grok/accueil-entrepot",
+    "role": "section-fond",
+    "page": "accueil",
+    "emplacement": "Fond de la section « L'appli de préparation » (assombri, téléphone par-dessus)",
+    "priorite": "Conseillée",
+    "mobile": "9:16",
+    "zone_texte": "gauche",
+    "alt": "Allée d'entrepôt vue d'en bas, un trait de lumière cyan au sol",
+    "consigne_scene": "Low angle along a single warehouse aisle, tall steel racks filled with plain cardboard boxes on both sides, a narrow beam of cyan light on the polished concrete floor, deep navy shadows, the left half of the frame calm and dark, nobody in the frame.",
+    "beaute": 5,
+    "cadrage": [
+      58,
+      50
+    ]
+  },
+  {
+    "source": "recu/grok/accueil-final.jpg",
+    "nom": "grok/accueil-final",
+    "role": "section-fond",
+    "page": "accueil",
+    "emplacement": "Fond de l'appel final « Demander une démonstration »",
+    "priorite": "Conseillée",
+    "mobile": "9:16",
+    "zone_texte": "gauche",
+    "alt": "Un colis fermé seul sur un convoyeur à rouleaux, éclairé de cyan",
+    "consigne_scene": "A single sealed plain cardboard parcel sitting on a steel roller conveyor at night, a cyan rim light outlining it, the rest of the warehouse dissolved in deep navy darkness, generous empty space on the left, nobody in the frame.",
+    "beaute": 5,
+    "cadrage": [
+      64,
+      52
+    ]
+  },
+  {
+    "source": "recu/grok/systemes-ouverture.jpg",
+    "nom": "grok/systemes-ouverture",
+    "role": "ouverture",
+    "page": "systemes",
+    "emplacement": "Bandeau d'ouverture de la page « Les six systèmes », sous le grand titre",
+    "priorite": "Indispensable",
+    "ratio": "21:9",
+    "mobile": "4:5",
+    "alt": "Espace ouvert où le bureau rejoint le stock : écrans, rayonnages et table d'emballage",
+    "consigne_scene": "Wide view of a modern open-plan space where a small office meets a stockroom: on the left desks with monitors facing away, on the right steel shelves of plain cardboard boxes, a packing table in the middle, blue-hour light through tall windows, the subject spread across the middle band of the frame, nobody in the frame.",
+    "beaute": 4,
+    "cadrage": [
+      50,
+      62
+    ]
+  },
+  {
+    "source": "recu/grok/parcours-ouverture.jpg",
+    "source_mobile": "recu/grok/parcours-ouverture-mobile.jpg",
+    "nom": "grok/parcours-ouverture",
+    "role": "ouverture",
+    "page": "parcours",
+    "emplacement": "Ouverture de la page « Le tour d'une commande »",
+    "priorite": "Indispensable",
+    "mobile": "9:16",
+    "zone_texte": "gauche",
+    "alt": "Un colis fraîchement fermé sur la table d'emballage, une étiquette vierge, un scanner à côté",
+    "consigne_scene": "Close-up of a freshly taped plain cardboard parcel on a packing table on the right of the frame, a blank white shipping label on top, a roll of tape and a handheld scanner beside it, the parcel outlined by a cyan rim light, dark navy background, calm empty space on the left.",
+    "beaute": 5,
+    "cadrage": [
+      64,
+      55
+    ]
+  },
+  {
+    "source": "recu/grok/parcours-livraison.jpg",
+    "nom": "grok/parcours-livraison",
+    "role": "carte-service",
+    "page": "parcours",
+    "emplacement": "Étape 5 du tour d'une commande : le client reçoit son colis",
+    "priorite": "Conseillée",
+    "alt": "Un colis posé sur le paillasson, juste derrière la porte d'entrée ouverte",
+    "consigne_scene": "Seen from inside a home's entrance, a plain cardboard parcel resting on the doormat just inside a half-open front door, a hand reaching down to pick it up, evening light, cool blue tones with a warm porch lamp outside.",
+    "beaute": 4,
+    "largeurs": [
+      640,
+      1168,
+      1600
+    ]
+  }
+]

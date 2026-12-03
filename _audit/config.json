@@ -1,0 +1,6 @@
+{
+  "siteActuel": "manager-360.com",
+  "pagesTypes": ["/", "/systemes", "/parcours", "/demonstration"],
+  "effets": ["orbite", "anneau-defile", "manifeste", "tour-commande", "tableau-compose", "telephone-scan", "anneau-composer", "bandeau-ouvre", "ligne-commande", "anneau-lecture", "suite-anneau", "tour-de-trop"],
+  "grille": { "dispenses": {} }
+}
