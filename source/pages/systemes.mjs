@@ -10,7 +10,7 @@ export default (c) => {
   const S = c.donnees.systemes;
   return html`
 <section class="sys-tete sombre" id="debut">
-  ${c.media({ nom: 'grok/systemes-ouverture', alt: 'Espace ouvert où le bureau rejoint le stock : écrans, rayonnages et table d’emballage', classe: 'sys-fond', priorite: true, sizes: '100vw' })}
+  ${c.media({ nom: 'grok/systemes-ouverture', alt: c.s('systemes.alts.ouverture'), classe: 'sys-fond', priorite: true, sizes: '100vw' })}
   <div class="conteneur sys-tete-grille">
     <div class="sys-tete-texte">
       <p class="surtitre ouv-apparait" data-anime="gsap" data-info-cle>${c.t('systemes.tete.surtitre')}</p>
@@ -36,7 +36,7 @@ export default (c) => {
           <span class="sys-ancre" id="${s.cle}"></span>
           <div class="sys-panneau-visuel">
             ${c.media({ nom: s.image, alt: s.alt, classe: 'sys-photo', sizes: '(max-width: 900px) 92vw, 46vw' })}
-            ${ecran(s.cle, 'grand', c.s('commun.illustratif'))}
+            ${ecran(c, s.cle, 'grand', c.s('commun.illustratif'))}
           </div>
           <div class="sys-panneau-texte">
             <p class="sys-num">${s.num}<span> / 06</span></p>

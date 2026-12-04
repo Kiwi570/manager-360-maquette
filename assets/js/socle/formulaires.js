@@ -2,10 +2,11 @@
    - Choix déjà fait selon le bouton d'où l'on vient : paramètre dans l'adresse (?sujet=visite).
    - Vérification des champs, erreurs à côté du champ, lues par les lecteurs d'écran.
    - Bouton désactivé après le premier envoi (pas de double envoi). */
-import { etat } from './etat.js?v=2';
+import { etat } from './etat.js?v=3';
 
 const textes = {
   fr: { requis: 'Ce champ est à remplir.', email: 'Adresse e-mail à vérifier (exemple : nom@domaine.fr).', tel: 'Numéro à vérifier (10 chiffres).', envoye: 'Demande simulée : rien n’a été envoyé. Sur le site final, elle partira vers le client.' },
+  he: { requis: 'יש למלא את השדה.', email: 'כדאי לבדוק את כתובת הדוא״ל (לדוגמה: name@domain.co.il).', tel: 'כדאי לבדוק את מספר הטלפון.', envoye: 'בקשה מדומה: שום דבר לא נשלח. באתר הסופי היא תגיע ללקוח.' },
   en: { requis: 'Please fill in this field.', email: 'Please check this e-mail address (e.g. name@domain.com).', tel: 'Please check this phone number.', envoye: 'Simulated request: nothing has been sent. On the final site, it will reach the client.' },
 };
 

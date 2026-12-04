@@ -4,9 +4,9 @@ Maquette de présentation d'un nouveau site pour **Manager 360** (site actuel : 
 Direction « Orbite 360 » : nuit bleue et sections claires qui alternent, l'anneau 360° du logo relie l'intro, le voile de transition et le tour d'une commande.
 
 - Adresse de la maquette : https://manager-360-maquette.vercel.app
-- Langue : français (le site actuel est en hébreu ; à la demande de l'utilisateur, la maquette est en français).
+- Langues : français (adresse principale), anglais (`/en`) et hébreu (`/he`, lu de droite à gauche). Le site actuel est en hébreu : la version hébraïque reprend ses propres mots (« מערכת אחת לכל הפעילות », « לתיאום הדגמה », « כניסה למערכת », noms des six systèmes).
 - Pages : accueil, Les six systèmes, Le tour d'une commande, Demander une démonstration, 404.
-- Version : v2 (3 décembre 2026), d'après l'audit d'expérience : voir `CHANGELOG.md`.
+- Version : v3 (4 décembre 2026) : anglais et hébreu ajoutés. Historique dans `CHANGELOG.md`.
 
 ## Fiche des informations à fournir par le client
 
@@ -40,8 +40,10 @@ Retiré ou remplacé faute d'information sur le site actuel :
 ## Notes techniques
 
 - Site statique (HTML, CSS, JavaScript), prêt pour Vercel sans étape de construction (`vercel.json` avec `cleanUrls`).
-- Pages générées depuis `donnees/` (textes dans `donnees/textes/fr.json`, systèmes dans `donnees/systemes.json`, étapes dans `donnees/etapes.json`) par `node outils/generer.mjs`. Ne jamais modifier les pages `.html` à la main.
+- Pages générées depuis `donnees/` (textes dans `donnees/textes/fr.json`, `en.json` et `he.json`, systèmes dans `donnees/systemes.json`, étapes dans `donnees/etapes.json`) par `node outils/generer.mjs`. Ne jamais modifier les pages `.html` à la main.
 - Images : `plan-images.json` puis le pipeline de la bibliothèque des maquettes (`produire.mjs`).
 - Le lien « Se connecter » mène à la vraie page de connexion (https://manager-360.com/), dans un nouvel onglet. Il porte `data-service-reel` : l'audit du projet l'accepte comme service prévu, et non comme lien vers l'ancien site.
+- Langues : le choix (en-tête, menu, pied de page) est mémorisé ; une visite suivante arrive directement dans la langue choisie. Pages en `en/` et `he/` ; la page 404 reste en français (Vercel la sert pour toute adresse inconnue) avec un lien vers l'accueil anglais et hébreu. Hébreu : `dir="rtl"`, polices Rubik et Heebo en version hébraïque, propriétés CSS logiques et quelques retournements dans `assets/css/site.css` (fin du fichier).
+- Traductions anglaise et hébraïque : à faire relire par le client avant la mise en ligne définitive (en particulier les textes hébreux qui ne viennent pas du site actuel).
 - Audit : `node _audit/audit.mjs` (rapport dans `_audit/rapport/rapport.md`).
 - Interactions v2 : orbite de l'accueil (pastilles cliquables, rotation au glisser), console des systèmes (onglets, adresse `#site`, `#erp`… à jour), tour d'une commande lancé par un bouton, statuts du tableau de bord qui avancent au clic, anneau à composer (accueil et étape 1 de la démonstration), colis et tampon à l'envoi du formulaire.

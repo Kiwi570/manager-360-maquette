@@ -1,26 +1,218 @@
 [
-  { "cle": "site", "num": "01", "nom": "Site de vente en ligne", "court": "Site de vente", "sous": "Vitrine, recherche, panier, livraison, paiement",
-    "texte": "Les produits et leur recherche, le panier, puis la livraison et le paiement, jusqu'à la commande terminée.",
-    "long": "C'est là que tout commence : le visiteur cherche un produit, l'ajoute au panier, indique ses détails de livraison et paie. La commande est alors terminée pour lui, et elle commence pour vous.",
-    "image": "grok/systeme-site", "alt": "Mains tenant un téléphone au-dessus d'un bureau, un colis à côté", "etape": 1 },
-  { "cle": "erp", "num": "02", "nom": "ERP", "court": "ERP", "sous": "Gestion de l'entreprise et des données",
-    "texte": "Le cœur du système : l'entreprise et ses données, gérées au même endroit.",
-    "long": "L'ERP tient la gestion de l'entreprise et de ses données. Les commandes du site y arrivent, et les autres systèmes s'y appuient.",
-    "image": "grok/systeme-erp", "alt": "Bureau au crépuscule, un grand écran vu de dos éclaire la table", "etape": 2 },
-  { "cle": "applis", "num": "03", "nom": "Applications clients et préparation", "court": "Applications", "sous": "Commandes et mises à jour",
-    "texte": "Des applications pour les clients et pour l'équipe de préparation : les commandes et leurs mises à jour.",
-    "long": "Deux usages, une même source : côté équipe, l'appli reçoit les commandes à préparer ; côté clients, elle porte les commandes et leurs mises à jour.",
-    "image": "grok/systeme-applis", "alt": "Un préparateur, de dos, consulte son téléphone dans une allée de stock", "etape": 3 },
-  { "cle": "preparation", "num": "04", "nom": "Préparation de commandes", "court": "Préparation", "sous": "Scan et emballage",
-    "texte": "La commande se prépare article par article : on scanne, puis on emballe.",
-    "long": "Le système de préparation suit la commande jusqu'au colis : chaque article est scanné, puis la commande est emballée.",
-    "image": "grok/systeme-preparation", "alt": "Mains gantées scannant un carton sur la table d'emballage", "etape": 4 },
-  { "cle": "standard", "num": "05", "nom": "Standard téléphonique (VoIP)", "court": "Standard VoIP", "sous": "Service et routage des appels",
-    "texte": "Les appels sont dirigés vers le bon service : un standard pensé pour le service client.",
-    "long": "Le standard téléphonique passe par Internet (VoIP). Il assure le service et le routage : chaque appel est dirigé vers le bon interlocuteur.",
-    "image": "grok/systeme-standard", "alt": "Casque micro posé près d'un téléphone de bureau aux touches éclairées", "etape": 6 },
-  { "cle": "crm", "num": "06", "nom": "CRM et service client", "court": "CRM", "sous": "Une relation continue avec chaque client",
-    "texte": "La relation avec chaque client continue, d'un échange à l'autre.",
-    "long": "Le CRM est le fil de la relation : il garde le lien avec chaque client, de manière continue, et soutient le service client.",
-    "image": "grok/systeme-crm", "alt": "Au comptoir, un colis passe des mains du commerçant à celles d'un client", "etape": 6 }
+  {
+    "cle": "site",
+    "num": "01",
+    "nom": {
+      "fr": "Site de vente en ligne",
+      "en": "Online store",
+      "he": "אתר סחר"
+    },
+    "court": {
+      "fr": "Site de vente",
+      "en": "Online store",
+      "he": "אתר סחר"
+    },
+    "sous": {
+      "fr": "Vitrine, recherche, panier, livraison, paiement",
+      "en": "Storefront, search, cart, delivery, payment",
+      "he": "חלון ראווה, חיפוש, סל, משלוח, תשלום"
+    },
+    "texte": {
+      "fr": "Les produits et leur recherche, le panier, puis la livraison et le paiement, jusqu'à la commande terminée.",
+      "en": "Products and product search, the cart, then delivery and payment, all the way to a completed order.",
+      "he": "המוצרים והחיפוש בהם, סל הקניות, ואחר כך המשלוח והתשלום, עד להזמנה שהושלמה."
+    },
+    "long": {
+      "fr": "C'est là que tout commence : le visiteur cherche un produit, l'ajoute au panier, indique ses détails de livraison et paie. La commande est alors terminée pour lui, et elle commence pour vous.",
+      "en": "This is where it all starts: the visitor searches for a product, adds it to the cart, enters delivery details and pays. For them, the order is complete; for you, it is just beginning.",
+      "he": "כאן הכול מתחיל: המבקר מחפש מוצר, מוסיף אותו לסל הקניות, ממלא פרטי משלוח ומשלם. מבחינתו ההזמנה הושלמה, ומבחינתכם היא רק מתחילה."
+    },
+    "image": "grok/systeme-site",
+    "alt": {
+      "fr": "Mains tenant un téléphone au-dessus d'un bureau, un colis à côté",
+      "en": "Hands holding a phone above a desk, a parcel beside it",
+      "he": "ידיים מחזיקות טלפון מעל שולחן עבודה, חבילה לצידו"
+    },
+    "etape": 1
+  },
+  {
+    "cle": "erp",
+    "num": "02",
+    "nom": {
+      "fr": "ERP",
+      "en": "ERP",
+      "he": "מערכת ERP"
+    },
+    "court": {
+      "fr": "ERP",
+      "en": "ERP",
+      "he": "ERP"
+    },
+    "sous": {
+      "fr": "Gestion de l'entreprise et des données",
+      "en": "Business and data management",
+      "he": "ניהול עסק ונתונים"
+    },
+    "texte": {
+      "fr": "Le cœur du système : l'entreprise et ses données, gérées au même endroit.",
+      "en": "The heart of the system: the business and its data, managed in one place.",
+      "he": "לב המערכת: העסק והנתונים שלו, מנוהלים במקום אחד."
+    },
+    "long": {
+      "fr": "L'ERP tient la gestion de l'entreprise et de ses données. Les commandes du site y arrivent, et les autres systèmes s'y appuient.",
+      "en": "The ERP runs the management of the business and its data. Orders from the store arrive there, and the other systems rely on it.",
+      "he": "ה־ERP מנהל את העסק ואת הנתונים שלו. ההזמנות מהאתר מגיעות אליו, ושאר המערכות נשענות עליו."
+    },
+    "image": "grok/systeme-erp",
+    "alt": {
+      "fr": "Bureau au crépuscule, un grand écran vu de dos éclaire la table",
+      "en": "An office at dusk, a large screen seen from behind lights up the desk",
+      "he": "משרד בשעת דמדומים, מסך גדול שנראה מאחור מאיר את השולחן"
+    },
+    "etape": 2
+  },
+  {
+    "cle": "applis",
+    "num": "03",
+    "nom": {
+      "fr": "Applications clients et préparation",
+      "en": "Customer and picking apps",
+      "he": "אפליקציות לקוחות וליקוט"
+    },
+    "court": {
+      "fr": "Applications",
+      "en": "Apps",
+      "he": "אפליקציה"
+    },
+    "sous": {
+      "fr": "Commandes et mises à jour",
+      "en": "Orders and updates",
+      "he": "הזמנות ועדכונים"
+    },
+    "texte": {
+      "fr": "Des applications pour les clients et pour l'équipe de préparation : les commandes et leurs mises à jour.",
+      "en": "Apps for customers and for the picking team: orders and their updates.",
+      "he": "אפליקציות ללקוחות ולצוות הליקוט: ההזמנות והעדכונים עליהן."
+    },
+    "long": {
+      "fr": "Deux usages, une même source : côté équipe, l'appli reçoit les commandes à préparer ; côté clients, elle porte les commandes et leurs mises à jour.",
+      "en": "Two uses, one source: for the team, the app receives the orders to pick; for customers, it holds their orders and the updates on them.",
+      "he": "שני שימושים, מקור אחד: אצל הצוות, האפליקציה מקבלת את ההזמנות לליקוט; אצל הלקוחות, היא מציגה את ההזמנות ואת העדכונים עליהן."
+    },
+    "image": "grok/systeme-applis",
+    "alt": {
+      "fr": "Un préparateur, de dos, consulte son téléphone dans une allée de stock",
+      "en": "A picker, seen from behind, checks his phone in a stock aisle",
+      "he": "מלקט, מגבו, בודק את הטלפון שלו במעבר של המלאי"
+    },
+    "etape": 3
+  },
+  {
+    "cle": "preparation",
+    "num": "04",
+    "nom": {
+      "fr": "Préparation de commandes",
+      "en": "Order picking",
+      "he": "מערכת ליקוט הזמנות"
+    },
+    "court": {
+      "fr": "Préparation",
+      "en": "Picking",
+      "he": "ליקוט"
+    },
+    "sous": {
+      "fr": "Scan et emballage",
+      "en": "Scanning and packing",
+      "he": "סריקה ואריזה"
+    },
+    "texte": {
+      "fr": "La commande se prépare article par article : on scanne, puis on emballe.",
+      "en": "The order is picked item by item: scan, then pack.",
+      "he": "ההזמנה נאספת פריט אחר פריט: סורקים, ואז אורזים."
+    },
+    "long": {
+      "fr": "Le système de préparation suit la commande jusqu'au colis : chaque article est scanné, puis la commande est emballée.",
+      "en": "The picking system follows the order all the way to the parcel: each item is scanned, then the order is packed.",
+      "he": "מערכת הליקוט מלווה את ההזמנה עד לחבילה: כל פריט נסרק, ואז ההזמנה נארזת."
+    },
+    "image": "grok/systeme-preparation",
+    "alt": {
+      "fr": "Mains gantées scannant un carton sur la table d'emballage",
+      "en": "Gloved hands scanning a box on the packing table",
+      "he": "ידיים בכפפות סורקות קרטון על שולחן האריזה"
+    },
+    "etape": 4
+  },
+  {
+    "cle": "standard",
+    "num": "05",
+    "nom": {
+      "fr": "Standard téléphonique (VoIP)",
+      "en": "Phone system (VoIP)",
+      "he": "מרכזיה טלפונית (VoIP)"
+    },
+    "court": {
+      "fr": "Standard VoIP",
+      "en": "Phone system",
+      "he": "מרכזיה"
+    },
+    "sous": {
+      "fr": "Service et routage des appels",
+      "en": "Call service and routing",
+      "he": "שירות וניתוב"
+    },
+    "texte": {
+      "fr": "Les appels sont dirigés vers le bon service : un standard pensé pour le service client.",
+      "en": "Calls reach the right department: a phone system designed for customer service.",
+      "he": "השיחות מגיעות למחלקה הנכונה: מרכזיה שנבנתה לשירות לקוחות."
+    },
+    "long": {
+      "fr": "Le standard téléphonique passe par Internet (VoIP). Il assure le service et le routage : chaque appel est dirigé vers le bon interlocuteur.",
+      "en": "The phone system runs over the internet (VoIP). It handles service and routing: each call reaches the right person.",
+      "he": "המרכזיה הטלפונית פועלת דרך האינטרנט (VoIP). היא אחראית על השירות ועל הניתוב: כל שיחה מגיעה לגורם הנכון."
+    },
+    "image": "grok/systeme-standard",
+    "alt": {
+      "fr": "Casque micro posé près d'un téléphone de bureau aux touches éclairées",
+      "en": "A headset resting next to a desk phone with lit-up keys",
+      "he": "אוזניות עם מיקרופון מונחות ליד טלפון שולחני עם מקשים מוארים"
+    },
+    "etape": 6
+  },
+  {
+    "cle": "crm",
+    "num": "06",
+    "nom": {
+      "fr": "CRM et service client",
+      "en": "CRM and customer service",
+      "he": "CRM / שירות לקוחות"
+    },
+    "court": {
+      "fr": "CRM",
+      "en": "CRM",
+      "he": "CRM"
+    },
+    "sous": {
+      "fr": "Une relation continue avec chaque client",
+      "en": "An ongoing relationship with every customer",
+      "he": "קשר רציף עם לקוחות"
+    },
+    "texte": {
+      "fr": "La relation avec chaque client continue, d'un échange à l'autre.",
+      "en": "The relationship with each customer carries on, from one conversation to the next.",
+      "he": "הקשר עם כל לקוח נמשך, משיחה לשיחה."
+    },
+    "long": {
+      "fr": "Le CRM est le fil de la relation : il garde le lien avec chaque client, de manière continue, et soutient le service client.",
+      "en": "The CRM is the thread of the relationship: it keeps the connection with every customer going and supports customer service.",
+      "he": "ה־CRM הוא החוט המקשר: הוא שומר על קשר רציף עם כל לקוח ותומך בשירות הלקוחות."
+    },
+    "image": "grok/systeme-crm",
+    "alt": {
+      "fr": "Au comptoir, un colis passe des mains du commerçant à celles d'un client",
+      "en": "At the counter, a parcel passes from the shopkeeper's hands to a customer's",
+      "he": "ליד הדלפק, חבילה עוברת מידי בעל העסק לידי לקוח"
+    },
+    "etape": 6
+  }
 ]

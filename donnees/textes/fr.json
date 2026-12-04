@@ -22,7 +22,19 @@
     "lecture": "Lecture",
     "introLigne": "Un seul système pour toute l'activité",
     "piedTexte": "Site de commerce et systèmes complémentaires : site de vente, ERP, applications, préparation de commandes, standard téléphonique et CRM.",
-    "piedSystemes": "Les six systèmes"
+    "piedSystemes": "Les six systèmes",
+    "numero": "N° {n}",
+    "langue": "Langue",
+    "langues": {
+      "fr": "Français",
+      "en": "English",
+      "he": "עברית"
+    },
+    "languesCourt": {
+      "fr": "FR",
+      "en": "EN",
+      "he": "עב"
+    }
   },
   "pages": {
     "404": {
@@ -111,7 +123,17 @@
       "recentes": "Commandes récentes",
       "avancer": "Faire avancer la commande N° {n}, statut :",
       "aide": "Cliquez un statut : la commande avance et les chiffres suivent.",
-      "note": "Exemple illustratif : toutes les données de cet écran sont fictives."
+      "note": "Exemple illustratif : toutes les données de cet écran sont fictives.",
+      "recherche": "Rechercher une commande, un client…",
+      "k1": "Commandes du jour",
+      "k2": "À préparer",
+      "k3": "Colis prêts",
+      "k4": "Appels du jour",
+      "semaine": "Commandes de la semaine",
+      "s0": "Payée",
+      "s1": "En préparation",
+      "s2": "Emballée",
+      "s3": "Expédiée"
     },
     "composer": {
       "surtitre": "À vous de choisir",
@@ -119,11 +141,16 @@
       "compte": "{n} systèmes sur 6",
       "aucun": "Aucun système choisi",
       "action": "Demander une démo avec ce choix",
-      "aide": "Touchez une icône pour retirer ou ajouter un système."
+      "aide": "Touchez une icône pour retirer ou ajouter un système.",
+      "compteUn": "1 système sur 6"
     },
     "fin": {
       "titre1": "Voyons-le",
       "titre2": "sur votre activité."
+    },
+    "alts": {
+      "hero": "Entrepôt de préparation de commandes la nuit, allées de rayonnages éclairées de bleu",
+      "fin": "Un colis fermé seul sur un convoyeur à rouleaux, éclairé de cyan"
     }
   },
   "systemes": {
@@ -144,7 +171,10 @@
       "texte": "Suivez une commande d'un bout à l'autre : du panier jusqu'au service client.",
       "action": "Voir le tour d'une commande"
     },
-    "suivant": "Système suivant"
+    "suivant": "Système suivant",
+    "alts": {
+      "ouverture": "Espace ouvert où le bureau rejoint le stock : écrans, rayonnages et table d’emballage"
+    }
   },
   "parcours": {
     "tete": {
@@ -167,6 +197,10 @@
       "texte": "Une démonstration de Manager 360, avec les systèmes qui comptent pour vous.",
       "action": "Demander une démonstration",
       "second": "Revoir les six systèmes"
+    },
+    "alts": {
+      "ouverture": "Un colis fraîchement fermé sur la table d’emballage, une étiquette vierge, un scanner à côté",
+      "fin": "Allée d’entrepôt vue d’en bas, un trait de lumière cyan au sol"
     }
   },
   "demo": {
@@ -213,18 +247,76 @@
       "recapEquipe": "Équipe",
       "recapVide": "à préciser",
       "merci": "Merci : votre demande est prête. Dans cette maquette, rien n'a été envoyé.",
-      "tampon": "Demande prête"
+      "tampon": "Demande prête",
+      "erreurRequis": "Ce champ est à remplir.",
+      "erreurEmail": "Adresse e-mail à vérifier (exemple : nom@domaine.fr)."
     },
     "client": {
       "titre": "Déjà client ?",
       "texte": "Retrouvez votre accès à Manager 360 sur la page de connexion.",
       "action": "Se connecter"
+    },
+    "alts": {
+      "photo": "Deux personnes, de dos, devant un grand écran dans une petite salle de réunion le soir"
     }
   },
   "introuvable": {
     "titre1": "Cette page a fait",
     "titre2": "un tour de trop.",
     "texte": "Elle n'existe pas, ou plus. Le reste du site, lui, est bien là.",
-    "retour": "Revenir à l'accueil"
+    "retour": "Revenir à l'accueil",
+    "langues": {
+      "en": "Home page in English",
+      "he": "לדף הבית בעברית"
+    }
+  },
+  "ecrans": {
+    "site": {
+      "barre": "Boutique en ligne",
+      "recherche": "Rechercher un produit",
+      "ajouter": "Ajouter",
+      "panier": "Panier",
+      "livraison": "Livraison",
+      "paiement": "Paiement",
+      "terminee": "Commande terminée"
+    },
+    "erp": {
+      "barre": "ERP · Activité",
+      "commandes": "Commandes",
+      "clients": "Clients",
+      "j1": "Lun",
+      "j2": "Mar",
+      "j3": "Mer",
+      "j4": "Jeu",
+      "j5": "Ven"
+    },
+    "applis": {
+      "barre": "Appli · Commandes",
+      "a3": "3 articles",
+      "a1": "1 article",
+      "a2": "2 articles",
+      "aPreparer": "À préparer",
+      "maj": "Mise à jour envoyée"
+    },
+    "preparation": {
+      "barre": "Préparation · N° 1042",
+      "scanne": "Article scanné",
+      "complete": "Commande complète",
+      "emballe": "Colis emballé"
+    },
+    "standard": {
+      "barre": "Standard · Appel entrant",
+      "appel": "Appel entrant",
+      "ventes": "Ventes",
+      "service": "Service client"
+    },
+    "crm": {
+      "barre": "CRM · Fiche client",
+      "client": "Client N° 2187",
+      "relation": "Relation suivie",
+      "commande": "Commande passée",
+      "expedie": "Colis expédié",
+      "appel": "Appel au service client"
+    }
   }
 }

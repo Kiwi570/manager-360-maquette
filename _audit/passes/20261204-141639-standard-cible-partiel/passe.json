@@ -1,0 +1,17 @@
+{
+ "id": "20261204-141639-standard-cible-partiel",
+ "date": "2026-12-04T14:28:18.839Z",
+ "niveau": "standard",
+ "pages": "/,/demonstration,/en,/en/demonstration,/en/parcours,/en/systemes,/he,/he/demonstration,/he/parcours,/he/systemes,/parcours,/systemes",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "parcours"
+ ],
+ "version": "3",
+ "echecs": 0,
+ "aRegarder": 7,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

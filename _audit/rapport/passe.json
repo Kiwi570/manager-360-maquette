@@ -1,13 +1,16 @@
 {
- "id": "20261203-180446-standard",
- "date": "2026-12-03T18:18:24.254Z",
- "niveau": "standard",
+ "id": "20261204-142825-complet-partiel",
+ "date": "2026-12-04T14:40:28.127Z",
+ "niveau": "complet",
  "pages": "toutes",
- "etapes": "toutes",
- "version": "2",
+ "etapes": [
+  "mesures",
+  "ecran"
+ ],
+ "version": "3",
  "echecs": 0,
- "aRegarder": 7,
- "nonLances": 1,
+ "aRegarder": 0,
+ "nonLances": 0,
  "manquants": 0,
  "statut": "complet"
 }

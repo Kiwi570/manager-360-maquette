@@ -3,6 +3,15 @@
   "@type": "SoftwareApplication",
   "name": "Manager 360",
   "applicationCategory": "BusinessApplication",
-  "description": "Site de commerce et systèmes complémentaires : site de vente en ligne, ERP, applications clients et préparation, préparation de commandes, standard téléphonique VoIP, CRM et service client. Un seul système pour toute l'activité.",
-  "url": "https://manager-360.com/"
+  "description": {
+    "fr": "Site de commerce et systèmes complémentaires : site de vente en ligne, ERP, applications clients et préparation, préparation de commandes, standard téléphonique VoIP, CRM et service client. Un seul système pour toute l'activité.",
+    "en": "Commerce site and complementary systems: online store, ERP, customer and picking apps, order picking, VoIP phone system, CRM and customer service. One system for the whole business.",
+    "he": "אתר סחר ומערכות משלימות: אתר מכירות, ERP, אפליקציות לקוחות וליקוט, ליקוט הזמנות, מרכזיה טלפונית VoIP, CRM ושירות לקוחות. מערכת אחת לכל הפעילות."
+  },
+  "url": "https://manager-360.com/",
+  "inLanguage": {
+    "fr": "fr",
+    "en": "en",
+    "he": "he"
+  }
 }

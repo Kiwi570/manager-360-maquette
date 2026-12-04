@@ -19,7 +19,7 @@ export default (c) => {
       <p class="demo-info ouv-apparait" data-anime="gsap" data-info-cle>${c.t('demo.tete.info')}</p>
       <p class="ouv-apparait demo-commencer" data-anime="gsap"><a class="bouton" href="#demande" data-sans-transition data-action-principale>${c.t('demo.tete.action')}</a></p>
 
-      <form class="demande" id="demande" data-formulaire data-etapes data-anime aria-labelledby="demande-titre">
+      <form data-msg-requis="${c.s('demo.form.erreurRequis')}" data-msg-email="${c.s('demo.form.erreurEmail')}" class="demande" id="demande" data-formulaire data-etapes data-anime aria-labelledby="demande-titre">
         <div class="demande-tete">
           <h2 id="demande-titre">${f('titre')}</h2>
           <p class="demande-deroule" aria-live="polite" data-deroule data-gabarit="${c.s('demo.form.deroule')}">${c.t('demo.form.deroule', { n: 1 })}</p>
@@ -77,7 +77,7 @@ export default (c) => {
 
     <aside class="demo-cote" aria-label="${c.s('demo.form.recap')}">
       <div class="demo-cote-collant">
-        ${c.media({ nom: 'grok/demo-rencontre', alt: 'Deux personnes, de dos, devant un grand écran dans une petite salle de réunion le soir', classe: 'demo-photo', priorite: true, sizes: '(max-width: 1000px) 92vw, 36vw', attrs: 'data-iris-centre' })}
+        ${c.media({ nom: 'grok/demo-rencontre', alt: c.s('demo.alts.photo'), classe: 'demo-photo', priorite: true, sizes: '(max-width: 1000px) 92vw, 36vw', attrs: 'data-iris-centre' })}
         <div class="recap" data-recap>
           <h2>${f('recap')}</h2>
           <dl>
@@ -97,7 +97,7 @@ export default (c) => {
 
 <section class="demo-suite clair" id="avant">
   <div class="conteneur demo-suite-grille" data-anime="cascade">
-    ${[['systemes', 'grok/systemes-ouverture', 'Espace ouvert où le bureau rejoint le stock : écrans, rayonnages et table d’emballage'], ['parcours', 'grok/parcours-ouverture', 'Un colis fraîchement fermé sur la table d’emballage, une étiquette vierge, un scanner à côté']].map(([p, img, alt]) => html`<article class="demo-carte">
+    ${[['systemes', 'grok/systemes-ouverture', c.s('systemes.alts.ouverture')], ['parcours', 'grok/parcours-ouverture', c.s('parcours.alts.ouverture')]].map(([p, img, alt]) => html`<article class="demo-carte">
       ${c.media({ nom: img, alt, classe: 'demo-carte-photo', sizes: '(max-width: 760px) 92vw, 45vw', attrs: 'data-fx="zoom" data-fx-force="10"' })}
       <div><h2>${c.t('pages.' + p + '.accroche')}</h2>${c.lien(p, { classe: 'lien-fleche' })}</div>
     </article>`)}

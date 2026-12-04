@@ -8,6 +8,14 @@ const connexion = (c, classe = 'lien-connexion', texte) => html`<a class="${clas
 /* Anneau du logo en SVG en ligne (intro, en-tête) : deux arcs et leurs pointes, comme le logo d'origine. */
 export const anneauLogo = (classe = '', texte = true) => brut(`<svg class="${classe}" viewBox="0 0 120 120" aria-hidden="true"><path class="arc arc-haut" d="M25 42a40 40 0 0 1 68-16" fill="none" stroke="#1687ed" stroke-width="10" stroke-linecap="round"/><path class="arc arc-bas" d="M95 78a40 40 0 0 1-68 16" fill="none" stroke="#21c7ed" stroke-width="10" stroke-linecap="round"/><path class="pointe pointe-haut" d="m87 18 9 9-13 2" fill="none" stroke="#1687ed" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path class="pointe pointe-bas" d="m33 102-9-9 13-2" fill="none" stroke="#21c7ed" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>${texte ? '<text x="60" y="69" text-anchor="middle" font-family="Rubik, Arial, sans-serif" font-size="29" font-weight="800" fill="currentColor">360</text>' : ''}</svg>`);
 
+const globe = brut('<svg class="icone-globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.8 3.9 9s-1.3 6.2-3.9 9c-2.6-2.8-3.9-5.8-3.9-9S9.4 5.8 12 3Z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>');
+/* Liens vers la même page dans les autres langues : chaque langue écrite dans sa propre langue ; le choix est mémorisé (data-langue). */
+const liensLangues = (c) => c.alternatives(c.page.cle).map((a) => html`<a href="${a.url}" hreflang="${a.l}" lang="${a.l}" data-langue="${a.l}" data-libelle="${c.s('commun.langues.' + a.l)}"${a.l === c.l ? brut(' aria-current="true"') : ''}>${c.t('commun.langues.' + a.l)}</a>`);
+const choixLangue = (c) => (c.alternatives(c.page.cle).length > 1 ? html`<details class="langues" data-langues>
+        <summary>${globe}<span aria-hidden="true">${c.t('commun.languesCourt.' + c.l)}</span><span class="visuellement-cache">${c.t('commun.langue')} : ${c.t('commun.langues.' + c.l)}</span></summary>
+        <ul>${liensLangues(c).map((a) => html`<li>${a}</li>`)}</ul>
+      </details>` : '');
+
 const navigation = (c) => c.site.navigation.filter((cle) => c.pages[cle] && (c.pages[cle].langues || c.langues).includes(c.l));
 
 function tete(c) {
@@ -27,7 +35,7 @@ function tete(c) {
 ${autres.length > 1 ? autres.map((a) => html`<link rel="alternate" hreflang="${a.l}" href="${c.abs(a.url)}">\n`) : ''}${autres.length > 1 ? html`<link rel="alternate" hreflang="x-default" href="${c.abs(c.alternatives(cle)[0].url)}">` : ''}
 <style>${brut(c.critique.css)}</style>
 <script>${brut(c.critique.js)}</script>
-${(c.site.polices || []).map((f) => html`<link rel="preload" href="${f}" as="font" type="font/woff2" crossorigin>\n`)}<link rel="stylesheet" href="${c.asset('css/socle.css')}">
+${[...(c.site.polices || []), ...(c.l === 'he' ? c.site.policesHebreu || [] : [])].map((f) => html`<link rel="preload" href="${f}" as="font" type="font/woff2" crossorigin>\n`)}<link rel="stylesheet" href="${c.asset('css/socle.css')}">
 <link rel="stylesheet" href="${c.asset('css/site.css')}">
 <link rel="modulepreload" href="${c.asset('js/site.js')}">
 <link rel="modulepreload" href="${c.asset('js/socle/index.js')}">
@@ -64,6 +72,7 @@ function entete(c) {
       <ul>${navigation(c).filter((k) => k !== 'accueil').map((k) => html`<li>${c.lien(k)}</li>`)}</ul>
     </nav>
     <div class="entete-actions">
+      ${choixLangue(c)}
       ${connexion(c, 'lien-connexion entete-connexion')}
       ${c.site.actionEntete ? html`<a class="bouton" href="${c.url(c.site.actionEntete.page, c.site.actionEntete.ancre || '')}" data-libelle="${c.libelle(c.site.actionEntete.page)}"${c.page.cle === c.site.actionEntete.page ? brut(' aria-current="page"') : ''}>${c.t('commun.actionEntete')}</a>` : ''}
       <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="${c.s('commun.menu')}" data-libelle-fermer="${c.s('commun.fermer')}"><span data-libelle-bouton>${c.t('commun.menu')}</span></button>
@@ -91,6 +100,7 @@ function entete(c) {
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">${c.t('commun.fermer')}</a></p>
   <ul>${navigation(c).map((k, i) => html`<li style="--i:${i}">${c.lien(k, { classe: 'menu-lien' })}</li>`)}</ul>
   <p class="menu-actions">${c.lien(c.site.actionEntete.page, { classe: 'bouton', texte: c.t('commun.actionEntete') })}${connexion(c, 'bouton bouton--contour')}</p>
+  ${c.alternatives(c.page.cle).length > 1 ? html`<nav class="menu-langues" aria-label="${c.s('commun.langue')}">${liensLangues(c)}</nav>` : ''}
 </div>`;
 }
 
@@ -116,6 +126,7 @@ function pied(c) {
         <li><a href="#haut" data-sans-transition>${c.t('commun.retourHaut')}</a></li>
         <li class="pied-mention">${c.t('commun.mentions')}</li>
         <li class="pied-mention">${c.t('commun.confidentialite')}</li>
+        ${c.alternatives(c.page.cle).length > 1 ? html`<li class="pied-langues" aria-label="${c.s('commun.langue')}">${liensLangues(c)}</li>` : ''}
       </ul>
     </div>
   </div>
@@ -143,7 +154,7 @@ function voile(c) {
 
 export function page(c, contenu) {
   return html`<!doctype html>
-<html lang="${c.l}" data-v="${c.v}"${c.site.curseur ? brut(' data-curseur') : ''}>
+<html lang="${c.l}"${c.l === 'he' ? brut(' dir="rtl"') : ''} data-v="${c.v}"${c.site.curseur ? brut(' data-curseur') : ''}>
 ${tete(c)}
 <body id="haut">
 ${voile(c)}

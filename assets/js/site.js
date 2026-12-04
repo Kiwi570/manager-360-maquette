@@ -2,7 +2,7 @@
    l'en-tête, le menu, les boucles, les mesures et la bibliothèque d'effets posés par attributs.
    Effets du plan (data-effet), v2 : orbite (jouable), anneau-defile, manifeste, rassemblement, tour-commande (lancé),
    tableau-compose (statuts cliquables), anneau-composer ; pages intérieures : console des systèmes, ligne-commande, tour-de-trop. */
-import { demarrer, boucle, versObjet } from './socle/index.js?v=2';
+import { demarrer, boucle, versObjet } from './socle/index.js?v=3';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
@@ -240,7 +240,7 @@ function initTour() {
 function initTableau() {
   const app = $('.app');
   if (!app) return;
-  const STATUTS = ['Payée', 'En préparation', 'Emballée', 'Expédiée'];
+  const STATUTS = (app.dataset.statuts || '').split('|');
   const kpis = $$('[data-chiffre]', app), aPreparer = kpis[1], prets = kpis[2];
   const base = { a: aPreparer ? +aPreparer.dataset.chiffre : 0, p: prets ? +prets.dataset.chiffre : 0 };
   const boutons = $$('[data-statut]', app);
@@ -296,7 +296,7 @@ export function initComposer(racine = document) {
     const c = choisis();
     segments.forEach((s) => s.classList.toggle('est-choisi', c.includes(s.dataset.segment)));
     if (n) n.textContent = String(c.length);
-    if (texte) texte.textContent = c.length ? gabarit.replace('{n}', c.length).replace(/^1 systèmes/, '1 système') : (texte.dataset.aucun || 'Aucun système choisi');
+    if (texte) texte.textContent = c.length === 1 && texte.dataset.un ? texte.dataset.un : c.length ? gabarit.replace('{n}', c.length) : texte.dataset.aucun;
     if (liste) liste.textContent = c.length ? boutons.map((b, i) => (c.includes(b.dataset.systeme) ? courts[i] : null)).filter(Boolean).join(' · ') : '—';
     if (lien) {
       const u = new URL(lien.getAttribute('href'), location.href);
@@ -315,7 +315,10 @@ export function initComposer(racine = document) {
   /* À l'entrée dans l'écran, les segments se tracent un à un, puis les icônes se posent. */
   if (gsap && ST && segments.length && !reduit) {
     segments.forEach((s) => s.setAttribute('pathLength', '1'));
-    const entree = gsap.timeline({ scrollTrigger: { trigger: cadre, start: 'top 80%', toggleActions: 'play none none none' } })
+    /* Dans un bloc qui apparaît en glissant ([data-anime], formulaire de la démonstration), le déclencheur est la section :
+       sa position ne dépend pas du glissement (sinon 19 px d'écart une fois le bloc arrivé). */
+    const declencheur = cadre.closest('[data-anime]') ? cadre.closest('section') || cadre : cadre;
+    const entree = gsap.timeline({ scrollTrigger: { trigger: declencheur, start: 'top 80%', toggleActions: 'play none none none' } })
       .fromTo(segments, { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.6, ease: 'power2.out', stagger: 0.08 }, 0)
       .fromTo(boutons, { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: 'back.out(2)', stagger: 0.07, clearProps: 'scale,opacity' }, 0.25);
     /* Au clavier, l'anneau est complet dès qu'on y entre (jamais de focus sur une icône encore invisible). */
@@ -349,6 +352,14 @@ function heroEntree(tl, t0) {
 }
 
 /* ——— Pages intérieures ——— */
+/* Choix de la langue (en-tête) : le petit menu se referme au clic ailleurs et avec Échap. */
+function initLangues() {
+  $$('[data-langues]').forEach((d) => {
+    document.addEventListener('click', (e) => { if (d.open && !d.contains(e.target)) d.open = false; });
+    d.addEventListener('keydown', (e) => { if (e.key === 'Escape' && d.open) { d.open = false; $('summary', d).focus(); } });
+  });
+}
+
 /* Les six systèmes : une console à six onglets. Un onglet, la flèche du clavier ou « Système suivant » change le
    panneau ; l'adresse (#site, #erp…) ouvre l'onglet voulu et reste à jour pour être partagée. */
 function initConsole() {
@@ -374,8 +385,9 @@ function initConsole() {
     onglets.forEach((o, k) => { o.setAttribute('aria-selected', String(k === i)); o.tabIndex = k === i ? 0 : -1; });
     panneaux.forEach((p, k) => { p.classList.toggle('est-actif', k === i); p.toggleAttribute('inert', k !== i); });
     const p = panneaux[i], o = onglets[i];
-    /* L'onglet choisi reste visible dans la barre qui défile (téléphone). */
-    liste.scrollTo({ left: Math.max(0, o.offsetLeft - (liste.clientWidth - o.offsetWidth) / 2), behavior: avant < 0 ? 'auto' : 'smooth' });
+    /* L'onglet choisi reste visible dans la barre qui défile (téléphone), dans les deux sens d'écriture. */
+    const ro = o.getBoundingClientRect(), rl = liste.getBoundingClientRect();
+    liste.scrollBy({ left: ro.left + ro.width / 2 - (rl.left + rl.width / 2), behavior: avant < 0 ? 'auto' : 'smooth' });
     const ec = $('[data-ecran]', p);
     if (ec) { ec.classList.remove('joue'); void ec.offsetWidth; ec.classList.add('joue'); }
     if (gsap && avant >= 0 && !reduit) {
@@ -486,13 +498,13 @@ function initDemande() {
   const etapes = $$('[data-etape-form]', f), cadre = $('[data-cadre]', f), deroule = $('[data-deroule]', f), pts = $$('.demande-points li', f);
   let courante = 0;
   const verifier = (fs) => {
-    if (fs.dataset.etapeForm === '1' && comp && !comp.choisis().length) { erreurSys.textContent = erreurSys.dataset.texte || 'Choisissez au moins un système.'; return false; }
+    if (fs.dataset.etapeForm === '1' && comp && !comp.choisis().length) { erreurSys.textContent = erreurSys.dataset.texte; return false; }
     let ok = true, premier = null;
     $$('input, select, textarea', fs).forEach((c) => {
       const v = (c.value || '').trim();
       let m = '';
-      if (c.required && !v) m = 'Ce champ est à remplir.';
-      else if (v && c.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) m = 'Adresse e-mail à vérifier (exemple : nom@domaine.fr).';
+      if (c.required && !v) m = f.dataset.msgRequis;
+      else if (v && c.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) m = f.dataset.msgEmail;
       if (m) { ok = false; premier = premier || c; c.setAttribute('aria-invalid', 'true'); } else c.removeAttribute('aria-invalid');
       const id = 'erreur-' + (c.id || c.name); let p = document.getElementById(id);
       if (m && !p) { p = document.createElement('p'); p.id = id; p.className = 'champ-erreur'; p.setAttribute('aria-live', 'polite'); c.parentElement.appendChild(p); c.setAttribute('aria-describedby', id); }
@@ -541,7 +553,7 @@ function initDemande() {
 }
 
 const pages = {
-  preparer() { initConsole(); initSystemes(); initParcours(); initDemande(); },
+  preparer() { initLangues(); initConsole(); initSystemes(); initParcours(); initDemande(); },
   jouer(tl, t0) { ouverturesCommunes(tl, t0 - 0.1); ouvertureSystemes(tl, t0 - 0.1); ouvertureParcours(tl, t0 - 0.1); },
   arrivee(tl, t0) { ouverturesCommunes(tl, t0); ouvertureSystemes(tl, t0); ouvertureParcours(tl, t0); },
   etatFinal() {

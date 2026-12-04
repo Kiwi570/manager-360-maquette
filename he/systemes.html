@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="he" dir="rtl" data-v="3">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>שש המערכות של Manager 360</title>
+<meta name="description" content="אתר סחר, ERP, אפליקציות לקוחות וליקוט, ליקוט הזמנות, מרכזיה VoIP ו־CRM: התפקיד של כל אחת משש המערכות של Manager 360.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://manager-360-maquette.vercel.app/he/systemes">
+<link rel="alternate" hreflang="fr" href="https://manager-360-maquette.vercel.app/systemes">
+<link rel="alternate" hreflang="en" href="https://manager-360-maquette.vercel.app/en/systemes">
+<link rel="alternate" hreflang="he" href="https://manager-360-maquette.vercel.app/he/systemes">
+<link rel="alternate" hreflang="x-default" href="https://manager-360-maquette.vercel.app/systemes">
+<style>:root{--fond:#06163a;--texte:#ffffff;--voile-fond:#06163a;--ouverture-fond:#06163a;--menu-fond:#06163a}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/rubik-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/heebo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/rubik-hebrew-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/heebo-hebrew-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=3">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
+<link rel="modulepreload" href="/assets/js/site.js?v=3">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=3"></script>
+<meta name="theme-color" content="#06163a">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Manager 360">
+<meta property="og:locale" content="he">
+<meta property="og:title" content="שש המערכות של Manager 360">
+<meta property="og:description" content="אתר סחר, ERP, אפליקציות לקוחות וליקוט, ליקוט הזמנות, מרכזיה VoIP ו־CRM: התפקיד של כל אחת משש המערכות של Manager 360.">
+<meta property="og:url" content="https://manager-360-maquette.vercel.app/he/systemes">
+<meta property="og:image" content="https://manager-360-maquette.vercel.app/assets/partage/systemes-he.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="שש המערכות של Manager 360">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Manager 360","applicationCategory":"BusinessApplication","description":"אתר סחר ומערכות משלימות: אתר מכירות, ERP, אפליקציות לקוחות וליקוט, ליקוט הזמנות, מרכזיה טלפונית VoIP, CRM ושירות לקוחות. מערכת אחת לכל הפעילות.","url":"https://manager-360.com/","inLanguage":"he"}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>שש המערכות</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-anneau" data-ouverture-objet><svg class="ouverture-svg" viewBox="0 0 120 120" aria-hidden="true"><path class="arc arc-haut" d="M25 42a40 40 0 0 1 68-16" fill="none" stroke="#1687ed" stroke-width="10" stroke-linecap="round"/><path class="arc arc-bas" d="M95 78a40 40 0 0 1-68 16" fill="none" stroke="#21c7ed" stroke-width="10" stroke-linecap="round"/><path class="pointe pointe-haut" d="m87 18 9 9-13 2" fill="none" stroke="#1687ed" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path class="pointe pointe-bas" d="m33 102-9-9 13-2" fill="none" stroke="#21c7ed" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="ouverture-degres"><span data-degres>0</span>°</span></div>
+  <p class="ouverture-nom">Manager 360</p>
+  <p class="ouverture-ligne">מערכת אחת לכל הפעילות</p>
+</div>
+<a class="evitement" href="#contenu">דילוג לתוכן</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/he" aria-label="Manager 360, דף הבית" data-libelle="דף הבית">
+      <img src="/assets/images/logo-clair.svg" alt="" width="40" height="40"><span>Manager 360</span>
+    </a>
+    <nav data-nav aria-label="ניווט ראשי">
+      <ul><li><a href="/he/systemes" data-libelle="שש המערכות" aria-current="page">שש המערכות</a></li><li><a href="/he/parcours" data-libelle="המסלול של הזמנה">המסלול של הזמנה</a></li><li><a href="/he/demonstration" data-libelle="הדגמה">הדגמה</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <details class="langues" data-langues>
+        <summary><svg class="icone-globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.8 3.9 9s-1.3 6.2-3.9 9c-2.6-2.8-3.9-5.8-3.9-9S9.4 5.8 12 3Z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span aria-hidden="true">עב</span><span class="visuellement-cache">שפה : עברית</span></summary>
+        <ul><li><a href="/systemes" hreflang="fr" lang="fr" data-langue="fr" data-libelle="Français">Français</a></li><li><a href="/en/systemes" hreflang="en" lang="en" data-langue="en" data-libelle="English">English</a></li><li><a href="/he/systemes" hreflang="he" lang="he" data-langue="he" data-libelle="עברית" aria-current="true">עברית</a></li></ul>
+      </details>
+      <a class="lien-connexion entete-connexion" href="https://manager-360.com/" target="_blank" rel="noopener" data-service-reel aria-label="כניסה למערכת Manager 360 (בלשונית חדשה)">כניסה למערכת<svg class="fleche-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="bouton" href="/he/demonstration" data-libelle="הדגמה">לתיאום הדגמה</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="תפריט" data-libelle-fermer="סגירה"><span data-libelle-bouton>תפריט</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>תפריט</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="תפריט">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">סגירה</a></p>
+  <ul><li style="--i:0"><a href="/he" class="menu-lien" data-libelle="דף הבית">דף הבית</a></li><li style="--i:1"><a href="/he/systemes" class="menu-lien" data-libelle="שש המערכות" aria-current="page">שש המערכות</a></li><li style="--i:2"><a href="/he/parcours" class="menu-lien" data-libelle="המסלול של הזמנה">המסלול של הזמנה</a></li><li style="--i:3"><a href="/he/demonstration" class="menu-lien" data-libelle="הדגמה">הדגמה</a></li></ul>
+  <p class="menu-actions"><a href="/he/demonstration" class="bouton" data-libelle="הדגמה">לתיאום הדגמה</a><a class="bouton bouton--contour" href="https://manager-360.com/" target="_blank" rel="noopener" data-service-reel aria-label="כניסה למערכת Manager 360 (בלשונית חדשה)">כניסה למערכת<svg class="fleche-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+  <nav class="menu-langues" aria-label="שפה"><a href="/systemes" hreflang="fr" lang="fr" data-langue="fr" data-libelle="Français">Français</a><a href="/en/systemes" hreflang="en" lang="en" data-langue="en" data-libelle="English">English</a><a href="/he/systemes" hreflang="he" lang="he" data-langue="he" data-libelle="עברית" aria-current="true">עברית</a></nav>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="sys-tete sombre" id="debut">
+  <figure class="media sys-fond" data-grok style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/systemes-ouverture-mobile-640.webp 640w, /assets/images/grok/systemes-ouverture-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/systemes-ouverture-1280.webp" srcset="/assets/images/grok/systemes-ouverture-640.webp 640w, /assets/images/grok/systemes-ouverture-1280.webp 1280w, /assets/images/grok/systemes-ouverture-1920.webp 1920w" sizes="100vw" alt="חלל פתוח שבו המשרד פוגש את המלאי: מסכים, מדפים ושולחן אריזה" width="1280" height="549" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">תמונה שנוצרה ב־AI</figcaption>
+</figure>
+  <div class="conteneur sys-tete-grille">
+    <div class="sys-tete-texte">
+      <p class="surtitre ouv-apparait" data-anime="gsap" data-info-cle>שש המערכות</p>
+      <h1 class="ouv-titre" data-anime="gsap"><span class="ligne-masque"><span class="ouv-ligne">שש מערכות.</span></span><span class="ligne-masque"><span class="ouv-ligne"><em>מכלול אחד.</em></span></span></h1>
+    </div>
+    <div class="sys-tete-cote ouv-apparait" data-anime="gsap">
+      <p>לכל אחת תפקיד משלה, וכולן חיות ב־Manager 360. בחרו לשונית: הקונסולה מציגה את המערכת, את המסך שלה ואת מקומה במסלול של הזמנה.</p>
+      <a href="/he/demonstration" class="bouton" data-libelle="הדגמה" data-action-principale data-survol="magnetique">לתיאום הדגמה</a>
+    </div>
+  </div>
+  <div class="conteneur">
+    <div class="console" data-console data-effet="console-systemes" data-iris-centre>
+      <nav class="console-barre" aria-label="שש המערכות">
+        <span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span>
+        <ol class="console-onglets" data-onglets>
+          <li><a class="console-onglet" href="#site" data-onglet="site" data-sans-transition><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h2l2.2 9.2a1 1 0 0 0 1 .8h7.6a1 1 0 0 0 1-.8L19.5 9H7.2" /><circle cx="10" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg><span>אתר סחר</span></a></li><li><a class="console-onglet" href="#erp" data-onglet="erp" data-sans-transition><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg><span>ERP</span></a></li><li><a class="console-onglet" href="#applis" data-onglet="applis" data-sans-transition><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10.5 18h3"/><path d="M10 8h4M10 11h4"/></svg><span>אפליקציה</span></a></li><li><a class="console-onglet" href="#preparation" data-onglet="preparation" data-sans-transition><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6v12M7 6v12M10 6v12M14 6v12M16.5 6v12M20 6v12"/></svg><span>ליקוט</span></a></li><li><a class="console-onglet" href="#standard" data-onglet="standard" data-sans-transition><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13v-1a7 7 0 0 1 14 0v1"/><rect x="3.5" y="13" width="4" height="6" rx="1.5"/><rect x="16.5" y="13" width="4" height="6" rx="1.5"/><path d="M18.5 19a3 3 0 0 1-3 2.5h-2"/></svg><span>מרכזיה</span></a></li><li><a class="console-onglet" href="#crm" data-onglet="crm" data-sans-transition><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg><span>CRM</span></a></li>
+        </ol>
+        <span class="console-indicateur" aria-hidden="true"></span>
+      </nav>
+      <div class="console-panneaux">
+        <article class="sys-panneau" id="panneau-site" data-panneau="site">
+          <span class="sys-ancre" id="site"></span>
+          <div class="sys-panneau-visuel">
+            <figure class="media sys-photo" data-grok style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/systeme-site-1600.webp" srcset="/assets/images/grok/systeme-site-640.webp 640w, /assets/images/grok/systeme-site-1168.webp 1168w, /assets/images/grok/systeme-site-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 46vw" alt="ידיים מחזיקות טלפון מעל שולחן עבודה, חבילה לצידו" width="1600" height="1000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">תמונה שנוצרה ב־AI</figcaption>
+</figure>
+            <div class="ecran-mini ecran-site ecran--grand" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">חנות אונליין</span></div>
+  <div class="em-corps em-site">
+    <div class="em-recherche">חיפוש מוצרים</div>
+    <div class="em-produits"><span class="em-produit em-p1"><i></i><b>הוספה</b></span><span class="em-produit em-p2"><i></i><b>הוספה</b></span><span class="em-produit em-p3"><i></i><b>הוספה</b></span><span class="em-produit em-p4"><i></i><b>הוספה</b></span></div>
+    <ul class="em-etapes">
+      <li style="--d:0"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>סל הקניות</li><li style="--d:1"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>פרטי משלוח</li><li style="--d:2"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>תשלום</li><li class="em-fin" style="--d:3"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>הזמנה הושלמה</li>
+    </ul>
+  </div><p class="em-note">הדגמה להמחשה · נתונים בדויים</p></div>
+          </div>
+          <div class="sys-panneau-texte">
+            <p class="sys-num">01<span> / 06</span></p>
+            <h2 class="sys-nom">אתר סחר</h2>
+            <p class="sys-sous"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h2l2.2 9.2a1 1 0 0 0 1 .8h7.6a1 1 0 0 0 1-.8L19.5 9H7.2" /><circle cx="10" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg>חלון ראווה, חיפוש, סל, משלוח, תשלום</p>
+            <p class="sys-long">כאן הכול מתחיל: המבקר מחפש מוצר, מוסיף אותו לסל הקניות, ממלא פרטי משלוח ומשלם. מבחינתו ההזמנה הושלמה, ומבחינתכם היא רק מתחילה.</p>
+            <ul class="sys-liens">
+              <li><a href="/he/parcours#etape-1" class="lien-fleche" data-libelle="המסלול של הזמנה">במסלול של הזמנה: שלב 1</a></li>
+              <li><a href="/he/demonstration?systemes=site" class="lien-fleche" data-libelle="הדגמה">הדגמה עם המערכת הזו</a></li>
+            </ul>
+            <a class="sys-suivant" href="#erp" data-suivant="erp" data-sans-transition><span>המערכת הבאה</span><strong>ERP</strong><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg></a>
+          </div>
+        </article><article class="sys-panneau" id="panneau-erp" data-panneau="erp">
+          <span class="sys-ancre" id="erp"></span>
+          <div class="sys-panneau-visuel">
+            <figure class="media sys-photo" data-grok style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/systeme-erp-1600.webp" srcset="/assets/images/grok/systeme-erp-640.webp 640w, /assets/images/grok/systeme-erp-1168.webp 1168w, /assets/images/grok/systeme-erp-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 46vw" alt="משרד בשעת דמדומים, מסך גדול שנראה מאחור מאיר את השולחן" width="1600" height="1000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">תמונה שנוצרה ב־AI</figcaption>
+</figure>
+            <div class="ecran-mini ecran-erp ecran--grand" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">ERP · פעילות</span></div>
+  <div class="em-corps em-erp">
+    <div class="em-kpi"><span>הזמנות</span><strong>128</strong></div>
+    <div class="em-kpi"><span>לקוחות</span><strong>342</strong></div>
+    <div class="em-barres"><span style="--h:38%;--d:0"><i></i><em>א׳</em></span><span style="--h:62%;--d:1"><i></i><em>ב׳</em></span><span style="--h:48%;--d:2"><i></i><em>ג׳</em></span><span style="--h:80%;--d:3"><i></i><em>ד׳</em></span><span style="--h:70%;--d:4"><i></i><em>ה׳</em></span></div>
+  </div><p class="em-note">הדגמה להמחשה · נתונים בדויים</p></div>
+          </div>
+          <div class="sys-panneau-texte">
+            <p class="sys-num">02<span> / 06</span></p>
+            <h2 class="sys-nom">מערכת ERP</h2>
+            <p class="sys-sous"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg>ניהול עסק ונתונים</p>
+            <p class="sys-long">ה־ERP מנהל את העסק ואת הנתונים שלו. ההזמנות מהאתר מגיעות אליו, ושאר המערכות נשענות עליו.</p>
+            <ul class="sys-liens">
+              <li><a href="/he/parcours#etape-2" class="lien-fleche" data-libelle="המסלול של הזמנה">במסלול של הזמנה: שלב 2</a></li>
+              <li><a href="/he/demonstration?systemes=erp" class="lien-fleche" data-libelle="הדגמה">הדגמה עם המערכת הזו</a></li>
+            </ul>
+            <a class="sys-suivant" href="#applis" data-suivant="applis" data-sans-transition><span>המערכת הבאה</span><strong>אפליקציה</strong><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10.5 18h3"/><path d="M10 8h4M10 11h4"/></svg></a>
+          </div>
+        </article><article class="sys-panneau" id="panneau-applis" data-panneau="applis">
+          <span class="sys-ancre" id="applis"></span>
+          <div class="sys-panneau-visuel">
+            <figure class="media sys-photo" data-grok style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/systeme-applis-1600.webp" srcset="/assets/images/grok/systeme-applis-640.webp 640w, /assets/images/grok/systeme-applis-1168.webp 1168w, /assets/images/grok/systeme-applis-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 46vw" alt="מלקט, מגבו, בודק את הטלפון שלו במעבר של המלאי" width="1600" height="1000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">תמונה שנוצרה ב־AI</figcaption>
+</figure>
+            <div class="ecran-mini ecran-applis ecran--grand" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">אפליקציה · הזמנות</span></div>
+  <div class="em-corps em-applis">
+    <div class="em-ligne" style="--d:0"><b>#1042</b><span>3 פריטים</span><em>לליקוט</em></div><div class="em-ligne" style="--d:1"><b>#1043</b><span>פריט 1</span><em>לליקוט</em></div><div class="em-ligne em-ligne--maj" style="--d:2"><b>#1041</b><span>2 פריטים</span><em>עדכון נשלח</em></div>
+  </div><p class="em-note">הדגמה להמחשה · נתונים בדויים</p></div>
+          </div>
+          <div class="sys-panneau-texte">
+            <p class="sys-num">03<span> / 06</span></p>
+            <h2 class="sys-nom">אפליקציות לקוחות וליקוט</h2>
+            <p class="sys-sous"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10.5 18h3"/><path d="M10 8h4M10 11h4"/></svg>הזמנות ועדכונים</p>
+            <p class="sys-long">שני שימושים, מקור אחד: אצל הצוות, האפליקציה מקבלת את ההזמנות לליקוט; אצל הלקוחות, היא מציגה את ההזמנות ואת העדכונים עליהן.</p>
+            <ul class="sys-liens">
+              <li><a href="/he/parcours#etape-3" class="lien-fleche" data-libelle="המסלול של הזמנה">במסלול של הזמנה: שלב 3</a></li>
+              <li><a href="/he/demonstration?systemes=applis" class="lien-fleche" data-libelle="הדגמה">הדגמה עם המערכת הזו</a></li>
+            </ul>
+            <a class="sys-suivant" href="#preparation" data-suivant="preparation" data-sans-transition><span>המערכת הבאה</span><strong>ליקוט</strong><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6v12M7 6v12M10 6v12M14 6v12M16.5 6v12M20 6v12"/></svg></a>
+          </div>
+        </article><article class="sys-panneau" id="panneau-preparation" data-panneau="preparation">
+          <span class="sys-ancre" id="preparation"></span>
+          <div class="sys-panneau-visuel">
+            <figure class="media sys-photo" data-grok style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/systeme-preparation-1600.webp" srcset="/assets/images/grok/systeme-preparation-640.webp 640w, /assets/images/grok/systeme-preparation-1168.webp 1168w, /assets/images/grok/systeme-preparation-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 46vw" alt="ידיים בכפפות סורקות קרטון על שולחן האריזה" width="1600" height="1000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">תמונה שנוצרה ב־AI</figcaption>
+</figure>
+            <div class="ecran-mini ecran-preparation ecran--grand" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">ליקוט · #1042</span></div>
+  <div class="em-corps em-prepa">
+    <div class="em-carton"><span class="em-code" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="em-laser" aria-hidden="true"></span></div>
+    <ul class="em-etapes">
+      <li style="--d:0"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>פריט נסרק</li><li style="--d:1"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>ההזמנה מלאה</li><li class="em-fin" style="--d:2"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>החבילה נארזה</li>
+    </ul>
+  </div><p class="em-note">הדגמה להמחשה · נתונים בדויים</p></div>
+          </div>
+          <div class="sys-panneau-texte">
+            <p class="sys-num">04<span> / 06</span></p>
+            <h2 class="sys-nom">מערכת ליקוט הזמנות</h2>
+            <p class="sys-sous"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6v12M7 6v12M10 6v12M14 6v12M16.5 6v12M20 6v12"/></svg>סריקה ואריזה</p>
+            <p class="sys-long">מערכת הליקוט מלווה את ההזמנה עד לחבילה: כל פריט נסרק, ואז ההזמנה נארזת.</p>
+            <ul class="sys-liens">
+              <li><a href="/he/parcours#etape-4" class="lien-fleche" data-libelle="המסלול של הזמנה">במסלול של הזמנה: שלב 4</a></li>
+              <li><a href="/he/demonstration?systemes=preparation" class="lien-fleche" data-libelle="הדגמה">הדגמה עם המערכת הזו</a></li>
+            </ul>
+            <a class="sys-suivant" href="#standard" data-suivant="standard" data-sans-transition><span>המערכת הבאה</span><strong>מרכזיה</strong><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13v-1a7 7 0 0 1 14 0v1"/><rect x="3.5" y="13" width="4" height="6" rx="1.5"/><rect x="16.5" y="13" width="4" height="6" rx="1.5"/><path d="M18.5 19a3 3 0 0 1-3 2.5h-2"/></svg></a>
+          </div>
+        </article><article class="sys-panneau" id="panneau-standard" data-panneau="standard">
+          <span class="sys-ancre" id="standard"></span>
+          <div class="sys-panneau-visuel">
+            <figure class="media sys-photo" data-grok style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/systeme-standard-1600.webp" srcset="/assets/images/grok/systeme-standard-640.webp 640w, /assets/images/grok/systeme-standard-1168.webp 1168w, /assets/images/grok/systeme-standard-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 46vw" alt="אוזניות עם מיקרופון מונחות ליד טלפון שולחני עם מקשים מוארים" width="1600" height="1000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">תמונה שנוצרה ב־AI</figcaption>
+</figure>
+            <div class="ecran-mini ecran-standard ecran--grand" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">מרכזיה · שיחה נכנסת</span></div>
+  <div class="em-corps em-standard">
+    <div class="em-appel"><span class="em-onde" aria-hidden="true"></span><svg class="em-appel-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13v-1a7 7 0 0 1 14 0v1"/><rect x="3.5" y="13" width="4" height="6" rx="1.5"/><rect x="16.5" y="13" width="4" height="6" rx="1.5"/><path d="M18.5 19a3 3 0 0 1-3 2.5h-2"/></svg><b>שיחה נכנסת</b></div>
+    <svg class="em-routes" viewBox="0 0 120 60" preserveAspectRatio="none" aria-hidden="true"><path class="em-route" d="M2 30 C 40 30, 60 12, 118 12"/><path class="em-route em-route--active" d="M2 30 C 40 30, 60 48, 118 48"/></svg>
+    <div class="em-services"><span>מכירות</span><span class="em-service--actif">שירות לקוחות</span></div>
+  </div><p class="em-note">הדגמה להמחשה · נתונים בדויים</p></div>
+          </div>
+          <div class="sys-panneau-texte">
+            <p class="sys-num">05<span> / 06</span></p>
+            <h2 class="sys-nom">מרכזיה טלפונית (VoIP)</h2>
+            <p class="sys-sous"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13v-1a7 7 0 0 1 14 0v1"/><rect x="3.5" y="13" width="4" height="6" rx="1.5"/><rect x="16.5" y="13" width="4" height="6" rx="1.5"/><path d="M18.5 19a3 3 0 0 1-3 2.5h-2"/></svg>שירות וניתוב</p>
+            <p class="sys-long">המרכזיה הטלפונית פועלת דרך האינטרנט (VoIP). היא אחראית על השירות ועל הניתוב: כל שיחה מגיעה לגורם הנכון.</p>
+            <ul class="sys-liens">
+              <li><a href="/he/parcours#etape-6" class="lien-fleche" data-libelle="המסלול של הזמנה">במסלול של הזמנה: שלב 6</a></li>
+              <li><a href="/he/demonstration?systemes=standard" class="lien-fleche" data-libelle="הדגמה">הדגמה עם המערכת הזו</a></li>
+            </ul>
+            <a class="sys-suivant" href="#crm" data-suivant="crm" data-sans-transition><span>המערכת הבאה</span><strong>CRM</strong><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></a>
+          </div>
+        </article><article class="sys-panneau" id="panneau-crm" data-panneau="crm">
+          <span class="sys-ancre" id="crm"></span>
+          <div class="sys-panneau-visuel">
+            <figure class="media sys-photo" data-grok style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/systeme-crm-1600.webp" srcset="/assets/images/grok/systeme-crm-640.webp 640w, /assets/images/grok/systeme-crm-1168.webp 1168w, /assets/images/grok/systeme-crm-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 46vw" alt="ליד הדלפק, חבילה עוברת מידי בעל העסק לידי לקוח" width="1600" height="1000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">תמונה שנוצרה ב־AI</figcaption>
+</figure>
+            <div class="ecran-mini ecran-crm ecran--grand" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">CRM · כרטיס לקוח</span></div>
+  <div class="em-corps em-crm">
+    <div class="em-fiche"><span class="em-avatar" aria-hidden="true"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></span><div><b>לקוח #2187</b><span>קשר רציף</span></div></div>
+    <ol class="em-fil">
+      <li style="--d:0"><i></i>הזמנה בוצעה</li><li style="--d:1"><i></i>החבילה נשלחה</li><li style="--d:2"><i></i>שיחה לשירות הלקוחות</li>
+    </ol>
+  </div><p class="em-note">הדגמה להמחשה · נתונים בדויים</p></div>
+          </div>
+          <div class="sys-panneau-texte">
+            <p class="sys-num">06<span> / 06</span></p>
+            <h2 class="sys-nom">CRM / שירות לקוחות</h2>
+            <p class="sys-sous"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg>קשר רציף עם לקוחות</p>
+            <p class="sys-long">ה־CRM הוא החוט המקשר: הוא שומר על קשר רציף עם כל לקוח ותומך בשירות הלקוחות.</p>
+            <ul class="sys-liens">
+              <li><a href="/he/parcours#etape-6" class="lien-fleche" data-libelle="המסלול של הזמנה">במסלול של הזמנה: שלב 6</a></li>
+              <li><a href="/he/demonstration?systemes=crm" class="lien-fleche" data-libelle="הדגמה">הדגמה עם המערכת הזו</a></li>
+            </ul>
+            <a class="sys-suivant" href="#site" data-suivant="site" data-sans-transition><span>המערכת הבאה</span><strong>אתר סחר</strong><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h2l2.2 9.2a1 1 0 0 0 1 .8h7.6a1 1 0 0 0 1-.8L19.5 9H7.2" /><circle cx="10" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="sys-suite clair" id="ensemble">
+  <div class="conteneur sys-suite-grille">
+    <div class="sys-suite-anneau" data-visuel data-effet="suite-anneau" aria-hidden="true">
+      <span class="sys-suite-icone" style="--i:0"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h2l2.2 9.2a1 1 0 0 0 1 .8h7.6a1 1 0 0 0 1-.8L19.5 9H7.2" /><circle cx="10" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg></span><span class="sys-suite-icone" style="--i:1"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg></span><span class="sys-suite-icone" style="--i:2"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10.5 18h3"/><path d="M10 8h4M10 11h4"/></svg></span><span class="sys-suite-icone" style="--i:3"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6v12M7 6v12M10 6v12M14 6v12M16.5 6v12M20 6v12"/></svg></span><span class="sys-suite-icone" style="--i:4"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13v-1a7 7 0 0 1 14 0v1"/><rect x="3.5" y="13" width="4" height="6" rx="1.5"/><rect x="16.5" y="13" width="4" height="6" rx="1.5"/><path d="M18.5 19a3 3 0 0 1-3 2.5h-2"/></svg></span><span class="sys-suite-icone" style="--i:5"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></span>
+      <span class="sys-suite-centre">360°</span>
+    </div>
+    <div>
+      <h2 class="titre-section" data-anime="lignes">וביחד, <em>איך זה נראה?</em></h2>
+      <p class="section-intro" data-anime>עקבו אחרי הזמנה מתחילתה ועד סופה: מסל הקניות ועד שירות הלקוחות.</p>
+      <p class="fin-actions" data-anime><a href="/he/parcours" class="bouton" data-libelle="המסלול של הזמנה" data-survol="magnetique">למסלול של הזמנה</a><a href="/he/demonstration" class="bouton bouton--contour" data-libelle="הדגמה">לתיאום הדגמה</a></p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-logo"><img src="/assets/images/logo-clair.svg" alt="" width="44" height="44"><strong>Manager 360</strong></p>
+      <p>אתר סחר ומערכות משלימות: אתר מכירות, ERP, אפליקציות, ליקוט הזמנות, מרכזיה טלפונית ו־CRM.</p>
+    </div>
+    <nav aria-label="מפת האתר">
+      <p><strong>מפת האתר</strong></p>
+      <ul><li><a href="/he" data-libelle="דף הבית">דף הבית</a></li><li><a href="/he/systemes" data-libelle="שש המערכות" aria-current="page">שש המערכות</a></li><li><a href="/he/parcours" data-libelle="המסלול של הזמנה">המסלול של הזמנה</a></li><li><a href="/he/demonstration" data-libelle="הדגמה">הדגמה</a></li></ul>
+    </nav>
+    <nav aria-label="שש המערכות">
+      <p><strong>שש המערכות</strong></p>
+      <ul class="pied-systemes"><li><a href="/he/systemes#site" data-libelle="שש המערכות">אתר סחר</a></li><li><a href="/he/systemes#erp" data-libelle="שש המערכות">ERP</a></li><li><a href="/he/systemes#applis" data-libelle="שש המערכות">אפליקציה</a></li><li><a href="/he/systemes#preparation" data-libelle="שש המערכות">ליקוט</a></li><li><a href="/he/systemes#standard" data-libelle="שש המערכות">מרכזיה</a></li><li><a href="/he/systemes#crm" data-libelle="שש המערכות">CRM</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>מידע</strong></p>
+      <ul>
+        <li><a class="lien-connexion" href="https://manager-360.com/" target="_blank" rel="noopener" data-service-reel aria-label="כניסה למערכת Manager 360 (בלשונית חדשה)">כניסה למערכת<svg class="fleche-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+        <li><a href="#haut" data-sans-transition>חזרה למעלה</a></li>
+        <li class="pied-mention">מידע משפטי: להשלמה</li>
+        <li class="pied-mention">מדיניות פרטיות: להשלמה</li>
+        <li class="pied-langues" aria-label="שפה"><a href="/systemes" hreflang="fr" lang="fr" data-langue="fr" data-libelle="Français">Français</a><a href="/en/systemes" hreflang="en" lang="en" data-langue="en" data-libelle="English">English</a><a href="/he/systemes" hreflang="he" lang="he" data-langue="he" data-libelle="עברית" aria-current="true">עברית</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>אב־טיפוס להצגה: המסכים המוצגים הם המחשה, והנתונים בהם בדויים.</p><p>© Manager 360</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="https://manager-360.com/" target="_blank" rel="noopener" data-service-reel aria-label="כניסה למערכת Manager 360 (בלשונית חדשה)">כניסה למערכת<svg class="fleche-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  <a class="bouton" href="/he/demonstration" data-libelle="הדגמה">לתיאום הדגמה</a>
+</div>
+</body>
+</html>

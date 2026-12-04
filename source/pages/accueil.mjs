@@ -17,7 +17,7 @@ export default (c) => {
   const court = (cle) => S.find((s) => s.cle === cle).court;
   return html`
 <section class="hero sombre" id="debut">
-  ${c.media({ nom: 'grok/accueil-ouverture', alt: 'Entrepôt de préparation de commandes la nuit, allées de rayonnages éclairées de bleu', cadrage: '62% 50%', priorite: true, classe: 'hero-fond', sizes: '100vw' })}
+  ${c.media({ nom: 'grok/accueil-ouverture', alt: c.s('accueil.alts.hero'), cadrage: '62% 50%', priorite: true, classe: 'hero-fond', sizes: '100vw' })}
   <div class="conteneur hero-grille">
     <div class="hero-texte">
       <p class="surtitre hero-apparait" data-anime="gsap">${c.t('accueil.hero.surtitre')}</p>
@@ -81,7 +81,7 @@ export default (c) => {
           <a class="carte-lien" href="${c.url('systemes', s.cle)}" data-libelle="${c.libelle('systemes')}">
             <span class="carte-visuel">
               ${c.media({ nom: s.image, alt: s.alt, classe: 'carte-photo', sizes: '(max-width: 680px) 78vw, (max-width: 1100px) 46vw, 30vw' })}
-              ${ecran(s.cle, 'mini')}
+              ${ecran(c, s.cle, 'mini')}
             </span>
             <span class="carte-texte">
               <span class="carte-num">${s.num}</span>
@@ -121,7 +121,7 @@ export default (c) => {
         <p class="tour-etape-num">${c.t('accueil.tour.etape')} ${e.n} <span>· ${court(e.systeme)}</span></p>
         <h3>${e.titre}</h3>
         <p>${e.texte}</p>
-        ${ecran(e.systeme, 'grand')}
+        ${ecran(c, e.systeme, 'grand')}
       </li>`)}
     </ol>
   </div>
@@ -134,21 +134,21 @@ export default (c) => {
       <h2 class="titre-section" data-anime="lignes">${c.t('accueil.tableau.titre1')} <em>${c.t('accueil.tableau.titre2')}</em></h2>
       <p class="section-intro" data-anime>${c.t('accueil.tableau.texte')}</p>
     </div>
-    <div class="app" data-visuel data-effet="tableau-compose" role="group" aria-label="${c.s('accueil.tableau.aria')}">
-      <div class="app-barre" aria-hidden="true"><span class="em-points"><i></i><i></i><i></i></span><span class="app-marque">${anneauLogo('app-logo')}Manager 360</span><span class="app-recherche">Rechercher une commande, un client…</span></div>
+    <div class="app" data-visuel data-effet="tableau-compose" role="group" aria-label="${c.s('accueil.tableau.aria')}" data-statuts="${[0, 1, 2, 3].map((k) => c.s('accueil.tableau.s' + k)).join('|')}">
+      <div class="app-barre" aria-hidden="true"><span class="em-points"><i></i><i></i><i></i></span><span class="app-marque">${anneauLogo('app-logo')}Manager 360</span><span class="app-recherche">${c.t('accueil.tableau.recherche')}</span></div>
       <div class="app-corps">
         <div class="app-menu" data-piece aria-hidden="true">${S.map((s, i) => html`<span class="${i === 1 ? 'est-actif' : ''}">${icone(s.cle)}<b>${s.court}</b></span>`)}</div>
         <div class="app-principal">
           <div class="app-kpis" aria-hidden="true">
-            ${[['Commandes du jour', 48], ['À préparer', 12], ['Colis prêts', 31], ['Appels du jour', 17]].map(([l, v]) => html`<div class="app-kpi" data-piece><span>${l}</span><strong data-chiffre="${v}">${v}</strong></div>`)}
+            ${[['k1', 48], ['k2', 12], ['k3', 31], ['k4', 17]].map(([l, v]) => html`<div class="app-kpi" data-piece><span>${c.t('accueil.tableau.' + l)}</span><strong data-chiffre="${v}">${v}</strong></div>`)}
           </div>
           <div class="app-graphe" data-piece aria-hidden="true">
-            <p>Commandes de la semaine</p>
+            <p>${c.t('accueil.tableau.semaine')}</p>
             <svg viewBox="0 0 400 120" preserveAspectRatio="none"><path class="app-aire" d="M0 92 L57 80 L114 86 L171 58 L228 64 L285 34 L342 42 L400 20 L400 120 L0 120 Z"/><path class="app-ligne" pathLength="1" d="M0 92 L57 80 L114 86 L171 58 L228 64 L285 34 L342 42 L400 20"/></svg>
           </div>
           <div class="app-table" data-piece>
             <p>${c.t('accueil.tableau.recentes')}</p>
-            ${[['1046', 0], ['1045', 1], ['1044', 2], ['1043', 3]].map(([n, k]) => html`<button type="button" class="app-rangee" data-statut="${k}"><b>N° ${n}</b><span class="visuellement-cache">${c.t('accueil.tableau.avancer', { n })} </span><span class="app-statut" data-statut-texte>${['Payée', 'En préparation', 'Emballée', 'Expédiée'][k]}</span></button>`)}
+            ${[['1046', 0], ['1045', 1], ['1044', 2], ['1043', 3]].map(([n, k]) => html`<button type="button" class="app-rangee" data-statut="${k}"><b>${c.t('commun.numero', { n })}</b><span class="visuellement-cache">${c.t('accueil.tableau.avancer', { n })} </span><span class="app-statut" data-statut-texte>${c.t('accueil.tableau.s' + k)}</span></button>`)}
             <p class="app-aide">${c.t('accueil.tableau.aide')}</p>
           </div>
         </div>
@@ -159,7 +159,7 @@ export default (c) => {
 </section>
 
 <section class="fin sombre" id="fin">
-  ${c.media({ nom: 'grok/accueil-final', alt: 'Un colis fermé seul sur un convoyeur à rouleaux, éclairé de cyan', classe: 'fin-fond', sizes: '100vw', cadrageMobile: '66% 50%', attrs: 'data-fx="zoom" data-fx-force="10"' })}
+  ${c.media({ nom: 'grok/accueil-final', alt: c.s('accueil.alts.fin'), classe: 'fin-fond', sizes: '100vw', cadrageMobile: '66% 50%', attrs: 'data-fx="zoom" data-fx-force="10"' })}
   <div class="conteneur fin-grille">
     <div class="fin-texte">
       <p class="surtitre" data-anime>${c.t('accueil.composer.surtitre')}</p>
@@ -192,7 +192,7 @@ export function anneauComposer(c, S, { aide = true } = {}) {
       ${S.map((s, i) => html`<path class="ca-segment est-choisi" data-segment="${s.cle}" d="${arc(i)}"/>`)}
     </svg>
     ${S.map((s, i) => { const p = place(i); return html`<button type="button" class="ca-bouton" style="left:${p.x}%;top:${p.y}%" data-systeme="${s.cle}" aria-pressed="true" aria-label="${s.nom}" title="${s.nom}">${icone(s.cle)}</button>`; })}
-    <p class="ca-centre" aria-live="polite"><strong data-composer-n>6</strong><span data-composer-texte data-gabarit="${c.s('accueil.composer.compte')}" data-aucun="${c.s('accueil.composer.aucun')}">${c.s('accueil.composer.compte').replace('{n}', '6')}</span></p>
+    <p class="ca-centre" aria-live="polite"><strong data-composer-n>6</strong><span data-composer-texte data-gabarit="${c.s('accueil.composer.compte')}" data-un="${c.s('accueil.composer.compteUn')}" data-aucun="${c.s('accueil.composer.aucun')}">${c.s('accueil.composer.compte').replace('{n}', '6')}</span></p>
   </div>
   <p class="ca-liste" data-composer-liste>${S.map((s) => s.court).join(' · ')}</p>
   ${aide ? html`<p class="ca-aide">${c.t('accueil.composer.aide')}</p>` : ''}

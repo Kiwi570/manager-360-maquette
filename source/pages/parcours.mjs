@@ -10,7 +10,7 @@ export default (c) => {
   const sys = (cle) => S.find((s) => s.cle === cle);
   return html`
 <section class="par-tete sombre" id="debut">
-  ${c.media({ nom: 'grok/parcours-ouverture', alt: 'Un colis fraîchement fermé sur la table d’emballage, une étiquette vierge, un scanner à côté', classe: 'par-fond', priorite: true, sizes: '100vw', attrs: 'data-iris-centre' })}
+  ${c.media({ nom: 'grok/parcours-ouverture', alt: c.s('parcours.alts.ouverture'), classe: 'par-fond', priorite: true, sizes: '100vw', attrs: 'data-iris-centre' })}
   <div class="conteneur par-tete-contenu">
     <p class="surtitre ouv-apparait" data-anime="gsap">${c.t('parcours.tete.surtitre')}</p>
     <h1 class="ouv-titre" data-anime="gsap"><span class="ligne-masque"><span class="ouv-ligne">${c.t('parcours.tete.titre1')}</span></span><span class="ligne-masque"><span class="ouv-ligne"><em>${c.t('parcours.tete.titre2')}</em></span></span></h1>
@@ -41,7 +41,7 @@ export default (c) => {
       ${E.map((e, i) => html`<section class="chapitre${i % 2 ? ' chapitre--inverse' : ''}" id="etape-${e.n}">
         <div class="chapitre-visuel">
           ${c.media({ nom: e.image, alt: e.alt, classe: 'chapitre-photo', sizes: '(max-width: 900px) 92vw, 40vw', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
-          ${ecran(e.systeme, 'mini')}
+          ${ecran(c, e.systeme, 'mini')}
         </div>
         <div class="chapitre-texte">
           <p class="chapitre-num" data-anime>${c.t('parcours.etape', { n: e.n })}</p>
@@ -56,7 +56,7 @@ export default (c) => {
 </div>
 
 <section class="fin sombre par-fin" id="fin">
-  ${c.media({ nom: 'grok/accueil-entrepot', alt: 'Allée d’entrepôt vue d’en bas, un trait de lumière cyan au sol', classe: 'fin-fond', sizes: '100vw', attrs: 'data-fx="zoom" data-fx-force="12"' })}
+  ${c.media({ nom: 'grok/accueil-entrepot', alt: c.s('parcours.alts.fin'), classe: 'fin-fond', sizes: '100vw', attrs: 'data-fx="zoom" data-fx-force="12"' })}
   <div class="conteneur fin-contenu">
     <h2 class="titre-final" data-anime="lignes">${c.t('parcours.fin.titre1')} <em>${c.t('parcours.fin.titre2')}</em></h2>
     <p data-anime>${c.t('parcours.fin.texte')}</p>

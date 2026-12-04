@@ -2,49 +2,121 @@
   {
     "n": 1,
     "systeme": "site",
-    "titre": "Le client commande",
-    "texte": "Il trouve le produit, remplit son panier, indique la livraison et paie : commande terminée.",
+    "titre": {
+      "fr": "Le client commande",
+      "en": "The customer orders",
+      "he": "הלקוח מזמין"
+    },
+    "texte": {
+      "fr": "Il trouve le produit, remplit son panier, indique la livraison et paie : commande terminée.",
+      "en": "They find the product, fill the cart, enter delivery details and pay: order complete.",
+      "he": "הוא מוצא את המוצר, ממלא את הסל, מוסיף פרטי משלוח ומשלם: ההזמנה הושלמה."
+    },
     "image": "grok/parcours-commande",
-    "alt": "Le soir, un client passe commande sur son téléphone depuis son canapé"
+    "alt": {
+      "fr": "Le soir, un client passe commande sur son téléphone depuis son canapé",
+      "en": "In the evening, a customer places an order on his phone from the sofa",
+      "he": "בערב, לקוח מבצע הזמנה בטלפון מהספה"
+    }
   },
   {
     "n": 2,
     "systeme": "erp",
-    "titre": "La commande entre dans l'ERP",
-    "texte": "Elle rejoint la gestion de l'entreprise et ses données, au même endroit que le reste de l'activité.",
+    "titre": {
+      "fr": "La commande entre dans l'ERP",
+      "en": "The order enters the ERP",
+      "he": "ההזמנה נכנסת ל־ERP"
+    },
+    "texte": {
+      "fr": "Elle rejoint la gestion de l'entreprise et ses données, au même endroit que le reste de l'activité.",
+      "en": "It joins the management of the business and its data, in the same place as the rest of the activity.",
+      "he": "היא מצטרפת לניהול העסק והנתונים שלו, באותו מקום עם כל שאר הפעילות."
+    },
     "image": "grok/parcours-erp",
-    "alt": "Un gestionnaire, de dos, devant deux écrans près du stock et d'un chariot de colis"
+    "alt": {
+      "fr": "Un gestionnaire, de dos, devant deux écrans près du stock et d'un chariot de colis",
+      "en": "A manager, seen from behind, in front of two screens near the stock and a trolley of parcels",
+      "he": "מנהל, מגבו, מול שני מסכים ליד המלאי ועגלת חבילות"
+    }
   },
   {
     "n": 3,
     "systeme": "applis",
-    "titre": "L'équipe la reçoit",
-    "texte": "La commande arrive dans l'appli de préparation, prête à être traitée.",
+    "titre": {
+      "fr": "L'équipe la reçoit",
+      "en": "The team receives it",
+      "he": "הצוות מקבל אותה"
+    },
+    "texte": {
+      "fr": "La commande arrive dans l'appli de préparation, prête à être traitée.",
+      "en": "The order arrives in the picking app, ready to be handled.",
+      "he": "ההזמנה מגיעה לאפליקציית הליקוט, מוכנה לטיפול."
+    },
     "image": "grok/parcours-equipe",
-    "alt": "Un préparateur, de dos, attrape un carton en hauteur dans une allée du stock, un téléphone au bras"
+    "alt": {
+      "fr": "Un préparateur, de dos, attrape un carton en hauteur dans une allée du stock, un téléphone au bras",
+      "en": "A picker, seen from behind, reaches for a box on a high shelf in a stock aisle, a phone strapped to his arm",
+      "he": "מלקט, מגבו, מושיט יד לקרטון במדף גבוה במעבר המלאי, טלפון על הזרוע"
+    }
   },
   {
     "n": 4,
     "systeme": "preparation",
-    "titre": "On scanne, on emballe",
-    "texte": "Chaque article est scanné, puis la commande est emballée.",
+    "titre": {
+      "fr": "On scanne, on emballe",
+      "en": "Scan, then pack",
+      "he": "סורקים, אורזים"
+    },
+    "texte": {
+      "fr": "Chaque article est scanné, puis la commande est emballée.",
+      "en": "Each item is scanned, then the order is packed.",
+      "he": "כל פריט נסרק, ואז ההזמנה נארזת."
+    },
     "image": "grok/parcours-scan",
-    "alt": "Vue du dessus : deux mains ferment un carton au ruban adhésif, un scanner à côté"
+    "alt": {
+      "fr": "Vue du dessus : deux mains ferment un carton au ruban adhésif, un scanner à côté",
+      "en": "Top view: two hands seal a box with tape, a scanner beside it",
+      "he": "מבט מלמעלה: שתי ידיים סוגרות קרטון בסרט הדבקה, סורק לצידו"
+    }
   },
   {
     "n": 5,
     "systeme": "applis",
-    "titre": "Le client est tenu au courant",
-    "texte": "Les mises à jour de sa commande lui parviennent par l'application.",
+    "titre": {
+      "fr": "Le client est tenu au courant",
+      "en": "The customer stays informed",
+      "he": "הלקוח מעודכן"
+    },
+    "texte": {
+      "fr": "Les mises à jour de sa commande lui parviennent par l'application.",
+      "en": "Updates on the order reach them through the app.",
+      "he": "העדכונים על ההזמנה מגיעים אליו דרך האפליקציה."
+    },
     "image": "grok/parcours-livraison",
-    "alt": "Un colis posé sur le paillasson, juste derrière la porte d'entrée ouverte"
+    "alt": {
+      "fr": "Un colis posé sur le paillasson, juste derrière la porte d'entrée ouverte",
+      "en": "A parcel on the doormat, just behind the open front door",
+      "he": "חבילה על שטיח הכניסה, ממש מאחורי הדלת הפתוחה"
+    }
   },
   {
     "n": 6,
     "systeme": "standard",
-    "titre": "Il appelle ? Tout est relié.",
-    "texte": "Le standard dirige l'appel vers le bon service, et le CRM garde le fil de la relation.",
+    "titre": {
+      "fr": "Il appelle ? Tout est relié.",
+      "en": "They call? It's all connected.",
+      "he": "הוא מתקשר? הכול מחובר."
+    },
+    "texte": {
+      "fr": "Le standard dirige l'appel vers le bon service, et le CRM garde le fil de la relation.",
+      "en": "The phone system routes the call to the right department, and the CRM keeps the thread of the relationship.",
+      "he": "המרכזיה מנתבת את השיחה למחלקה הנכונה, וה־CRM שומר על רצף הקשר."
+    },
     "image": "grok/parcours-appel",
-    "alt": "Un conseiller, de dos, avec son casque, face à une fenêtre aux lumières de la ville"
+    "alt": {
+      "fr": "Un conseiller, de dos, avec son casque, face à une fenêtre aux lumières de la ville",
+      "en": "A customer adviser, seen from behind, wearing a headset, facing a window with city lights",
+      "he": "נציג שירות, מגבו, עם אוזניות, מול חלון עם אורות העיר"
+    }
   }
 ]

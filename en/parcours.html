@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en" data-v="3">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The journey of an order in Manager 360</title>
+<meta name="description" content="From the cart to customer service: an order travels through the six systems of Manager 360, step by step.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://manager-360-maquette.vercel.app/en/parcours">
+<link rel="alternate" hreflang="fr" href="https://manager-360-maquette.vercel.app/parcours">
+<link rel="alternate" hreflang="en" href="https://manager-360-maquette.vercel.app/en/parcours">
+<link rel="alternate" hreflang="he" href="https://manager-360-maquette.vercel.app/he/parcours">
+<link rel="alternate" hreflang="x-default" href="https://manager-360-maquette.vercel.app/parcours">
+<style>:root{--fond:#06163a;--texte:#ffffff;--voile-fond:#06163a;--ouverture-fond:#06163a;--menu-fond:#06163a}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/rubik-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/heebo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=3">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
+<link rel="modulepreload" href="/assets/js/site.js?v=3">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=3"></script>
+<meta name="theme-color" content="#06163a">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Manager 360">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="The journey of an order in Manager 360">
+<meta property="og:description" content="From the cart to customer service: an order travels through the six systems of Manager 360, step by step.">
+<meta property="og:url" content="https://manager-360-maquette.vercel.app/en/parcours">
+<meta property="og:image" content="https://manager-360-maquette.vercel.app/assets/partage/parcours-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The journey of an order in Manager 360">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Manager 360","applicationCategory":"BusinessApplication","description":"Commerce site and complementary systems: online store, ERP, customer and picking apps, order picking, VoIP phone system, CRM and customer service. One system for the whole business.","url":"https://manager-360.com/","inLanguage":"en"}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>An order&#39;s journey</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-anneau" data-ouverture-objet><svg class="ouverture-svg" viewBox="0 0 120 120" aria-hidden="true"><path class="arc arc-haut" d="M25 42a40 40 0 0 1 68-16" fill="none" stroke="#1687ed" stroke-width="10" stroke-linecap="round"/><path class="arc arc-bas" d="M95 78a40 40 0 0 1-68 16" fill="none" stroke="#21c7ed" stroke-width="10" stroke-linecap="round"/><path class="pointe pointe-haut" d="m87 18 9 9-13 2" fill="none" stroke="#1687ed" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path class="pointe pointe-bas" d="m33 102-9-9 13-2" fill="none" stroke="#21c7ed" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="ouverture-degres"><span data-degres>0</span>°</span></div>
+  <p class="ouverture-nom">Manager 360</p>
+  <p class="ouverture-ligne">One system for the whole business</p>
+</div>
+<a class="evitement" href="#contenu">Skip to content</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/en" aria-label="Manager 360, Home" data-libelle="Home">
+      <img src="/assets/images/logo-clair.svg" alt="" width="40" height="40"><span>Manager 360</span>
+    </a>
+    <nav data-nav aria-label="Main navigation">
+      <ul><li><a href="/en/systemes" data-libelle="The six systems">The six systems</a></li><li><a href="/en/parcours" data-libelle="An order&#39;s journey" aria-current="page">An order&#39;s journey</a></li><li><a href="/en/demonstration" data-libelle="Demo">Demo</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <details class="langues" data-langues>
+        <summary><svg class="icone-globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.8 3.9 9s-1.3 6.2-3.9 9c-2.6-2.8-3.9-5.8-3.9-9S9.4 5.8 12 3Z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span aria-hidden="true">EN</span><span class="visuellement-cache">Language : English</span></summary>
+        <ul><li><a href="/parcours" hreflang="fr" lang="fr" data-langue="fr" data-libelle="Français">Français</a></li><li><a href="/en/parcours" hreflang="en" lang="en" data-langue="en" data-libelle="English" aria-current="true">English</a></li><li><a href="/he/parcours" hreflang="he" lang="he" data-langue="he" data-libelle="עברית">עברית</a></li></ul>
+      </details>
+      <a class="lien-connexion entete-connexion" href="https://manager-360.com/" target="_blank" rel="noopener" data-service-reel aria-label="Log in to Manager 360 (new tab)">Log in<svg class="fleche-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a class="bouton" href="/en/demonstration" data-libelle="Demo">Book a demo</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Close"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Close</a></p>
+  <ul><li style="--i:0"><a href="/en" class="menu-lien" data-libelle="Home">Home</a></li><li style="--i:1"><a href="/en/systemes" class="menu-lien" data-libelle="The six systems">The six systems</a></li><li style="--i:2"><a href="/en/parcours" class="menu-lien" data-libelle="An order&#39;s journey" aria-current="page">An order&#39;s journey</a></li><li style="--i:3"><a href="/en/demonstration" class="menu-lien" data-libelle="Demo">Demo</a></li></ul>
+  <p class="menu-actions"><a href="/en/demonstration" class="bouton" data-libelle="Demo">Book a demo</a><a class="bouton bouton--contour" href="https://manager-360.com/" target="_blank" rel="noopener" data-service-reel aria-label="Log in to Manager 360 (new tab)">Log in<svg class="fleche-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+  <nav class="menu-langues" aria-label="Language"><a href="/parcours" hreflang="fr" lang="fr" data-langue="fr" data-libelle="Français">Français</a><a href="/en/parcours" hreflang="en" lang="en" data-langue="en" data-libelle="English" aria-current="true">English</a><a href="/he/parcours" hreflang="he" lang="he" data-langue="he" data-libelle="עברית">עברית</a></nav>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="par-tete sombre" id="debut">
+  <figure class="media par-fond" data-grok data-iris-centre style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/parcours-ouverture-mobile-640.webp 640w, /assets/images/grok/parcours-ouverture-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/parcours-ouverture-1280.webp" srcset="/assets/images/grok/parcours-ouverture-640.webp 640w, /assets/images/grok/parcours-ouverture-1280.webp 1280w, /assets/images/grok/parcours-ouverture-1920.webp 1920w" sizes="100vw" alt="A freshly sealed parcel on the packing table, a blank label, a scanner beside it" width="1280" height="853" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">AI-generated image</figcaption>
+</figure>
+  <div class="conteneur par-tete-contenu">
+    <p class="surtitre ouv-apparait" data-anime="gsap">An order&#39;s journey</p>
+    <h1 class="ouv-titre" data-anime="gsap"><span class="ligne-masque"><span class="ouv-ligne">From the click</span></span><span class="ligne-masque"><span class="ouv-ligne"><em>to the customer.</em></span></span></h1>
+    <p class="par-intro ouv-apparait" data-anime="gsap">An order travels through the systems of Manager 360. Here is its journey, step by step.</p>
+    <p class="par-info ouv-apparait" data-anime="gsap" data-info-cle>6 steps, from the order to customer service</p>
+    <p class="par-actions ouv-apparait" data-anime="gsap"><a href="/en/demonstration" class="bouton" data-libelle="Demo" data-action-principale data-survol="magnetique">Book a demo</a><button type="button" class="bouton bouton--contour" data-par-lancer data-libelle-lancer="Start the order" data-libelle-rejouer="Start again"><svg class="icone-lecture" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></svg><span data-libelle-bouton>Start the order</span></button></p>
+  </div>
+  <div class="conteneur par-ligne-cadre">
+    <div class="par-ligne-rail" data-effet="ligne-commande">
+      <ol class="par-ligne" aria-label="The six steps of an order&#39;s journey" data-anime="cascade">
+        <li><a href="#etape-1" data-sans-transition><span class="par-ligne-point">1</span><span class="par-ligne-nom">Online store</span></a></li><li><a href="#etape-2" data-sans-transition><span class="par-ligne-point">2</span><span class="par-ligne-nom">ERP</span></a></li><li><a href="#etape-3" data-sans-transition><span class="par-ligne-point">3</span><span class="par-ligne-nom">Apps</span></a></li><li><a href="#etape-4" data-sans-transition><span class="par-ligne-point">4</span><span class="par-ligne-nom">Picking</span></a></li><li><a href="#etape-5" data-sans-transition><span class="par-ligne-point">5</span><span class="par-ligne-nom">Apps</span></a></li><li><a href="#etape-6" data-sans-transition><span class="par-ligne-point">6</span><span class="par-ligne-nom">Phone system</span></a></li>
+      </ol>
+      <span class="par-ligne-colis" aria-hidden="true"></span>
+    </div>
+  </div>
+</section>
+<div class="par-corps clair" data-section>
+  <div class="conteneur par-corps-grille">
+    <aside class="par-sommaire" data-sommaire aria-label="The six steps of an order&#39;s journey">
+      <div class="par-mini" data-effet="anneau-lecture" aria-hidden="true">
+        <svg viewBox="0 0 120 120"><circle class="par-mini-piste" cx="60" cy="60" r="50"/><circle class="par-mini-progres" cx="60" cy="60" r="50" pathLength="1" transform="rotate(-90 60 60)"/></svg>
+        <span class="par-mini-n"><strong data-par-n>1</strong>/6</span>
+      </div>
+      <ul><li><a href="#etape-1" data-sans-transition>1. The customer orders</a></li><li><a href="#etape-2" data-sans-transition>2. The order enters the ERP</a></li><li><a href="#etape-3" data-sans-transition>3. The team receives it</a></li><li><a href="#etape-4" data-sans-transition>4. Scan, then pack</a></li><li><a href="#etape-5" data-sans-transition>5. The customer stays informed</a></li><li><a href="#etape-6" data-sans-transition>6. They call? It&#39;s all connected.</a></li></ul>
+    </aside>
+    <div class="par-chapitres">
+      <section class="chapitre" id="etape-1">
+        <div class="chapitre-visuel">
+          <figure class="media chapitre-photo" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/parcours-commande-1600.webp" srcset="/assets/images/grok/parcours-commande-640.webp 640w, /assets/images/grok/parcours-commande-1168.webp 1168w, /assets/images/grok/parcours-commande-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 40vw" alt="In the evening, a customer places an order on his phone from the sofa" width="1600" height="1000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">AI-generated image</figcaption>
+</figure>
+          <div class="ecran-mini ecran-site ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Online store</span></div>
+  <div class="em-corps em-site">
+    <div class="em-recherche">Search products</div>
+    <div class="em-produits"><span class="em-produit em-p1"><i></i><b>Add</b></span><span class="em-produit em-p2"><i></i><b>Add</b></span><span class="em-produit em-p3"><i></i><b>Add</b></span><span class="em-produit em-p4"><i></i><b>Add</b></span></div>
+    <ul class="em-etapes">
+      <li style="--d:0"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Cart</li><li style="--d:1"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Delivery</li><li style="--d:2"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Payment</li><li class="em-fin" style="--d:3"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Order complete</li>
+    </ul>
+  </div></div>
+        </div>
+        <div class="chapitre-texte">
+          <p class="chapitre-num" data-anime>Step 1</p>
+          <h2 data-anime="lignes">The customer orders</h2>
+          <p data-anime>They find the product, fill the cart, enter delivery details and pay: order complete.</p>
+          <p class="chapitre-sys" data-anime>System: <a href="/en/systemes#site" class="chapitre-badge" data-libelle="The six systems"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h2l2.2 9.2a1 1 0 0 0 1 .8h7.6a1 1 0 0 0 1-.8L19.5 9H7.2" /><circle cx="10" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg>Online store</a></p>
+        </div>
+      </section><section class="chapitre chapitre--inverse" id="etape-2">
+        <div class="chapitre-visuel">
+          <figure class="media chapitre-photo" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/parcours-erp-1600.webp" srcset="/assets/images/grok/parcours-erp-640.webp 640w, /assets/images/grok/parcours-erp-1168.webp 1168w, /assets/images/grok/parcours-erp-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 40vw" alt="A manager, seen from behind, in front of two screens near the stock and a trolley of parcels" width="1600" height="1000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">AI-generated image</figcaption>
+</figure>
+          <div class="ecran-mini ecran-erp ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">ERP · Activity</span></div>
+  <div class="em-corps em-erp">
+    <div class="em-kpi"><span>Orders</span><strong>128</strong></div>
+    <div class="em-kpi"><span>Customers</span><strong>342</strong></div>
+    <div class="em-barres"><span style="--h:38%;--d:0"><i></i><em>Mon</em></span><span style="--h:62%;--d:1"><i></i><em>Tue</em></span><span style="--h:48%;--d:2"><i></i><em>Wed</em></span><span style="--h:80%;--d:3"><i></i><em>Thu</em></span><span style="--h:70%;--d:4"><i></i><em>Fri</em></span></div>
+  </div></div>
+        </div>
+        <div class="chapitre-texte">
+          <p class="chapitre-num" data-anime>Step 2</p>
+          <h2 data-anime="lignes">The order enters the ERP</h2>
+          <p data-anime>It joins the management of the business and its data, in the same place as the rest of the activity.</p>
+          <p class="chapitre-sys" data-anime>System: <a href="/en/systemes#erp" class="chapitre-badge" data-libelle="The six systems"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg>ERP</a></p>
+        </div>
+      </section><section class="chapitre" id="etape-3">
+        <div class="chapitre-visuel">
+          <figure class="media chapitre-photo" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/parcours-equipe-1600.webp" srcset="/assets/images/grok/parcours-equipe-640.webp 640w, /assets/images/grok/parcours-equipe-1168.webp 1168w, /assets/images/grok/parcours-equipe-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 40vw" alt="A picker, seen from behind, reaches for a box on a high shelf in a stock aisle, a phone strapped to his arm" width="1600" height="1000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">AI-generated image</figcaption>
+</figure>
+          <div class="ecran-mini ecran-applis ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">App · Orders</span></div>
+  <div class="em-corps em-applis">
+    <div class="em-ligne" style="--d:0"><b>#1042</b><span>3 items</span><em>To pick</em></div><div class="em-ligne" style="--d:1"><b>#1043</b><span>1 item</span><em>To pick</em></div><div class="em-ligne em-ligne--maj" style="--d:2"><b>#1041</b><span>2 items</span><em>Update sent</em></div>
+  </div></div>
+        </div>
+        <div class="chapitre-texte">
+          <p class="chapitre-num" data-anime>Step 3</p>
+          <h2 data-anime="lignes">The team receives it</h2>
+          <p data-anime>The order arrives in the picking app, ready to be handled.</p>
+          <p class="chapitre-sys" data-anime>System: <a href="/en/systemes#applis" class="chapitre-badge" data-libelle="The six systems"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10.5 18h3"/><path d="M10 8h4M10 11h4"/></svg>Customer and picking apps</a></p>
+        </div>
+      </section><section class="chapitre chapitre--inverse" id="etape-4">
+        <div class="chapitre-visuel">
+          <figure class="media chapitre-photo" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/parcours-scan-1600.webp" srcset="/assets/images/grok/parcours-scan-640.webp 640w, /assets/images/grok/parcours-scan-1168.webp 1168w, /assets/images/grok/parcours-scan-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 40vw" alt="Top view: two hands seal a box with tape, a scanner beside it" width="1600" height="1000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">AI-generated image</figcaption>
+</figure>
+          <div class="ecran-mini ecran-preparation ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Picking · #1042</span></div>
+  <div class="em-corps em-prepa">
+    <div class="em-carton"><span class="em-code" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="em-laser" aria-hidden="true"></span></div>
+    <ul class="em-etapes">
+      <li style="--d:0"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Item scanned</li><li style="--d:1"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Order complete</li><li class="em-fin" style="--d:2"><svg class="em-ok" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Parcel packed</li>
+    </ul>
+  </div></div>
+        </div>
+        <div class="chapitre-texte">
+          <p class="chapitre-num" data-anime>Step 4</p>
+          <h2 data-anime="lignes">Scan, then pack</h2>
+          <p data-anime>Each item is scanned, then the order is packed.</p>
+          <p class="chapitre-sys" data-anime>System: <a href="/en/systemes#preparation" class="chapitre-badge" data-libelle="The six systems"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6v12M7 6v12M10 6v12M14 6v12M16.5 6v12M20 6v12"/></svg>Order picking</a></p>
+        </div>
+      </section><section class="chapitre" id="etape-5">
+        <div class="chapitre-visuel">
+          <figure class="media chapitre-photo" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/parcours-livraison-1600.webp" srcset="/assets/images/grok/parcours-livraison-640.webp 640w, /assets/images/grok/parcours-livraison-1168.webp 1168w, /assets/images/grok/parcours-livraison-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 40vw" alt="A parcel on the doormat, just behind the open front door" width="1600" height="1000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">AI-generated image</figcaption>
+</figure>
+          <div class="ecran-mini ecran-applis ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">App · Orders</span></div>
+  <div class="em-corps em-applis">
+    <div class="em-ligne" style="--d:0"><b>#1042</b><span>3 items</span><em>To pick</em></div><div class="em-ligne" style="--d:1"><b>#1043</b><span>1 item</span><em>To pick</em></div><div class="em-ligne em-ligne--maj" style="--d:2"><b>#1041</b><span>2 items</span><em>Update sent</em></div>
+  </div></div>
+        </div>
+        <div class="chapitre-texte">
+          <p class="chapitre-num" data-anime>Step 5</p>
+          <h2 data-anime="lignes">The customer stays informed</h2>
+          <p data-anime>Updates on the order reach them through the app.</p>
+          <p class="chapitre-sys" data-anime>System: <a href="/en/systemes#applis" class="chapitre-badge" data-libelle="The six systems"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10.5 18h3"/><path d="M10 8h4M10 11h4"/></svg>Customer and picking apps</a></p>
+        </div>
+      </section><section class="chapitre chapitre--inverse" id="etape-6">
+        <div class="chapitre-visuel">
+          <figure class="media chapitre-photo" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/parcours-appel-1600.webp" srcset="/assets/images/grok/parcours-appel-640.webp 640w, /assets/images/grok/parcours-appel-1168.webp 1168w, /assets/images/grok/parcours-appel-1600.webp 1600w" sizes="(max-width: 900px) 92vw, 40vw" alt="A customer adviser, seen from behind, wearing a headset, facing a window with city lights" width="1600" height="1000" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">AI-generated image</figcaption>
+</figure>
+          <div class="ecran-mini ecran-standard ecran--mini" data-ecran data-visuel aria-hidden="true"><div class="em-barre"><span class="em-points" aria-hidden="true"><i></i><i></i><i></i></span><span class="em-titre">Phone system · Incoming call</span></div>
+  <div class="em-corps em-standard">
+    <div class="em-appel"><span class="em-onde" aria-hidden="true"></span><svg class="em-appel-icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13v-1a7 7 0 0 1 14 0v1"/><rect x="3.5" y="13" width="4" height="6" rx="1.5"/><rect x="16.5" y="13" width="4" height="6" rx="1.5"/><path d="M18.5 19a3 3 0 0 1-3 2.5h-2"/></svg><b>Incoming call</b></div>
+    <svg class="em-routes" viewBox="0 0 120 60" preserveAspectRatio="none" aria-hidden="true"><path class="em-route" d="M2 30 C 40 30, 60 12, 118 12"/><path class="em-route em-route--active" d="M2 30 C 40 30, 60 48, 118 48"/></svg>
+    <div class="em-services"><span>Sales</span><span class="em-service--actif">Customer service</span></div>
+  </div></div>
+        </div>
+        <div class="chapitre-texte">
+          <p class="chapitre-num" data-anime>Step 6</p>
+          <h2 data-anime="lignes">They call? It&#39;s all connected.</h2>
+          <p data-anime>The phone system routes the call to the right department, and the CRM keeps the thread of the relationship.</p>
+          <p class="chapitre-sys" data-anime>System: <a href="/en/systemes#standard" class="chapitre-badge" data-libelle="The six systems"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13v-1a7 7 0 0 1 14 0v1"/><rect x="3.5" y="13" width="4" height="6" rx="1.5"/><rect x="16.5" y="13" width="4" height="6" rx="1.5"/><path d="M18.5 19a3 3 0 0 1-3 2.5h-2"/></svg>Phone system (VoIP)</a> <a href="/en/systemes#crm" class="chapitre-badge" data-libelle="The six systems"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg>CRM and customer service</a></p>
+        </div>
+      </section>
+      <p class="note-illustratif">Illustrative screen · fictitious data</p>
+    </div>
+  </div>
+</div>
+<section class="fin sombre par-fin" id="fin">
+  <figure class="media fin-fond" data-grok data-fx="zoom" data-fx-force="12" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accueil-entrepot-mobile-640.webp 640w" sizes="100vw">
+    <img src="/assets/images/grok/accueil-entrepot-1280.webp" srcset="/assets/images/grok/accueil-entrepot-640.webp 640w, /assets/images/grok/accueil-entrepot-1280.webp 1280w, /assets/images/grok/accueil-entrepot-1920.webp 1920w, /assets/images/grok/accueil-entrepot-2560.webp 2560w" sizes="100vw" alt="A warehouse aisle seen from below, a line of cyan light on the floor" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">AI-generated image</figcaption>
+</figure>
+  <div class="conteneur fin-contenu">
+    <h2 class="titre-final" data-anime="lignes">The round is complete. <em>Now see it for yourself.</em></h2>
+    <p data-anime>A demo of Manager 360, with the systems that matter to you.</p>
+    <p class="fin-actions" data-anime><a href="/en/demonstration" class="bouton" data-libelle="Demo" data-survol="magnetique">Book a demo</a><a href="/en/systemes" class="bouton bouton--contour" data-libelle="The six systems">Back to the six systems</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <p class="pied-logo"><img src="/assets/images/logo-clair.svg" alt="" width="44" height="44"><strong>Manager 360</strong></p>
+      <p>Commerce site and complementary systems: online store, ERP, apps, order picking, phone system and CRM.</p>
+    </div>
+    <nav aria-label="Site map">
+      <p><strong>Site map</strong></p>
+      <ul><li><a href="/en" data-libelle="Home">Home</a></li><li><a href="/en/systemes" data-libelle="The six systems">The six systems</a></li><li><a href="/en/parcours" data-libelle="An order&#39;s journey" aria-current="page">An order&#39;s journey</a></li><li><a href="/en/demonstration" data-libelle="Demo">Demo</a></li></ul>
+    </nav>
+    <nav aria-label="The six systems">
+      <p><strong>The six systems</strong></p>
+      <ul class="pied-systemes"><li><a href="/en/systemes#site" data-libelle="The six systems">Online store</a></li><li><a href="/en/systemes#erp" data-libelle="The six systems">ERP</a></li><li><a href="/en/systemes#applis" data-libelle="The six systems">Apps</a></li><li><a href="/en/systemes#preparation" data-libelle="The six systems">Picking</a></li><li><a href="/en/systemes#standard" data-libelle="The six systems">Phone system</a></li><li><a href="/en/systemes#crm" data-libelle="The six systems">CRM</a></li></ul>
+    </nav>
+    <div>
+      <p><strong>Information</strong></p>
+      <ul>
+        <li><a class="lien-connexion" href="https://manager-360.com/" target="_blank" rel="noopener" data-service-reel aria-label="Log in to Manager 360 (new tab)">Log in<svg class="fleche-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+        <li><a href="#haut" data-sans-transition>Back to top</a></li>
+        <li class="pied-mention">Legal notice: to be completed</li>
+        <li class="pied-mention">Privacy policy: to be completed</li>
+        <li class="pied-langues" aria-label="Language"><a href="/parcours" hreflang="fr" lang="fr" data-langue="fr" data-libelle="Français">Français</a><a href="/en/parcours" hreflang="en" lang="en" data-langue="en" data-libelle="English" aria-current="true">English</a><a href="/he/parcours" hreflang="he" lang="he" data-langue="he" data-libelle="עברית">עברית</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Presentation mock-up: the screens shown are illustrations, and their data is fictitious.</p><p>© Manager 360</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="https://manager-360.com/" target="_blank" rel="noopener" data-service-reel aria-label="Log in to Manager 360 (new tab)">Log in<svg class="fleche-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  <a class="bouton" href="/en/demonstration" data-libelle="Demo">Book a demo</a>
+</div>
+</body>
+</html>

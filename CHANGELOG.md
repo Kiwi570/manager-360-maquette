@@ -1,5 +1,13 @@
 # Journal des versions · Manager 360
 
+## v3 · 4 décembre 2026
+
+- **Trois langues** : français (adresse principale), anglais (`/en`) et hébreu (`/he`). Même maquette, mêmes animations, toutes les pages sauf la 404.
+- **Hébreu de droite à gauche** : mise en page retournée (grilles, en-tête, menu, cartes, console, ligne du parcours dont le colis part de la droite), voiles des photos et flèches inversés, polices Rubik et Heebo en version hébraïque. Les mots du site actuel sont repris tels quels (« מערכת אחת לכל הפעילות », « לתיאום הדגמה », « כניסה למערכת », noms des six systèmes, « חיפוש מוצרים », « סל הקניות », « הזמנה הושלמה »).
+- **Choix de la langue** : petit menu dans l'en-tête, liens dans le menu du téléphone et le pied de page ; le choix est mémorisé.
+- Tous les textes sont désormais dans les fichiers de langue, y compris ceux des écrans illustratifs, du tableau de bord, des textes alternatifs et des messages du formulaire.
+- Images de partage dans les trois langues ; données structurées traduites.
+
 ## v2 · 3 décembre 2026
 
 D'après l'audit d'expérience (accueil trop long, peu de choses à toucher, pages intérieures en longues listes). Même direction, mêmes textes du site, même périmètre.

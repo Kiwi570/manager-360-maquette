@@ -1,4 +1,4 @@
-/* Page 404 : l'anneau du logo qui tourne sur lui-même, un tour de trop. Une seule version (français). */
+/* Page 404 : l'anneau du logo qui tourne sur lui-même, un tour de trop. Une seule version (français, servie par Vercel pour toute adresse inconnue), avec un lien vers l'accueil en anglais et en hébreu. */
 import { html } from '../../outils/gabarit.mjs';
 import { anneauLogo } from '../gabarits/commun.mjs';
 
@@ -13,6 +13,7 @@ export default (c) => html`
       <p data-anime data-info-cle>${c.t('introuvable.texte')}</p>
       <p class="introuvable-actions" data-anime>${c.lien('accueil', { classe: 'bouton', texte: c.t('introuvable.retour'), attrs: 'data-action-principale' })}${c.lien('systemes', { classe: 'bouton bouton--contour' })}</p>
       <p class="hero-info" data-anime>${c.lien('parcours', { classe: 'lien-fleche' })}</p>
+      <p class="introuvable-langues" data-anime data-typo-ignorer>${['en', 'he'].map((l) => html`<a href="/${l}" hreflang="${l}" lang="${l}" data-langue="${l}" data-libelle="${c.s('introuvable.langues.' + l)}">${c.t('introuvable.langues.' + l)}</a>`)}</p>
     </div>
   </div>
 </section>

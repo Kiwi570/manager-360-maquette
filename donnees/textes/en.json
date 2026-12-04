@@ -1,0 +1,322 @@
+{
+  "commun": {
+    "navigation": "Main navigation",
+    "menu": "Menu",
+    "fermer": "Close",
+    "langueAutre": "Other language",
+    "actionEntete": "Book a demo",
+    "actionCourte": "Demo",
+    "connexion": "Log in",
+    "connexionAria": "Log in to Manager 360 (new tab)",
+    "dejaClient": "Already a customer?",
+    "sommaire": "Site map",
+    "confort": "Information",
+    "retourHaut": "Back to top",
+    "mentions": "Legal notice: to be completed",
+    "confidentialite": "Privacy policy: to be completed",
+    "maquette": "Presentation mock-up: the screens shown are illustrations, and their data is fictitious.",
+    "evitement": "Skip to content",
+    "mentionIa": "AI-generated image",
+    "illustratif": "Illustrative screen · fictitious data",
+    "pause": "Pause",
+    "lecture": "Play",
+    "introLigne": "One system for the whole business",
+    "piedTexte": "Commerce site and complementary systems: online store, ERP, apps, order picking, phone system and CRM.",
+    "piedSystemes": "The six systems",
+    "numero": "#{n}",
+    "langue": "Language",
+    "langues": {
+      "fr": "Français",
+      "en": "English",
+      "he": "עברית"
+    },
+    "languesCourt": {
+      "fr": "FR",
+      "en": "EN",
+      "he": "עב"
+    }
+  },
+  "pages": {
+    "404": {
+      "titre": "Page not found: Manager 360",
+      "description": "This page does not exist.",
+      "nav": "Page not found",
+      "partageAlt": "Page not found",
+      "accroche": "Page not found"
+    },
+    "accueil": {
+      "titre": "Manager 360: one system for the whole business",
+      "description": "Online store, ERP, apps, order picking, VoIP phone system and CRM brought together in one system: Manager 360.",
+      "nav": "Home",
+      "partageAlt": "Manager 360: one system for the whole business",
+      "accroche": "One system for the whole business"
+    },
+    "systemes": {
+      "titre": "The six systems of Manager 360",
+      "description": "Online store, ERP, customer and picking apps, order picking, VoIP phone system, CRM: the role of each of the six systems of Manager 360.",
+      "nav": "The six systems",
+      "partageAlt": "The six systems of Manager 360",
+      "accroche": "Six systems, one whole"
+    },
+    "parcours": {
+      "titre": "The journey of an order in Manager 360",
+      "description": "From the cart to customer service: an order travels through the six systems of Manager 360, step by step.",
+      "nav": "An order's journey",
+      "partageAlt": "The journey of an order in Manager 360",
+      "accroche": "From the click to the customer"
+    },
+    "demonstration": {
+      "titre": "Book a demo of Manager 360",
+      "description": "Choose the systems you are interested in and book a demo of Manager 360, in three steps.",
+      "nav": "Demo",
+      "partageAlt": "Book a demo of Manager 360",
+      "accroche": "Book a demo"
+    }
+  },
+  "accueil": {
+    "hero": {
+      "surtitre": "Commerce site and complementary systems",
+      "titre1": "One system",
+      "titre2a": "for",
+      "titre2b": "the whole business.",
+      "texte": "Online store, ERP, apps, order picking, phone system and CRM: Manager 360 brings the six tools of the business together in one system.",
+      "action": "Book a demo",
+      "second": "See the six systems",
+      "info": "6 systems in one",
+      "anneau": "The Manager 360 ring and its six systems: online store, ERP, apps, picking, VoIP phone system and CRM",
+      "voir": "See this system",
+      "aideSouris": "Click a badge, or spin the ring.",
+      "aideDoigt": "Tap a badge, or spin the ring with your finger."
+    },
+    "manifeste": {
+      "surtitre": "The idea",
+      "titre1": "Six tools,",
+      "titre2": "one system.",
+      "texte": "The order arrives on the store. The ERP knows it. The team receives it, scans it, packs it. The customer follows the order. And when they call, the phone system routes them and the CRM keeps the thread."
+    },
+    "systemes": {
+      "surtitre": "The six systems",
+      "titre1": "Each with its own job,",
+      "titre2": "all connected.",
+      "texte": "Together, they cover the whole business, from the storefront to customer service.",
+      "region": "The six systems, a list you can scroll",
+      "glisser": "Swipe to see all six",
+      "survol": "Hover over a card to see the system's screen."
+    },
+    "tour": {
+      "surtitre": "An order's journey",
+      "titre1": "One order,",
+      "titre2": "a full round.",
+      "texte": "Start an order: in eight seconds it goes round the ring, and each step shows the system that takes over. Tap a step to stop there.",
+      "lancer": "Start an order",
+      "rejouer": "Start again",
+      "etape": "Step",
+      "sur": "of 6",
+      "lien": "The journey in detail"
+    },
+    "tableau": {
+      "surtitre": "One screen",
+      "titre1": "The whole business,",
+      "titre2": "in plain sight.",
+      "texte": "A glimpse of what a single system makes possible: orders, picking, calls and customers in the same place.",
+      "aria": "Example dashboard, fictitious data",
+      "recentes": "Recent orders",
+      "avancer": "Move order #{n} forward, status:",
+      "aide": "Click a status: the order moves forward and the figures follow.",
+      "note": "Illustrative example: all the data on this screen is fictitious.",
+      "recherche": "Search an order, a customer…",
+      "k1": "Orders today",
+      "k2": "To pick",
+      "k3": "Parcels ready",
+      "k4": "Calls today",
+      "semaine": "Orders this week",
+      "s0": "Paid",
+      "s1": "Being picked",
+      "s2": "Packed",
+      "s3": "Shipped"
+    },
+    "composer": {
+      "surtitre": "Your choice",
+      "texte": "Tap the systems you are interested in on the ring: the demo will start from your choice.",
+      "compte": "{n} systems out of 6",
+      "aucun": "No system chosen",
+      "action": "Book a demo with this choice",
+      "aide": "Tap an icon to remove or add a system.",
+      "compteUn": "1 system out of 6"
+    },
+    "fin": {
+      "titre1": "Let's see it",
+      "titre2": "on your business."
+    },
+    "alts": {
+      "hero": "An order-picking warehouse at night, aisles of shelving lit in blue",
+      "fin": "A closed parcel alone on a roller conveyor, lit in cyan"
+    }
+  },
+  "systemes": {
+    "tete": {
+      "surtitre": "The six systems",
+      "titre1": "Six systems.",
+      "titre2": "One whole.",
+      "texte": "Each has its own job, and all of them live in Manager 360. Choose a tab: the console shows the system, its screen and its place in an order's journey.",
+      "action": "Book a demo",
+      "index": "The six systems"
+    },
+    "role": "Its role",
+    "dansLeTour": "In an order's journey: step {n}",
+    "demo": "A demo with this system",
+    "suite": {
+      "titre1": "And together,",
+      "titre2": "what does it look like?",
+      "texte": "Follow an order from start to finish: from the cart to customer service.",
+      "action": "See an order's journey"
+    },
+    "suivant": "Next system",
+    "alts": {
+      "ouverture": "An open space where the office meets the stock: screens, shelving and a packing table"
+    }
+  },
+  "parcours": {
+    "tete": {
+      "surtitre": "An order's journey",
+      "titre1": "From the click",
+      "titre2": "to the customer.",
+      "texte": "An order travels through the systems of Manager 360. Here is its journey, step by step.",
+      "action": "Book a demo",
+      "info": "6 steps, from the order to customer service",
+      "ligne": "The six steps of an order's journey",
+      "lancer": "Start the order",
+      "relancer": "Start again"
+    },
+    "etape": "Step {n}",
+    "systeme": "System: ",
+    "progres": "Step {n} of 6",
+    "fin": {
+      "titre1": "The round is complete.",
+      "titre2": "Now see it for yourself.",
+      "texte": "A demo of Manager 360, with the systems that matter to you.",
+      "action": "Book a demo",
+      "second": "Back to the six systems"
+    },
+    "alts": {
+      "ouverture": "A freshly sealed parcel on the packing table, a blank label, a scanner beside it",
+      "fin": "A warehouse aisle seen from below, a line of cyan light on the floor"
+    }
+  },
+  "demo": {
+    "tete": {
+      "surtitre": "Demo",
+      "titre1": "Book",
+      "titre2": "a demo.",
+      "texte": "Three steps, about a minute. Start by building your ring: the systems to see during the demo.",
+      "info": "1. Your systems · 2. Your business · 3. Your details",
+      "action": "Start the request"
+    },
+    "form": {
+      "titre": "Your request",
+      "deroule": "Step {n} of 3",
+      "e1": "Your systems",
+      "e1texte": "Tap an icon on the ring to remove or add a system.",
+      "e2": "Your business",
+      "activite": "Your business",
+      "activiteChoix": "Choose",
+      "a1": "Online store",
+      "a2": "Physical store and online sales",
+      "a3": "Wholesaler or distributor",
+      "a4": "Other business",
+      "equipe": "Team size",
+      "t1": "1 to 5 people",
+      "t2": "6 to 20 people",
+      "t3": "21 to 50 people",
+      "t4": "More than 50 people",
+      "e3": "Your details",
+      "nom": "Full name",
+      "entreprise": "Company",
+      "tel": "Phone",
+      "email": "Email",
+      "message": "A word about your needs (optional)",
+      "suivant": "Next step",
+      "precedent": "Back",
+      "envoyer": "Send the request",
+      "donnees": "Your details are only used to arrange the demo.",
+      "simule": "Simulated form in this mock-up: nothing is sent.",
+      "erreurSysteme": "Choose at least one system.",
+      "recap": "Summary",
+      "recapSystemes": "Systems",
+      "recapActivite": "Business",
+      "recapEquipe": "Team",
+      "recapVide": "to be specified",
+      "merci": "Thank you: your request is ready. In this mock-up, nothing has been sent.",
+      "tampon": "Request ready",
+      "erreurRequis": "Please fill in this field.",
+      "erreurEmail": "Please check this email address (e.g. name@domain.com)."
+    },
+    "client": {
+      "titre": "Already a customer?",
+      "texte": "Your access to Manager 360 is on the login page.",
+      "action": "Log in"
+    },
+    "alts": {
+      "photo": "Two people, seen from behind, in front of a large screen in a small meeting room in the evening"
+    }
+  },
+  "introuvable": {
+    "titre1": "This page went",
+    "titre2": "one round too far.",
+    "texte": "It does not exist, or no longer does. The rest of the site is still here.",
+    "retour": "Back to the home page",
+    "langues": {
+      "en": "Home page in English",
+      "he": "לדף הבית בעברית"
+    }
+  },
+  "ecrans": {
+    "site": {
+      "barre": "Online store",
+      "recherche": "Search products",
+      "ajouter": "Add",
+      "panier": "Cart",
+      "livraison": "Delivery",
+      "paiement": "Payment",
+      "terminee": "Order complete"
+    },
+    "erp": {
+      "barre": "ERP · Activity",
+      "commandes": "Orders",
+      "clients": "Customers",
+      "j1": "Mon",
+      "j2": "Tue",
+      "j3": "Wed",
+      "j4": "Thu",
+      "j5": "Fri"
+    },
+    "applis": {
+      "barre": "App · Orders",
+      "a3": "3 items",
+      "a1": "1 item",
+      "a2": "2 items",
+      "aPreparer": "To pick",
+      "maj": "Update sent"
+    },
+    "preparation": {
+      "barre": "Picking · #1042",
+      "scanne": "Item scanned",
+      "complete": "Order complete",
+      "emballe": "Parcel packed"
+    },
+    "standard": {
+      "barre": "Phone system · Incoming call",
+      "appel": "Incoming call",
+      "ventes": "Sales",
+      "service": "Customer service"
+    },
+    "crm": {
+      "barre": "CRM · Customer record",
+      "client": "Customer #2187",
+      "relation": "Ongoing relationship",
+      "commande": "Order placed",
+      "expedie": "Parcel shipped",
+      "appel": "Call to customer service"
+    }
+  }
+}

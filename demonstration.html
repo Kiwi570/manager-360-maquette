@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="2">
+<html lang="fr" data-v="3">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -7,6 +7,10 @@
 <meta name="description" content="Choisissez les systèmes qui vous intéressent et demandez une démonstration de Manager 360, en trois étapes.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://manager-360-maquette.vercel.app/demonstration">
+<link rel="alternate" hreflang="fr" href="https://manager-360-maquette.vercel.app/demonstration">
+<link rel="alternate" hreflang="en" href="https://manager-360-maquette.vercel.app/en/demonstration">
+<link rel="alternate" hreflang="he" href="https://manager-360-maquette.vercel.app/he/demonstration">
+<link rel="alternate" hreflang="x-default" href="https://manager-360-maquette.vercel.app/demonstration">
 <style>:root{--fond:#06163a;--texte:#ffffff;--voile-fond:#06163a;--ouverture-fond:#06163a;--menu-fond:#06163a}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
 <script>(function () {
 var d = document.documentElement, ss = null, ls = null;
@@ -35,14 +39,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/rubik-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/heebo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=2">
-<link rel="stylesheet" href="/assets/css/site.css?v=2">
-<link rel="modulepreload" href="/assets/js/site.js?v=2">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
+<link rel="stylesheet" href="/assets/css/socle.css?v=3">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
+<link rel="modulepreload" href="/assets/js/site.js?v=3">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=3">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=2"></script>
+<script type="module" src="/assets/js/site.js?v=3"></script>
 <meta name="theme-color" content="#06163a">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -57,7 +61,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Demander une démonstration de Manager 360">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Manager 360","applicationCategory":"BusinessApplication","description":"Site de commerce et systèmes complémentaires : site de vente en ligne, ERP, applications clients et préparation, préparation de commandes, standard téléphonique VoIP, CRM et service client. Un seul système pour toute l'activité.","url":"https://manager-360.com/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Manager 360","applicationCategory":"BusinessApplication","description":"Site de commerce et systèmes complémentaires : site de vente en ligne, ERP, applications clients et préparation, préparation de commandes, standard téléphonique VoIP, CRM et service client. Un seul système pour toute l'activité.","url":"https://manager-360.com/","inLanguage":"fr"}</script>
 </head>
 <body id="haut">
 <div data-voile data-forme="iris" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-clair.svg" alt="" width="56" height="56"><span data-voile-libelle>Démonstration</span></div></div>
@@ -76,6 +80,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <ul><li><a href="/systemes" data-libelle="Les six systèmes">Les six systèmes</a></li><li><a href="/parcours" data-libelle="Le tour d&#39;une commande">Le tour d&#39;une commande</a></li><li><a href="/demonstration" data-libelle="Démonstration" aria-current="page">Démonstration</a></li></ul>
     </nav>
     <div class="entete-actions">
+      <details class="langues" data-langues>
+        <summary><svg class="icone-globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.8 3.9 9s-1.3 6.2-3.9 9c-2.6-2.8-3.9-5.8-3.9-9S9.4 5.8 12 3Z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span aria-hidden="true">FR</span><span class="visuellement-cache">Langue : Français</span></summary>
+        <ul><li><a href="/demonstration" hreflang="fr" lang="fr" data-langue="fr" data-libelle="Français" aria-current="true">Français</a></li><li><a href="/en/demonstration" hreflang="en" lang="en" data-langue="en" data-libelle="English">English</a></li><li><a href="/he/demonstration" hreflang="he" lang="he" data-langue="he" data-libelle="עברית">עברית</a></li></ul>
+      </details>
       <a class="lien-connexion entete-connexion" href="https://manager-360.com/" target="_blank" rel="noopener" data-service-reel aria-label="Se connecter à Manager 360 (nouvel onglet)">Se connecter<svg class="fleche-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       <a class="bouton" href="/demonstration" data-libelle="Démonstration" aria-current="page">Demander une démo</a>
       <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
@@ -103,6 +111,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
   <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/systemes" class="menu-lien" data-libelle="Les six systèmes">Les six systèmes</a></li><li style="--i:2"><a href="/parcours" class="menu-lien" data-libelle="Le tour d&#39;une commande">Le tour d&#39;une commande</a></li><li style="--i:3"><a href="/demonstration" class="menu-lien" data-libelle="Démonstration" aria-current="page">Démonstration</a></li></ul>
   <p class="menu-actions"><a href="/demonstration" class="bouton" data-libelle="Démonstration" aria-current="page">Demander une démo</a><a class="bouton bouton--contour" href="https://manager-360.com/" target="_blank" rel="noopener" data-service-reel aria-label="Se connecter à Manager 360 (nouvel onglet)">Se connecter<svg class="fleche-ext" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
+  <nav class="menu-langues" aria-label="Langue"><a href="/demonstration" hreflang="fr" lang="fr" data-langue="fr" data-libelle="Français" aria-current="true">Français</a><a href="/en/demonstration" hreflang="en" lang="en" data-langue="en" data-libelle="English">English</a><a href="/he/demonstration" hreflang="he" lang="he" data-langue="he" data-libelle="עברית">עברית</a></nav>
 </div>
 <main id="contenu" tabindex="-1">
 <section class="demo sombre" id="debut">
@@ -113,7 +122,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p class="demo-intro ouv-apparait" data-anime="gsap">Trois étapes, environ une minute. Commencez par composer votre anneau : les systèmes à voir pendant la démonstration.</p>
       <p class="demo-info ouv-apparait" data-anime="gsap" data-info-cle>1. Vos systèmes · 2. Votre activité · 3. Vos coordonnées</p>
       <p class="ouv-apparait demo-commencer" data-anime="gsap"><a class="bouton" href="#demande" data-sans-transition data-action-principale>Commencer la demande</a></p>
-      <form class="demande" id="demande" data-formulaire data-etapes data-anime aria-labelledby="demande-titre">
+      <form data-msg-requis="Ce champ est à remplir." data-msg-email="Adresse e-mail à vérifier (exemple : nom@domaine.fr)." class="demande" id="demande" data-formulaire data-etapes data-anime aria-labelledby="demande-titre">
         <div class="demande-tete">
           <h2 id="demande-titre">Votre demande</h2>
           <p class="demande-deroule" aria-live="polite" data-deroule data-gabarit="Étape {n} sur 3">Étape 1 sur 3</p>
@@ -130,7 +139,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <path class="ca-segment est-choisi" data-segment="site" d="M 205.2 50.1 A 150 150 0 0 1 327.2 120.5"/><path class="ca-segment est-choisi" data-segment="erp" d="M 332.4 129.6 A 150 150 0 0 1 332.4 270.4"/><path class="ca-segment est-choisi" data-segment="applis" d="M 327.2 279.5 A 150 150 0 0 1 205.2 349.9"/><path class="ca-segment est-choisi" data-segment="preparation" d="M 194.8 349.9 A 150 150 0 0 1 72.8 279.5"/><path class="ca-segment est-choisi" data-segment="standard" d="M 67.6 270.4 A 150 150 0 0 1 67.6 129.6"/><path class="ca-segment est-choisi" data-segment="crm" d="M 72.8 120.5 A 150 150 0 0 1 194.8 50.1"/>
     </svg>
     <button type="button" class="ca-bouton" style="left:68.75%;top:17.52%" data-systeme="site" aria-pressed="true" aria-label="Site de vente en ligne" title="Site de vente en ligne"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h2l2.2 9.2a1 1 0 0 0 1 .8h7.6a1 1 0 0 0 1-.8L19.5 9H7.2" /><circle cx="10" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg></button><button type="button" class="ca-bouton" style="left:87.50%;top:50.00%" data-systeme="erp" aria-pressed="true" aria-label="ERP" title="ERP"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2.5"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg></button><button type="button" class="ca-bouton" style="left:68.75%;top:82.48%" data-systeme="applis" aria-pressed="true" aria-label="Applications clients et préparation" title="Applications clients et préparation"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M10.5 18h3"/><path d="M10 8h4M10 11h4"/></svg></button><button type="button" class="ca-bouton" style="left:31.25%;top:82.48%" data-systeme="preparation" aria-pressed="true" aria-label="Préparation de commandes" title="Préparation de commandes"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6v12M7 6v12M10 6v12M14 6v12M16.5 6v12M20 6v12"/></svg></button><button type="button" class="ca-bouton" style="left:12.50%;top:50.00%" data-systeme="standard" aria-pressed="true" aria-label="Standard téléphonique (VoIP)" title="Standard téléphonique (VoIP)"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13v-1a7 7 0 0 1 14 0v1"/><rect x="3.5" y="13" width="4" height="6" rx="1.5"/><rect x="16.5" y="13" width="4" height="6" rx="1.5"/><path d="M18.5 19a3 3 0 0 1-3 2.5h-2"/></svg></button><button type="button" class="ca-bouton" style="left:31.25%;top:17.52%" data-systeme="crm" aria-pressed="true" aria-label="CRM et service client" title="CRM et service client"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/></svg></button>
-    <p class="ca-centre" aria-live="polite"><strong data-composer-n>6</strong><span data-composer-texte data-gabarit="{n} systèmes sur 6" data-aucun="Aucun système choisi">6 systèmes sur 6</span></p>
+    <p class="ca-centre" aria-live="polite"><strong data-composer-n>6</strong><span data-composer-texte data-gabarit="{n} systèmes sur 6" data-un="1 système sur 6" data-aucun="Aucun système choisi">6 systèmes sur 6</span></p>
   </div>
   <p class="ca-liste" data-composer-liste>Site de vente · ERP · Applications · Préparation · Standard VoIP · CRM</p>
 </div></div>
@@ -242,6 +251,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
         <li class="pied-mention">Mentions légales : à compléter</li>
         <li class="pied-mention">Politique de confidentialité : à compléter</li>
+        <li class="pied-langues" aria-label="Langue"><a href="/demonstration" hreflang="fr" lang="fr" data-langue="fr" data-libelle="Français" aria-current="true">Français</a><a href="/en/demonstration" hreflang="en" lang="en" data-langue="en" data-libelle="English">English</a><a href="/he/demonstration" hreflang="he" lang="he" data-langue="he" data-libelle="עברית">עברית</a></li>
       </ul>
     </div>
   </div>
